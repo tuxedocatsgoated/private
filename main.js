@@ -72,131 +72,103 @@ const programFileItems = [
   'البيانات الإحصائية للبرنامج التعليمي',
 ];
 
+const selfStudyItems = [
+  { key: 'study-process', label: 'عمليات الدراسة الذاتية' },
+  {
+    key: 'study-benchmarks',
+    label: 'مؤشرات الأداء الرئيسة والمقارنة المرجعية',
+    children: [
+      { key: 'study-method', label: 'منهجية البرنامج التعليمي في تحديد المقارنة المرجعية الداخلية والخارجية' },
+      { key: 'study-indicators', label: 'ملخص مؤشرات الأداء الرئيسة والمقارنة المرجعية' },
+    ],
+  },
+  { key: 'study-summary', label: 'ملخص الدراسة الذاتية للبرنامج التعليمي' },
+];
+
 // محتوى الصفحة الرئيسية الحالي.
 const reportContent = {
   'home-basic': {
     content: `
-<table style="width:100%;">
-<colgroup>
-<col style="width: 37%">
-<col style="width: 62%">
-</colgroup>
-<tbody>
-<tr class="even">
-<td><strong><span dir="rtl">المؤسسة:</span></strong></td>
-<td><span dir="rtl">جامعة اليرموك</span></td>
-</tr>
-<tr class="odd">
-<td><strong><span dir="rtl">الكلية:</span></strong></td>
-<td><span dir="rtl">الشريعة <strong>والدراسات الإسلامية</strong></span></td>
-</tr>
-<tr class="odd">
-<td><strong><span dir="rtl">رئيس المؤسسة: التعليمية:</span></strong></td>
-<td><span dir="rtl">أ. د. مالك الشرايري</span></td>
-</tr>
-<tr class="even">
-<td><strong><span dir="rtl">عميد الكلية:</span></strong></td>
-<td><span dir="rtl">أ. د. محمد زهير المحمد</span></td>
-</tr>
-<tr class="odd">
-<td><strong><span dir="rtl">منسق التقرير:</span></strong></td>
-<td><span dir="rtl">د. خلود طنش</span></td>
-</tr>
-</tbody>
-</table>
-<p><strong><span dir="rtl">المواقع الالكترونية:</span></strong></p>
-<p><strong><span dir="rtl">موقع جامعة اليرموك الالكتروني:</span></strong></p>
-<p><a href="https://www.yu.edu.jo/"><strong>https://www.yu.edu.jo<span dir="rtl">/</span></strong></a></p>
-<p><strong><span dir="rtl">موقع كلية الشريعة والدراسات الإسلامية الالكتروني:</span></strong></p>
-<p><a href="https://sharia.yu.edu.jo/index.php/2022-10-10-07-22-35/islamiceco-dept-ar"><strong>https://sharia.yu.edu.jo/index.php/2022-10-10-07-22-35/islamiceco-dept-ar</strong></a></p>
-<p><strong><span dir="rtl">نموذج رقم (</span>3<span dir="rtl">)</span></strong></p>
-<p><strong><span dir="rtl">تقرير الدراسة الذاتية للبرنامج</span></strong></p>
-<p><strong><span dir="rtl">للحصول على الاعتماد الأردني للبرامج الأكاديمية</span></strong></p>
-<table>
+<table class="basic-table">
 <colgroup>
 <col style="width: 42%">
 <col style="width: 57%">
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong><span dir="rtl">رقم الطلب</span></strong></td>
+<th scope="row"><strong><span dir="rtl">رقم الطلب</span></strong></th>
 <td><span dir="rtl"></span></td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">المؤسسة:</span></strong></td>
+<th scope="row"><strong><span dir="rtl">المؤسسة:</span></strong></th>
 <td><span dir="rtl">جامعة اليرموك</span></td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">الكلية:</span></strong></td>
-<td><span dir="rtl">الشريعة <strong>والدراسات الإسلامية</strong></span></td>
+<th scope="row"><strong><span dir="rtl">الكلية:</span></strong></th>
+<td><span dir="rtl">الشريعة والدراسات الإسلامية</span></td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">البرنامج :</span></strong></td>
+<th scope="row"><strong><span dir="rtl">البرنامج :</span></strong></th>
 <td><span dir="rtl">الاقتصاد والمصارف الإسلامية</span></td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">البرنامج:</span></strong></td>
+<th scope="row"><strong><span dir="rtl">البرنامج:</span></strong></th>
 <td><span dir="rtl">بكالوريوس الاقتصاد والمصارف الإسلامية</span></td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">تاريخ إعداد التقرير:</span></strong></td>
+<th scope="row"><strong><span dir="rtl">تاريخ إعداد التقرير:</span></strong></th>
 <td><span dir="rtl"></span>1 <span dir="rtl">/</span> 11 <span dir="rtl">/</span>2026</td>
 </tr>
-<tr class="odd">
-<td><strong><span dir="rtl">المدة الزمنية التي يغطيها التقرير بالسنوات*</span></strong></td>
-<td><span dir="rtl">خمس سنوات</span></td>
-</tr>
 <tr class="even">
-<td><strong><span dir="rtl">مدير مكتب الاعتماد/ضمان الجودة</span></strong></td>
+<th scope="row"><strong><span dir="rtl">مدير مكتب الاعتماد/ضمان الجودة</span></strong></th>
 <td><span dir="rtl">أ.د. أحمد منصور العمري</span></td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">البريد الإلكتروني:</span></strong></td>
+<th scope="row"><strong><span dir="rtl">البريد الإلكتروني:</span></strong></th>
 <td>aomari@yu.edu.jo</td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">الهاتف:</span></strong></td>
+<th scope="row"><strong><span dir="rtl">الهاتف:</span></strong></th>
 <td>02/7211111</td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">عميد الكلية</span></strong></td>
+<th scope="row"><strong><span dir="rtl">عميد الكلية</span></strong></th>
 <td><span dir="rtl">أ.د محمد طلافحة</span></td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">البريد الإلكتروني:</span></strong></td>
+<th scope="row"><strong><span dir="rtl">البريد الإلكتروني:</span></strong></th>
 <td><a href="mailto:tlafha@yu.edu.jo">tlafha@yu.edu.jo</a></td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">الهاتف:</span></strong></td>
+<th scope="row"><strong><span dir="rtl">الهاتف:</span></strong></th>
 <td>02/7211111 <span dir="rtl">فرعي:</span>5414</td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">مساعد العميد لشؤون الجودة</span></strong></td>
+<th scope="row"><strong><span dir="rtl">مساعد العميد لشؤون الجودة</span></strong></th>
 <td><span dir="rtl">د. نهيل صالح</span></td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">البريد الإلكتروني:</span></strong></td>
+<th scope="row"><strong><span dir="rtl">البريد الإلكتروني:</span></strong></th>
 <td>naheel.saleh@yu.edu.jo</td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">الهاتف:</span></strong></td>
+<th scope="row"><strong><span dir="rtl">الهاتف:</span></strong></th>
 <td>02/7211111 <span dir="rtl">فرعي:</span>5351</td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">رئيس البرنامج:</span></strong></td>
+<th scope="row"><strong><span dir="rtl">رئيس البرنامج:</span></strong></th>
 <td><span dir="rtl">د. أمجد لطايفة</span></td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">البريد الإلكتروني:</span></strong></td>
+<th scope="row"><strong><span dir="rtl">البريد الإلكتروني:</span></strong></th>
 <td><a href="mailto:amjad.s@yu.edu.jo">amjad.s@yu.edu.jo</a></td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">الهاتف:</span></strong></td>
+<th scope="row"><strong><span dir="rtl">الهاتف:</span></strong></th>
 <td>02/7211111 <span dir="rtl">فرعي:</span>5508</td>
 </tr>
 </tbody>
 </table>
-<p><span dir="rtl">*المدة الزمنية للتقرير يجب أَلّا تقل عن سنتين دراسيتين، وأَلّا تزيد عن خمس سنوات دراسية.</span></p>
 `,
   },
   'home-summary': {
@@ -389,40 +361,30 @@ const reportContent = {
   },
   'home-file-10': {
     content: `
-<p><strong>1.11.1 <span dir="rtl">تطور أعداد الطلاب الملتحقين بالبرنامج</span></strong></p>
-<h1 class="عنوان-جدول-المحتويات" id="الجدول-رقم-0-1"><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>1<span dir="rtl">)</span></strong></h1>
+<h3><strong>1.11.1 <span dir="rtl">تطور أعداد الطلاب الملتحقين بالبرنامج</span></strong></h3>
+<h3 class="عنوان-جدول-المحتويات" id="الجدول-رقم-0-1"><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>1<span dir="rtl">)</span></strong></h3>
 <p><strong><span dir="rtl">تطور أعداد الطلاب الملتحقين بالبرنامج</span></strong></p>
-<table>
-<colgroup>
-<col style="width: 28%">
-<col style="width: 9%">
-<col style="width: 10%">
-<col style="width: 14%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 0%">
-<col style="width: 12%">
-</colgroup>
-<tbody>
-<tr class="odd">
-<td colspan="2"><strong><span dir="rtl">الطلاب</span></strong></td>
-<td><p><strong><span dir="rtl">قبل عامين</span></strong></p>
-<h1 id="section" class="عنوان-جدول-المحتويات"><strong>(2023)</strong></h1></td>
-<td><p><strong><span dir="rtl">العام الماضي</span></strong></p>
-<h1 id="section-1" class="عنوان-جدول-المحتويات"><strong>(2024)</strong></h1></td>
-<td><p><strong><span dir="rtl">العام الحالي</span></strong></p>
-<h1 id="section-2" class="عنوان-جدول-المحتويات"><strong>(2025)</strong></h1></td>
-<td colspan="2"><p><strong><span dir="rtl">المتوقع</span></strong></p>
+<table class="statistics-table statistics-table-wide">
+<thead><tr class="odd">
+<th colspan="2" scope="colgroup"><span dir="rtl">الطلاب</span></th>
+<th scope="col"><p><strong><span dir="rtl">قبل عامين</span></strong></p>
+<h3 id="section" class="عنوان-جدول-المحتويات"><strong>(2023)</strong></h3></th>
+<th scope="col"><p><strong><span dir="rtl">العام الماضي</span></strong></p>
+<h3 id="section-1" class="عنوان-جدول-المحتويات"><strong>(2024)</strong></h3></th>
+<th scope="col"><p><strong><span dir="rtl">العام الحالي</span></strong></p>
+<h3 id="section-2" class="عنوان-جدول-المحتويات"><strong>(2025)</strong></h3></th>
+<th scope="col"><p><strong><span dir="rtl">المتوقع</span></strong></p>
 <p><span dir="rtl"><strong>بعد عام</strong></span></p>
-<h1 id="section-3" class="عنوان-جدول-المحتويات"><strong>(2026)</strong></h1></td>
-<td><p><strong><span dir="rtl">المتوقع</span></strong></p>
+<h3 id="section-3" class="عنوان-جدول-المحتويات"><strong>(2026)</strong></h3></th>
+<th colspan="2" scope="colgroup"><p><strong><span dir="rtl">المتوقع</span></strong></p>
 <p><strong><span dir="rtl">بعد عامين</span></strong></p>
-<h1 id="section-4" class="عنوان-جدول-المحتويات"><strong>(2027)</strong></h1></td>
+<h3 id="section-4" class="عنوان-جدول-المحتويات"><strong>(2027)</strong></h3></th>
 </tr>
+</thead><tbody>
 <tr class="even">
-<td rowspan="3"><p><strong><span dir="rtl">عدد الطلاب</span></strong></p>
-<p><strong><span dir="rtl">المخطط التحاقهم بالبرنامج</span></strong></p></td>
-<td><strong><span dir="rtl">ذكور</span></strong></td>
+<th rowspan="3" scope="rowgroup"><p><strong><span dir="rtl">عدد الطلاب</span></strong></p>
+<p><strong><span dir="rtl">المخطط التحاقهم بالبرنامج</span></strong></p></th>
+<th scope="row"><span dir="rtl">ذكور</span></th>
 <td>415</td>
 <td>405</td>
 <td>344</td>
@@ -430,25 +392,25 @@ const reportContent = {
 <td colspan="2">380</td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">إناث</span></strong></td>
+<th scope="row"><span dir="rtl">إناث</span></th>
 <td>594</td>
 <td>530</td>
 <td>454</td>
 <td>476</td>
 <td colspan="2">500</td>
 </tr>
-<tr class="even">
-<td><strong><span dir="rtl">الإجمالي</span></strong></td>
-<td><strong>1009</strong></td>
-<td><strong>935</strong></td>
-<td><strong>798</strong></td>
-<td><strong>838</strong></td>
-<td colspan="2"><strong>880</strong></td>
+<tr class="statistics-total">
+<th scope="row"><span dir="rtl">الإجمالي</span></th>
+<td>1009</td>
+<td>935</td>
+<td>798</td>
+<td>838</td>
+<td colspan="2">880</td>
 </tr>
 <tr class="odd">
-<td rowspan="3"><p><strong><span dir="rtl">العدد الكلي للطلاب</span></strong></p>
-<p><span dir="rtl"><strong>الملتحقين بالبرنامج</strong></span></p></td>
-<td><strong><span dir="rtl">ذكور</span></strong></td>
+<th rowspan="3" scope="rowgroup"><p><strong><span dir="rtl">العدد الكلي للطلاب</span></strong></p>
+<p><span dir="rtl"><strong>الملتحقين بالبرنامج</strong></span></p></th>
+<th scope="row"><span dir="rtl">ذكور</span></th>
 <td>377</td>
 <td>368</td>
 <td>313</td>
@@ -456,25 +418,25 @@ const reportContent = {
 <td colspan="2">248</td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">إناث</span></strong></td>
+<th scope="row"><span dir="rtl">إناث</span></th>
 <td>540</td>
 <td>482</td>
 <td>412</td>
 <td>367</td>
 <td colspan="2">327</td>
 </tr>
-<tr class="odd">
-<td><strong><span dir="rtl">الإجمالي</span></strong></td>
-<td><strong>917</strong></td>
-<td><strong>850</strong></td>
-<td><strong>725</strong></td>
-<td><strong>646</strong></td>
-<td colspan="2"><strong>575</strong></td>
+<tr class="statistics-total">
+<th scope="row"><span dir="rtl">الإجمالي</span></th>
+<td>917</td>
+<td>850</td>
+<td>725</td>
+<td>646</td>
+<td colspan="2">575</td>
 </tr>
 <tr class="even">
-<td rowspan="3"><p><strong><span dir="rtl">عدد الطلاب الدوليين</span></strong></p>
-<p><strong><span dir="rtl">الملتحقين بالبرنامج</span></strong></p></td>
-<td><strong><span dir="rtl">ذكور</span></strong></td>
+<th rowspan="3" scope="rowgroup"><p><strong><span dir="rtl">عدد الطلاب الدوليين</span></strong></p>
+<p><strong><span dir="rtl">الملتحقين بالبرنامج</span></strong></p></th>
+<th scope="row"><span dir="rtl">ذكور</span></th>
 <td>0</td>
 <td>0</td>
 <td>1</td>
@@ -482,25 +444,25 @@ const reportContent = {
 <td colspan="2">1</td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">إناث</span></strong></td>
+<th scope="row"><span dir="rtl">إناث</span></th>
 <td>4</td>
 <td>3</td>
 <td>2</td>
 <td>2</td>
 <td colspan="2">2</td>
 </tr>
-<tr class="even">
-<td><strong><span dir="rtl">الإجمالي</span></strong></td>
-<td><strong>4</strong></td>
-<td><strong>3</strong></td>
-<td><strong>3</strong></td>
-<td><strong>2</strong></td>
-<td colspan="2"><strong>3</strong></td>
+<tr class="statistics-total">
+<th scope="row"><span dir="rtl">الإجمالي</span></th>
+<td>4</td>
+<td>3</td>
+<td>3</td>
+<td>2</td>
+<td colspan="2">3</td>
 </tr>
 <tr class="odd">
-<td rowspan="3"><p><strong><span dir="rtl">متوسط عدد الطلاب</span></strong></p>
-<p><strong><span dir="rtl">في الشُعب الدراسية</span></strong></p></td>
-<td><strong><span dir="rtl">ذكور</span></strong></td>
+<th rowspan="3" scope="rowgroup"><p><strong><span dir="rtl">متوسط عدد الطلاب</span></strong></p>
+<p><strong><span dir="rtl">في الشُعب الدراسية</span></strong></p></th>
+<th scope="row"><span dir="rtl">ذكور</span></th>
 <td>20.0</td>
 <td>20.4</td>
 <td>20.3</td>
@@ -508,24 +470,24 @@ const reportContent = {
 <td colspan="2">20.3</td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">إناث</span></strong></td>
+<th scope="row"><span dir="rtl">إناث</span></th>
 <td>28.6</td>
 <td>26.7</td>
 <td>26.8</td>
 <td>26.7</td>
 <td colspan="2">26.7</td>
 </tr>
-<tr class="odd">
-<td><strong><span dir="rtl">الإجمالي</span></strong></td>
-<td><strong>48.6</strong></td>
-<td><strong>47.16</strong></td>
-<td><strong>47.16</strong></td>
-<td><strong>47.0</strong></td>
-<td colspan="2"><strong>47.0</strong></td>
+<tr class="statistics-total">
+<th scope="row"><span dir="rtl">الإجمالي</span></th>
+<td>48.6</td>
+<td>47.16</td>
+<td>47.16</td>
+<td>47.0</td>
+<td colspan="2">47.0</td>
 </tr>
 <tr class="even">
-<td rowspan="3"><strong><span dir="rtl">نسبة عدد الطلاب للهيئة التعليمية</span></strong></td>
-<td><strong><span dir="rtl">ذكور</span></strong></td>
+<th rowspan="3" scope="rowgroup"><span dir="rtl">نسبة عدد الطلاب للهيئة التعليمية</span></th>
+<th scope="row"><span dir="rtl">ذكور</span></th>
 <td>22.17</td>
 <td>26.28</td>
 <td>24.07</td>
@@ -533,15 +495,15 @@ const reportContent = {
 <td colspan="2">16.5</td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">إناث</span></strong></td>
+<th scope="row"><span dir="rtl">إناث</span></th>
 <td>31.76</td>
 <td>34.4</td>
 <td>31.6</td>
 <td>24.4</td>
 <td colspan="2">21.8</td>
 </tr>
-<tr class="even">
-<td><strong><span dir="rtl">الإجمالي</span></strong></td>
+<tr class="statistics-total">
+<th scope="row"><span dir="rtl">الإجمالي</span></th>
 <td>53.9</td>
 <td>60.7</td>
 <td>55.7</td>
@@ -550,16 +512,6 @@ const reportContent = {
 </tr>
 </tbody>
 </table>
-<table>
-<colgroup>
-<col style="width: 100%">
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><blockquote>
-<p><strong><span dir="rtl">الشكل رقم (</span>0<span dir="rtl">-</span>1<span dir="rtl">)</span></strong></p>
-</blockquote>
-<h1 id="تطور-أعداد-الملتحقين-بالبرنامج" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">تطور أعداد الملتحقين بالبرنامج</span></strong></h1>
 <blockquote>
 
 
@@ -574,259 +526,207 @@ const reportContent = {
 <p><a href="https://yarmoukuniversity2014-my.sharepoint.com/:f:/g/personal/sharia_quality_yu_edu_jo/IgBwDdHmkFUuS6pjirNEtfaEAcAIQ6MopXb9oVm-LHRzAwA?e=bVWzS5"><strong><span dir="rtl">مرفق إحصائية عدد الطلاب في الشعب</span></strong></a></p>
 </blockquote>
 <p><strong><span dir="rtl">التعليق على البيانات:</span></strong></p>
-<h1 id="منهجية-تحديد-خانة-الطلاب-المخطط-التحاقهم-في-البرنامج" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">منهجية تحديد خانة الطلاب المخطط التحاقهم في البرنامج</span></strong></h1>
+<h3 id="منهجية-تحديد-خانة-الطلاب-المخطط-التحاقهم-في-البرنامج" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">منهجية تحديد خانة الطلاب المخطط التحاقهم في البرنامج</span></strong></h3>
 <p><span dir="rtl">تمثل الأرقام المدرجة تحت بند "عدد الطلاب المخطط التحاقهم بالبرنامج" الأهداف الاستراتيجية الطموحة التي وضعها القسم، وهي لا تعكس بالضرورة الأعداد الفعلية التي تحققت، بل تعكس الطاقة الاستيعابية والجهود الترويجية المستهدفة وفيما يلي كيف تم تقدير الأهداف الماضية والمستقبلية.</span></p>
-<h1 id="الأهداف-الماضية-2023-2025-تم-تقدير-الأهداف-التخطيطية-للأعوام-الماضية-على-أساس-افتراض-أن-الخطة-الموضوعة-من-قبل-القسم-كانت-تتجاوز-الإنجاز-الفعلي-بنسبة-10-وذلك-يعكس-الطموح-الإداري-والفرص-المتاحة-في-السوق-التي-كان-يستهدفها-القسم.-وتم-توزيع-هذا-الهدف-الإجمالي-بناء-على-النسبة-النوعية-الفعلية-للالتحاق-في-كل-عام." class="عنوان-جدول-المحتويات"><span dir="rtl">الأهداف الماضية (</span>2023<span dir="rtl">-</span>2025<span dir="rtl">): تم تقدير الأهداف التخطيطية للأعوام الماضية على أساس افتراض أن الخطة الموضوعة من قبل القسم كانت تتجاوز الإنجاز الفعلي بنسبة</span> 10<span dir="rtl">%، وذلك يعكس الطموح الإداري والفرص المتاحة في السوق التي كان يستهدفها القسم. وتم توزيع هذا الهدف الإجمالي بناء على النسبة النوعية الفعلية للالتحاق في كل عام.</span></h1>
-<h1 id="الأهداف-المستقبلية-2026-2027-على-الرغم-من-التناقص-الذي-أظهرته-الأعداد-الفعلية-في-الفترة-الماضية-فقد-قرر-القسم-وضع-هدف-تخطيطي-طموح-يعكس-خطط-الاستقطاب-والترويج-الجديدة-حيث-تم-تحديد-هدف-نمو-سنوي-بنسبة-5-بدءا-من-الهدف-المخطط-له-لعام-2025-ما-يشير-إلى-التزام-القسم-بتنفيذ-برامج-استقطاب-فعالة-لقلب-تجاه-التناقص-وتحقيق-النمو-المستدام." class="عنوان-جدول-المحتويات"><span dir="rtl">الأهداف المستقبلية (</span>2026<span dir="rtl">-</span>2027<span dir="rtl">): على الرغم من التناقص الذي أظهرته الأعداد الفعلية في الفترة الماضية، فقد قرر القسم وضع هدف تخطيطي طموح يعكس خطط الاستقطاب والترويج الجديدة، حيث تم تحديد هدف نمو سنوي بنسبة</span> 5<span dir="rtl">% بدءا من الهدف المخطط له لعام</span> 2025 <span dir="rtl">ما يشير إلى التزام القسم بتنفيذ برامج استقطاب فعالة لقلب تجاه التناقص وتحقيق النمو المستدام.</span> </h1>
-<h1 id="منهجية-التنبؤ-بأعداد-الطلاب-الملتحقين-الكلي-والدوليين--في-البرنامج" class="عنوان-جدول-المحتويات"><strong>2<span dir="rtl">.منهجية التنبؤ بأعداد الطلاب الملتحقين –الكلي والدوليين- في البرنامج</span></strong></h1>
-<h1 id="تم-تقدير-الأعداد-المتوقعة-للطلاب-المخطط-التحاقهم-بالبرنامج-للعامين-2026-2027-بالاعتماد-على-منهجية-تحليل-الاتجاه-التاريخ-وذلك-باستخدام-طريقة-نسبة-النمو-السنوية-المركبة-وقد-لوحظ-أن-الأعداد-الاجمالية-للطلاب-الملتحقين-قد-شهدت-تناقصا-خلال-الفترة-المرجعية-2023-2025." class="عنوان-جدول-المحتويات"><span dir="rtl">تم تقدير الأعداد المتوقعة للطلاب المخطط التحاقهم بالبرنامج للعامين (</span>2026<span dir="rtl">-</span>2027<span dir="rtl">) بالاعتماد على منهجية تحليل الاتجاه التاريخ، وذلك باستخدام طريقة نسبة النمو السنوية المركبة، وقد لوحظ أن الأعداد الاجمالية للطلاب الملتحقين قد شهدت تناقصا خلال الفترة المرجعية (</span>2023<span dir="rtl">-</span>2025<span dir="rtl">).</span></h1>
-<h1 id="وتعكس-هذه-التقديرات-واقع-التحديات-الديموغرافية-والتحولات-في-سوق-العمل-وهذا-التنبؤ-ضروري-كأداة-تخطيطية-حيوية-لضمان-كفاءة-استخدام-الموارد-وتصميم-خطط-استقطاب-فعالة-على-المستوى-المحلي-والدولي-تستهدف-معالجة-التناقص-المسجل." class="عنوان-جدول-المحتويات"><span dir="rtl">وتعكس هذه التقديرات واقع التحديات الديموغرافية والتحولات في سوق العمل، وهذا التنبؤ ضروري كأداة تخطيطية حيوية لضمان كفاءة استخدام الموارد وتصميم خطط استقطاب فعالة على المستوى المحلي والدولي تستهدف معالجة التناقص المسجل.</span></h1>
+<h3 id="الأهداف-الماضية-2023-2025-تم-تقدير-الأهداف-التخطيطية-للأعوام-الماضية-على-أساس-افتراض-أن-الخطة-الموضوعة-من-قبل-القسم-كانت-تتجاوز-الإنجاز-الفعلي-بنسبة-10-وذلك-يعكس-الطموح-الإداري-والفرص-المتاحة-في-السوق-التي-كان-يستهدفها-القسم.-وتم-توزيع-هذا-الهدف-الإجمالي-بناء-على-النسبة-النوعية-الفعلية-للالتحاق-في-كل-عام." class="عنوان-جدول-المحتويات"><span dir="rtl">الأهداف الماضية (</span>2023<span dir="rtl">-</span>2025<span dir="rtl">): تم تقدير الأهداف التخطيطية للأعوام الماضية على أساس افتراض أن الخطة الموضوعة من قبل القسم كانت تتجاوز الإنجاز الفعلي بنسبة</span> 10<span dir="rtl">%، وذلك يعكس الطموح الإداري والفرص المتاحة في السوق التي كان يستهدفها القسم. وتم توزيع هذا الهدف الإجمالي بناء على النسبة النوعية الفعلية للالتحاق في كل عام.</span></h3>
+<h3 id="الأهداف-المستقبلية-2026-2027-على-الرغم-من-التناقص-الذي-أظهرته-الأعداد-الفعلية-في-الفترة-الماضية-فقد-قرر-القسم-وضع-هدف-تخطيطي-طموح-يعكس-خطط-الاستقطاب-والترويج-الجديدة-حيث-تم-تحديد-هدف-نمو-سنوي-بنسبة-5-بدءا-من-الهدف-المخطط-له-لعام-2025-ما-يشير-إلى-التزام-القسم-بتنفيذ-برامج-استقطاب-فعالة-لقلب-تجاه-التناقص-وتحقيق-النمو-المستدام." class="عنوان-جدول-المحتويات"><span dir="rtl">الأهداف المستقبلية (</span>2026<span dir="rtl">-</span>2027<span dir="rtl">): على الرغم من التناقص الذي أظهرته الأعداد الفعلية في الفترة الماضية، فقد قرر القسم وضع هدف تخطيطي طموح يعكس خطط الاستقطاب والترويج الجديدة، حيث تم تحديد هدف نمو سنوي بنسبة</span> 5<span dir="rtl">% بدءا من الهدف المخطط له لعام</span> 2025 <span dir="rtl">ما يشير إلى التزام القسم بتنفيذ برامج استقطاب فعالة لقلب تجاه التناقص وتحقيق النمو المستدام.</span> </h3>
+<h3 id="منهجية-التنبؤ-بأعداد-الطلاب-الملتحقين-الكلي-والدوليين--في-البرنامج" class="عنوان-جدول-المحتويات"><strong>2<span dir="rtl">.منهجية التنبؤ بأعداد الطلاب الملتحقين –الكلي والدوليين- في البرنامج</span></strong></h3>
+<h3 id="تم-تقدير-الأعداد-المتوقعة-للطلاب-المخطط-التحاقهم-بالبرنامج-للعامين-2026-2027-بالاعتماد-على-منهجية-تحليل-الاتجاه-التاريخ-وذلك-باستخدام-طريقة-نسبة-النمو-السنوية-المركبة-وقد-لوحظ-أن-الأعداد-الاجمالية-للطلاب-الملتحقين-قد-شهدت-تناقصا-خلال-الفترة-المرجعية-2023-2025." class="عنوان-جدول-المحتويات"><span dir="rtl">تم تقدير الأعداد المتوقعة للطلاب المخطط التحاقهم بالبرنامج للعامين (</span>2026<span dir="rtl">-</span>2027<span dir="rtl">) بالاعتماد على منهجية تحليل الاتجاه التاريخ، وذلك باستخدام طريقة نسبة النمو السنوية المركبة، وقد لوحظ أن الأعداد الاجمالية للطلاب الملتحقين قد شهدت تناقصا خلال الفترة المرجعية (</span>2023<span dir="rtl">-</span>2025<span dir="rtl">).</span></h3>
+<h3 id="وتعكس-هذه-التقديرات-واقع-التحديات-الديموغرافية-والتحولات-في-سوق-العمل-وهذا-التنبؤ-ضروري-كأداة-تخطيطية-حيوية-لضمان-كفاءة-استخدام-الموارد-وتصميم-خطط-استقطاب-فعالة-على-المستوى-المحلي-والدولي-تستهدف-معالجة-التناقص-المسجل." class="عنوان-جدول-المحتويات"><span dir="rtl">وتعكس هذه التقديرات واقع التحديات الديموغرافية والتحولات في سوق العمل، وهذا التنبؤ ضروري كأداة تخطيطية حيوية لضمان كفاءة استخدام الموارد وتصميم خطط استقطاب فعالة على المستوى المحلي والدولي تستهدف معالجة التناقص المسجل.</span></h3>
 <p><span dir="rtl">لكن لابد من الإشارة إلى ملاحظة تمثل خصوصية لكلية الشريعة وأقسامها الأكاديمية ولها علاقة بالطلبة المقبولين في البرنامج العادي والدولي وهي: يتبنى القسم استراتيجية فاعلة ومستدامة لاستقطاب الطلبة الوافدين، ترتكز بشكل أساسي على تفعيل مذكرات التفاهم واتفاقيات التعاون الدولي التي تربط كلية الشريعة بمؤسسات تعليمية ودول عدة لا سيما دول شرق آسيا.</span> <strong><a href="https://yarmoukuniversity2014-my.sharepoint.com/:b:/g/personal/sharia_quality_yu_edu_jo/IQBpbxQMR7BSSpr8QFxDkio_AUhpphk_A7nPe6uPi-LqisE?e=vxQVIs"><span dir="rtl">مذكرة تفاهم</span> 1</a><span dir="rtl">،</span> <a href="https://yarmoukuniversity2014-my.sharepoint.com/:i:/g/personal/sharia_quality_yu_edu_jo/EQr386ddxUdMgOrWliNM9TcBBfiwxoJDvJANsoJcdOot3Q?e=tDwS51"><span dir="rtl">مذكرة تفاهم</span> 2</a><span dir="rtl">.</span></strong></p>
 <p><span dir="rtl">وقد أشارت البيانات السابقة إلى انخفاض أعداد الطلبة على البرنامج الدولي، إلا أن ذلك لا يعد مؤشرا على تراجع القدرة الاستقطابية؛ بل هو نتيجة مباشرة لسياسة الكلية في تقديم تسهيلات نوعية لهؤلاء الطلبة بموجب الاتفاقيات المبرمة، حيث يتم معاملتهم معاملة "البرنامج العادي" من حيث الرسوم. والجدول التالي يبين ذلك:</span></p>
-<h1 id="وبالنظر-إلى-الأرقام-الفعلية-المرفقة-بالإحصائية-الصادرة-عن-القبول-والتسجيل-نجح-القسم-في-استقطاب-269-طالبا-وطالبة-عام-2023م-و246-طالبا-وطالبة-عام-2024م-و171-طالبا-وطالبة-عام-2025-من-غير-الأردنيين-مما-يعزز-من-مكانة-البرنامج-في-معايير-الاعتماد-الوطني-ويؤكد-قدرته-التنافسية-في-استقطاب-الجنسيات-المتعددة-وخلق-بيئة-تعليمية-متنوعة-ثقافيا-متجاوزا-بذلك-المفهوم-الضيق-للمسميات-البرامجية-إلى-قياس-الأثر-الاستقطابي-الفعلي.-وفيما-يلي-الجدول-الذي-يوضح-ما-سبق." class="عنوان-جدول-المحتويات"><span dir="rtl">وبالنظر إلى الأرقام الفعلية المرفقة بالإحصائية الصادرة عن القبول والتسجيل، نجح القسم في استقطاب:</span> 269 <span dir="rtl">طالبا وطالبة عام</span> 2023<span dir="rtl">م، و</span>246 <span dir="rtl">طالبا وطالبة عام</span> 2024<span dir="rtl">م، و</span>171 <span dir="rtl">طالبا وطالبة عام</span> 2025 <span dir="rtl">من غير الأردنيين، مما يعزز من مكانة البرنامج في معايير الاعتماد الوطني، ويؤكد قدرته التنافسية في استقطاب الجنسيات المتعددة وخلق بيئة تعليمية متنوعة ثقافيا، متجاوزا بذلك المفهوم الضيق للمسميات البرامجية إلى قياس الأثر الاستقطابي الفعلي. وفيما يلي الجدول الذي يوضح ما سبق.</span></h1>
+<h3 id="وبالنظر-إلى-الأرقام-الفعلية-المرفقة-بالإحصائية-الصادرة-عن-القبول-والتسجيل-نجح-القسم-في-استقطاب-269-طالبا-وطالبة-عام-2023م-و246-طالبا-وطالبة-عام-2024م-و171-طالبا-وطالبة-عام-2025-من-غير-الأردنيين-مما-يعزز-من-مكانة-البرنامج-في-معايير-الاعتماد-الوطني-ويؤكد-قدرته-التنافسية-في-استقطاب-الجنسيات-المتعددة-وخلق-بيئة-تعليمية-متنوعة-ثقافيا-متجاوزا-بذلك-المفهوم-الضيق-للمسميات-البرامجية-إلى-قياس-الأثر-الاستقطابي-الفعلي.-وفيما-يلي-الجدول-الذي-يوضح-ما-سبق." class="عنوان-جدول-المحتويات"><span dir="rtl">وبالنظر إلى الأرقام الفعلية المرفقة بالإحصائية الصادرة عن القبول والتسجيل، نجح القسم في استقطاب:</span> 269 <span dir="rtl">طالبا وطالبة عام</span> 2023<span dir="rtl">م، و</span>246 <span dir="rtl">طالبا وطالبة عام</span> 2024<span dir="rtl">م، و</span>171 <span dir="rtl">طالبا وطالبة عام</span> 2025 <span dir="rtl">من غير الأردنيين، مما يعزز من مكانة البرنامج في معايير الاعتماد الوطني، ويؤكد قدرته التنافسية في استقطاب الجنسيات المتعددة وخلق بيئة تعليمية متنوعة ثقافيا، متجاوزا بذلك المفهوم الضيق للمسميات البرامجية إلى قياس الأثر الاستقطابي الفعلي. وفيما يلي الجدول الذي يوضح ما سبق.</span></h3>
 <p><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>2<span dir="rtl">)</span></strong></p>
-<h1 id="أعداد-الطلبة-الملتحقين-بالبرنامج-على-النظام-التنافسي" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">أعداد الطلبة الملتحقين بالبرنامج على النظام التنافسي</span></strong></h1>
-<table>
-<colgroup>
-<col style="width: 8%">
-<col style="width: 8%">
-<col style="width: 12%">
-<col style="width: 8%">
-<col style="width: 12%">
-<col style="width: 8%">
-<col style="width: 8%">
-<col style="width: 12%">
-<col style="width: 18%">
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><span dir="rtl"></span></td>
-<td><span dir="rtl"></span></td>
-<td><strong><span dir="rtl">تنافسي\\</span>2025</strong></td>
-<td><span dir="rtl"></span></td>
-<td><strong><span dir="rtl">تنافسي\\</span>2024</strong></td>
-<td><span dir="rtl"></span></td>
-<td><span dir="rtl"></span></td>
-<td><strong><span dir="rtl">تنافسي\\</span>2023</strong></td>
-<td><span dir="rtl"></span></td>
+<h3 id="أعداد-الطلبة-الملتحقين-بالبرنامج-على-النظام-التنافسي" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">أعداد الطلبة الملتحقين بالبرنامج على النظام التنافسي</span></strong></h3>
+<table class="statistics-table statistics-table-wide">
+<thead><tr class="odd">
+<th colspan="3" scope="colgroup"><span dir="rtl">تنافسي\\</span>2025</th>
+<th colspan="3" scope="colgroup"><span dir="rtl">تنافسي\\</span>2024</th>
+<th colspan="3" scope="colgroup"><span dir="rtl">تنافسي\\</span>2023</th>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">الاردنيين</span></strong></td>
-<td><strong><span dir="rtl">غير الاردنيين</span></strong></td>
-<td><strong><mark><span dir="rtl">المجموع</span></mark></strong></td>
-<td><strong><span dir="rtl">الاردنيين</span></strong></td>
-<td><strong><span dir="rtl">غير الاردنيين</span></strong></td>
-<td><strong><mark><span dir="rtl">المجموع</span></mark></strong></td>
-<td><strong><span dir="rtl">الأردنيين</span></strong></td>
-<td><strong><span dir="rtl">غير الاردنيين</span></strong></td>
-<td><strong><mark><span dir="rtl">المجموع</span></mark></strong></td>
+<th scope="col"><span dir="rtl">الاردنيين</span></th>
+<th scope="col"><span dir="rtl">غير الاردنيين</span></th>
+<th scope="col"><mark><span dir="rtl">المجموع</span></mark></th>
+<th scope="col"><span dir="rtl">الاردنيين</span></th>
+<th scope="col"><span dir="rtl">غير الاردنيين</span></th>
+<th scope="col"><mark><span dir="rtl">المجموع</span></mark></th>
+<th scope="col"><span dir="rtl">الأردنيين</span></th>
+<th scope="col"><span dir="rtl">غير الاردنيين</span></th>
+<th scope="col"><mark><span dir="rtl">المجموع</span></mark></th>
 </tr>
+</thead><tbody>
 <tr class="odd">
 <td>572</td>
 <td>153</td>
-<td><strong><mark>725</mark></strong></td>
+<td><mark>725</mark></td>
 <td>612</td>
 <td>246</td>
-<td><strong><mark>858</mark></strong></td>
+<td><mark>858</mark></td>
 <td>665</td>
 <td>269</td>
-<td><strong><mark>934</mark></strong></td>
+<td><mark>934</mark></td>
 </tr>
 </tbody>
 </table>
-<p><strong><span dir="rtl">الشكل رقم (</span>0<span dir="rtl">-</span>2<span dir="rtl">)</span></strong></p>
-<h1 id="أعداد-الطلبة-الملتحقين-بالبرنامج-على-النظام-التنافسي-1" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">أعداد الطلبة الملتحقين بالبرنامج على النظام التنافسي</span></strong></h1>
-<h1 id="section-5" class="عنوان-جدول-المحتويات"></h1>
-
-
-
-
-
-<h1 id="مرفق-إحصائية-المقبولين-في-البرنامج-دائرة-القبول-والتسجيل" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">مرفق إحصائية المقبولين في البرنامج\\ دائرة القبول والتسجيل</span></strong></h1>
-
-<h1 id="منهجية-التعامل-مع-متوسط-عدد-الطلاب-في-الشعب-الدراسية" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">منهجية التعامل مع متوسط عدد الطلاب في الشعب الدراسية</span></strong></h1>
+<h3 id="منهجية-التعامل-مع-متوسط-عدد-الطلاب-في-الشعب-الدراسية" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">منهجية التعامل مع متوسط عدد الطلاب في الشعب الدراسية</span></strong></h3>
 <p><span dir="rtl"><strong>أولاً:</strong> بخصوص بيانات (</span>2025<span dir="rtl">) المتوفر منها في وقت إعداد التقييم الذاتي هي جدول الفصل الدراسي الأول فقط، حيث بلغ عدد شعب الفصل الأول (</span>37<span dir="rtl">) شعبة، عدد الطلاب الكلي المسجلين بهذه الشعب (</span>1745<span dir="rtl">) طالبا.</span></p>
-<h1 id="ثانيا-منهجية-احتساب-وتفصيل-متوسط-عدد-الطلاب-في-الشعب-الدراسية-اعتمد-على-المتوسط-الإجمالي-الفعلي-المستخرج-من-قسمة-العدد-الكلي-للطلاب-على-العدد-الكلي-للشعب" class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>ثانياً:</strong> منهجية احتساب وتفصيل متوسط عدد الطلاب في الشعب الدراسية اعتمد على المتوسط الإجمالي الفعلي المستخرج من قسمة العدد الكلي للطلاب على العدد الكلي للشعب</span></h1>
-<h1 id="اما-بالنسبة-للتفصيل-النوعي-بتقسيم-المتوسط-الإجمالي-المحتسب-لكل-عام-على-فئتي-الذكور-والاناث-فاعتمد-على-استخدام-نسبة-التوزيع-الفعلي-للطلاب-الملتحقين-في-ذلك-العام-مع-افتراض-أن-هذه-النسبة-تنطبق-على-توزيع-العدد-داخل-كل-شعبة." class="عنوان-جدول-المحتويات"><span dir="rtl">اما بالنسبة للتفصيل النوعي بتقسيم المتوسط الإجمالي المحتسب لكل عام على فئتي الذكور والاناث فاعتمد على استخدام نسبة التوزيع الفعلي للطلاب الملتحقين في ذلك العام، مع افتراض أن هذه النسبة تنطبق على توزيع العدد داخل كل شعبة.</span> </h1>
-<h1 id="ثالثا-بالنسبة-لتقدير-المتوسطات-المستقبلية-افترضنا-ثبات-المتوسط-عند-47-طالبا-في-الشعبة-تقريبا-لعام-2026-و-2027-وسنستخدم-نسبة-التوزيع-لعام-2025-للتوزيع-النوعي-المستقبلي." class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>ثالثا:</strong> بالنسبة لتقدير المتوسطات المستقبلية افترضنا ثبات المتوسط عند</span> <strong>47 <span dir="rtl">طالبا </span></strong><span dir="rtl">في الشعبة تقريباً لعام (</span>2026<span dir="rtl">) و (</span>2027<span dir="rtl">) وسنستخدم نسبة التوزيع لعام (</span>2025<span dir="rtl">) للتوزيع النوعي المستقبلي.</span></h1>
+<h3 id="ثانيا-منهجية-احتساب-وتفصيل-متوسط-عدد-الطلاب-في-الشعب-الدراسية-اعتمد-على-المتوسط-الإجمالي-الفعلي-المستخرج-من-قسمة-العدد-الكلي-للطلاب-على-العدد-الكلي-للشعب" class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>ثانياً:</strong> منهجية احتساب وتفصيل متوسط عدد الطلاب في الشعب الدراسية اعتمد على المتوسط الإجمالي الفعلي المستخرج من قسمة العدد الكلي للطلاب على العدد الكلي للشعب</span></h3>
+<h3 id="اما-بالنسبة-للتفصيل-النوعي-بتقسيم-المتوسط-الإجمالي-المحتسب-لكل-عام-على-فئتي-الذكور-والاناث-فاعتمد-على-استخدام-نسبة-التوزيع-الفعلي-للطلاب-الملتحقين-في-ذلك-العام-مع-افتراض-أن-هذه-النسبة-تنطبق-على-توزيع-العدد-داخل-كل-شعبة." class="عنوان-جدول-المحتويات"><span dir="rtl">اما بالنسبة للتفصيل النوعي بتقسيم المتوسط الإجمالي المحتسب لكل عام على فئتي الذكور والاناث فاعتمد على استخدام نسبة التوزيع الفعلي للطلاب الملتحقين في ذلك العام، مع افتراض أن هذه النسبة تنطبق على توزيع العدد داخل كل شعبة.</span> </h3>
+<h3 id="ثالثا-بالنسبة-لتقدير-المتوسطات-المستقبلية-افترضنا-ثبات-المتوسط-عند-47-طالبا-في-الشعبة-تقريبا-لعام-2026-و-2027-وسنستخدم-نسبة-التوزيع-لعام-2025-للتوزيع-النوعي-المستقبلي." class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>ثالثا:</strong> بالنسبة لتقدير المتوسطات المستقبلية افترضنا ثبات المتوسط عند</span> <strong>47 <span dir="rtl">طالبا </span></strong><span dir="rtl">في الشعبة تقريباً لعام (</span>2026<span dir="rtl">) و (</span>2027<span dir="rtl">) وسنستخدم نسبة التوزيع لعام (</span>2025<span dir="rtl">) للتوزيع النوعي المستقبلي.</span></h3>
 <p><span dir="rtl"><strong>رابعا:</strong> يشير متوسط عدد الطلاب في الشعب الدراسية إلى كفاءة عالية في استغلال الكوادر الأكاديمية والمساحات الصفية، وجودة البيئة التعليمة، كما أن المتوسط كان مستقر تقريبا وهذا الاستقرار على الرغم من انخفاض العدد الكلي للطلاب يشير إلى أن القسم اتخذ إجراءات إدارية لتقليل عدد الشعب المطروحة للحفاظ على مستوى معين من الكفاءة.</span></p>
 <p><span dir="rtl">كما أن التوقعات المستقبلية تؤكد التزام القسم بالحفاظ على كفاءة استخدام الموارد وإدارة انكماش اعداد الطلاب عن طريق تخفيض عدد الشعب الدراسية بدلا من السماح بانخفاض حاد في حجم الشعبة.</span></p>
 <p><span dir="rtl">كما نلاحظ سيطرة الاناث على التوزيع، فالنسبة الأكبر من الطلاب داخل الشعبة هي من الاناث مما يؤكد أن التركيبة النوعية للبرنامج تميل بشكل واضح نحو الاناث، وهذا يتناسب مع تفصيلات العدد الكلي للمقبولين في البرنامج حيث ان عدد الاناث أكبر من عدد الذكور، وهذه الملاحظة على تستدعي ضرورة وضع استراتيجيات من قبل القسم لاستقطاب الذكور لمعالجة اختلاف نسبة توزيع الذكور عن الاناث.</span></p>
-<h1 id="منهجية-التعامل-مع-نسبة-عدد-الطلاب-للهيئة-التعلمية" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">منهجية التعامل مع نسبة عدد الطلاب للهيئة التعلمية</span></strong></h1>
-<h1 id="أولا-منهجية-احتساب-وتفصيل-نسبة-عدد-الطلاب-للهيئة-التعلمية-اعتمد-على-المتوسط-الإجمالي-المستخرج-من-قسمة-عدد-الطلبة-المقبولين-في-البرنامج-في-كل-عام-على-العدد-الإجمالي-للهيئة-التدريسية." class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>أولاً:</strong> منهجية احتساب وتفصيل نسبة عدد الطلاب للهيئة التعلمية اعتمد على المتوسط الإجمالي المستخرج من قسمة عدد الطلبة المقبولين في البرنامج في كل عام على العدد الإجمالي للهيئة التدريسية.</span></h1>
-<h1 id="ثانيا-بخصوص-أعداد-الهيئة-التعلمية-شهدت-أعداد-أعضاء-الهيئة-التعليمية-في-القسم-تغيرا-طفيفا-عبر-الأعوام-الثلاثة-الماضية-نتيجة-عوامل-تنظيمية-وأكاديمية-تمثلت-في-التقاعد-والاستقالة-وانتهاء-العقود-إضافة-إلى-الإجازات-العلمية-والتعيينات-الجديدة.-وقد-جاءت-الأعداد-على-النحو-الآتي" class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>ثانيا:</strong> بخصوص أعداد الهيئة التعلمية: شهدت أعداد أعضاء الهيئة التعليمية في القسم تغيراً طفيفاً عبر الأعوام الثلاثة الماضية نتيجة عوامل تنظيمية وأكاديمية، تمثلت في التقاعد، والاستقالة، وانتهاء العقود، إضافة إلى الإجازات العلمية والتعيينات الجديدة. وقد جاءت الأعداد على النحو الآتي:</span></h1>
+<h3 id="منهجية-التعامل-مع-نسبة-عدد-الطلاب-للهيئة-التعلمية" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">منهجية التعامل مع نسبة عدد الطلاب للهيئة التعلمية</span></strong></h3>
+<h3 id="أولا-منهجية-احتساب-وتفصيل-نسبة-عدد-الطلاب-للهيئة-التعلمية-اعتمد-على-المتوسط-الإجمالي-المستخرج-من-قسمة-عدد-الطلبة-المقبولين-في-البرنامج-في-كل-عام-على-العدد-الإجمالي-للهيئة-التدريسية." class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>أولاً:</strong> منهجية احتساب وتفصيل نسبة عدد الطلاب للهيئة التعلمية اعتمد على المتوسط الإجمالي المستخرج من قسمة عدد الطلبة المقبولين في البرنامج في كل عام على العدد الإجمالي للهيئة التدريسية.</span></h3>
+<h3 id="ثانيا-بخصوص-أعداد-الهيئة-التعلمية-شهدت-أعداد-أعضاء-الهيئة-التعليمية-في-القسم-تغيرا-طفيفا-عبر-الأعوام-الثلاثة-الماضية-نتيجة-عوامل-تنظيمية-وأكاديمية-تمثلت-في-التقاعد-والاستقالة-وانتهاء-العقود-إضافة-إلى-الإجازات-العلمية-والتعيينات-الجديدة.-وقد-جاءت-الأعداد-على-النحو-الآتي" class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>ثانيا:</strong> بخصوص أعداد الهيئة التعلمية: شهدت أعداد أعضاء الهيئة التعليمية في القسم تغيراً طفيفاً عبر الأعوام الثلاثة الماضية نتيجة عوامل تنظيمية وأكاديمية، تمثلت في التقاعد، والاستقالة، وانتهاء العقود، إضافة إلى الإجازات العلمية والتعيينات الجديدة. وقد جاءت الأعداد على النحو الآتي:</span></h3>
 <ul>
 <li><p><span dir="rtl">عام</span> 2023<span dir="rtl">: بلغ عدد أعضاء الهيئة التعليمية (</span>17<span dir="rtl">) عضواً.</span></p></li>
 <li><p><span dir="rtl">عام</span> 2024<span dir="rtl">: انخفض العدد إلى (</span>14<span dir="rtl">) عضواً بسبب تقاعد أحد أعضاء الهيئة، وانتهاء عقد عضو، واستقالة عضو آخر.</span></p></li>
 <li><p><span dir="rtl">عام</span> 2025<span dir="rtl">: بلغ العدد (</span>13<span dir="rtl">) عضواً نتيجة تقاعد أحد أعضاء الهيئة، وإجازة تفرغ علمي لعضوين، مقابل تعيين عضوين جديدين.</span></p></li>
 </ul>
 <p><span dir="rtl">وبناءً على ذلك، تم اعتماد عدد مستقبلي تقديري يبلغ (</span>15<span dir="rtl">) عضواً، باحتساب العدد الفعلي في عام</span> 2025 <span dir="rtl">وعودة عضوي الهيئة من إجازة التفرغ العلمي.</span></p>
-<h1 id="ثالثا-شهدت-نسبة-عدد-الطلاب-للهيئة-التعليمية-ارتفاعا-غير-مرغوب-فيه-في-2024-وصلت-إلى-60.7-بسبب-نقص-الكادر-الأكاديمي-تقاعد-واستقالة.-لمعالجة-هذا-التحدي-وضع-القسم-خطة-استراتيجية-لخفض-النسبة-بشكل-حاد-ومستدام-حيث-من-المتوقع-أن-تصل-إلى-38.3-في-عام-2027-وذلك-بفضل-القرار-الإداري-لتعزيز-الكادر-من-خلال-تعيين-عضوين-وعودة-عضوين-تدريس-مما-يؤكد-التزام-القسم-بتحسين-جودة-التفاعل-الأكاديمي-والالتزام-بمعايير-الاعتماد." class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>ثالثا:</strong> شهدت نسبة عدد الطلاب للهيئة التعليمية ارتفاعاً غير مرغوب فيه في</span> 2024 <span dir="rtl">(وصلت إلى</span> 60.7<span dir="rtl">) بسبب نقص الكادر الأكاديمي (تقاعد واستقالة). لمعالجة هذا التحدي، وضع القسم خطة استراتيجية لخفض النسبة بشكل حاد ومستدام، حيث من المتوقع أن تصل إلى</span> 38.3 <span dir="rtl">في عام</span> 2027<span dir="rtl">، وذلك بفضل القرار الإداري لتعزيز الكادر (من خلال: تعيين عضوين وعودة عضوين تدريس)، مما يؤكد التزام القسم بتحسين جودة التفاعل الأكاديمي والالتزام بمعايير الاعتماد.</span></h1></td>
-</tr>
-<tr class="even">
-<td><span dir="rtl"></span></td>
-</tr>
-</tbody>
-</table>
+<h3 id="ثالثا-شهدت-نسبة-عدد-الطلاب-للهيئة-التعليمية-ارتفاعا-غير-مرغوب-فيه-في-2024-وصلت-إلى-60.7-بسبب-نقص-الكادر-الأكاديمي-تقاعد-واستقالة.-لمعالجة-هذا-التحدي-وضع-القسم-خطة-استراتيجية-لخفض-النسبة-بشكل-حاد-ومستدام-حيث-من-المتوقع-أن-تصل-إلى-38.3-في-عام-2027-وذلك-بفضل-القرار-الإداري-لتعزيز-الكادر-من-خلال-تعيين-عضوين-وعودة-عضوين-تدريس-مما-يؤكد-التزام-القسم-بتحسين-جودة-التفاعل-الأكاديمي-والالتزام-بمعايير-الاعتماد." class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>ثالثا:</strong> شهدت نسبة عدد الطلاب للهيئة التعليمية ارتفاعاً غير مرغوب فيه في</span> 2024 <span dir="rtl">(وصلت إلى</span> 60.7<span dir="rtl">) بسبب نقص الكادر الأكاديمي (تقاعد واستقالة). لمعالجة هذا التحدي، وضع القسم خطة استراتيجية لخفض النسبة بشكل حاد ومستدام، حيث من المتوقع أن تصل إلى</span> 38.3 <span dir="rtl">في عام</span> 2027<span dir="rtl">، وذلك بفضل القرار الإداري لتعزيز الكادر (من خلال: تعيين عضوين وعودة عضوين تدريس)، مما يؤكد التزام القسم بتحسين جودة التفاعل الأكاديمي والالتزام بمعايير الاعتماد.</span></h3>
 <p><span dir="rtl">* يتم إدراج جدول منفصل للمقرر الرئيس ولكل فرع من فروع البرنامج</span></p>
-<p><strong>2.11.1 <span dir="rtl">تطور أعداد خريجي البرنامج</span></strong></p>
+<h3><strong>2.11.1 <span dir="rtl">تطور أعداد خريجي البرنامج</span></strong></h3>
 <p><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>3<span dir="rtl">)</span></strong></p>
-<h1 class="عنوان-جدول-المحتويات" id="تطور-أعداد-خريجي-البرنامج"><strong><span dir="rtl">تطور أعداد خريجي البرنامج</span></strong></h1>
-<table style="width:100%;">
-<colgroup>
-<col style="width: 40%">
-<col style="width: 18%">
-<col style="width: 1%">
-<col style="width: 17%">
-<col style="width: 1%">
-<col style="width: 21%">
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><strong><span dir="rtl">الخريجون</span></strong></td>
-<td><p><strong><span dir="rtl">قبل ثلاثة أعوام</span></strong></p>
-<h1 id="section-6" class="عنوان-جدول-المحتويات"><strong>(2022)</strong></h1></td>
-<td colspan="2"><p><strong><span dir="rtl">قبل عامين</span></strong></p>
-<h1 id="section-7" class="عنوان-جدول-المحتويات"><strong>(2023)</strong></h1></td>
-<td colspan="2"><p><strong><span dir="rtl">العام الماضي</span></strong></p>
-<h1 id="section-8" class="عنوان-جدول-المحتويات"><strong>(2024)</strong></h1></td>
+<h3 class="عنوان-جدول-المحتويات" id="تطور-أعداد-خريجي-البرنامج"><strong><span dir="rtl">تطور أعداد خريجي البرنامج</span></strong></h3>
+<table class="statistics-table statistics-table-wide">
+<thead><tr class="odd">
+<th scope="col"><span dir="rtl">الخريجون</span></th>
+<th colspan="2" scope="colgroup"><p><strong><span dir="rtl">قبل ثلاثة أعوام</span></strong></p>
+<h3 id="section-6" class="عنوان-جدول-المحتويات"><strong>(2022)</strong></h3></th>
+<th colspan="2" scope="colgroup"><p><strong><span dir="rtl">قبل عامين</span></strong></p>
+<h3 id="section-7" class="عنوان-جدول-المحتويات"><strong>(2023)</strong></h3></th>
+<th scope="col"><p><strong><span dir="rtl">العام الماضي</span></strong></p>
+<h3 id="section-8" class="عنوان-جدول-المحتويات"><strong>(2024)</strong></h3></th>
 </tr>
+</thead><tbody>
 <tr class="even">
-<td colspan="6"><strong><span dir="rtl">أعداد الخريجين</span></strong></td>
+<th colspan="6" scope="row"><span dir="rtl">أعداد الخريجين</span></th>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">بكالوريوس\\ اقتصاد ومصارف إسلامية</span></strong></td>
+<th scope="row"><span dir="rtl">بكالوريوس\\ اقتصاد ومصارف إسلامية</span></th>
 <td colspan="2">90</td>
 <td colspan="2">186</td>
 <td>250</td>
 </tr>
-<tr class="even">
-<td><strong><mark><span dir="rtl">المجموع</span></mark></strong></td>
-<td colspan="2"><strong><mark>90</mark></strong></td>
-<td colspan="2"><strong><mark>186</mark></strong></td>
-<td><strong><mark>250</mark></strong></td>
+<tr class="statistics-total">
+<th scope="row"><mark><span dir="rtl">المجموع</span></mark></th>
+<td colspan="2"><mark>90</mark></td>
+<td colspan="2"><mark>186</mark></td>
+<td><mark>250</mark></td>
 </tr>
 <tr class="odd">
-<td colspan="6"><strong><span dir="rtl">توظيف الخريجين</span></strong></td>
+<th colspan="6" scope="row"><span dir="rtl">توظيف الخريجين</span></th>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">عدد الموظفين من خريجي البرنامج</span></strong></td>
+<th scope="row"><span dir="rtl">عدد الموظفين من خريجي البرنامج</span></th>
 <td colspan="2"><span dir="rtl">غير متوفر</span></td>
 <td colspan="2"><span dir="rtl">غير متوفر</span></td>
 <td><span dir="rtl">غير متوفر</span></td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">نسبة الموظفين إلى إجمالي الخريجين</span></strong></td>
+<th scope="row"><span dir="rtl">نسبة الموظفين إلى إجمالي الخريجين</span></th>
 <td colspan="2">0%</td>
 <td colspan="2">0%</td>
 <td>0%</td>
 </tr>
 </tbody>
 </table>
-<h1 class="عنوان-جدول-المحتويات" id="مرفق-إحصائية-الخريجين-دائرة-القبول-والتسجيل"><strong><a href="https://yarmoukuniversity2014-my.sharepoint.com/:i:/g/personal/sharia_quality_yu_edu_jo/IQAi6NTiavZNSYPyM-lAJpveAf_Uf75QOKVl12Zr1ESXYTA?e=ncNx39"><span dir="rtl">مرفق إحصائية الخريجين\\ دائرة القبول والتسجيل</span></a></strong> </h1>
+<h3 class="عنوان-جدول-المحتويات" id="مرفق-إحصائية-الخريجين-دائرة-القبول-والتسجيل"><strong><a href="https://yarmoukuniversity2014-my.sharepoint.com/:i:/g/personal/sharia_quality_yu_edu_jo/IQAi6NTiavZNSYPyM-lAJpveAf_Uf75QOKVl12Zr1ESXYTA?e=ncNx39"><span dir="rtl">مرفق إحصائية الخريجين\\ دائرة القبول والتسجيل</span></a></strong> </h3>
 <p><strong><span dir="rtl">التعليق على بيانات</span></strong></p>
 <p><span dir="rtl"><strong>أولاً:</strong> يعد معدل توظيف الخريجين مؤشرا حيوياً لقياس مدى تحقيق البرنامج لأهدافه التعليمية، ومدى تلبية مخرجاته لاحتياجات سوق العمل، وأظهرت البيانات الحالية أن مؤشر التوظيف (عدد الموظفين ونسبتهم) غير متوفرة لجميع الدفعات المدرجة (</span>2022<span dir="rtl">-</span>2024<span dir="rtl">) بسبب عدم وجود آلية رسمية ومنتظمة لمسح ومتابعة الخريجين في الماضي، وتم ادراج نسبة صفر بالمئة (</span>0<span dir="rtl">%) في الجدول وذلك لغرض الإشارة إلى الفجوة في البيانات وليس لتمثيل معدل التوظيف الفعلي للخريجين.</span></p>
 <p><span dir="rtl"><strong>ثانياً:</strong> إدراكا لأهمية تحديد عدد الخريجين فسيعمد البرنامج إلى اتخاذ إجراءات تصحيحية تتمثل بإيجاد آلية تساعد البرنامج في توفير بيانات دقيقة بشأن التوظيف.</span></p>
-<p><strong>3.11.1 <span dir="rtl">معدل الطلبة الخريجين</span></strong></p>
+<h3><strong>3.11.1 <span dir="rtl">معدل الطلبة الخريجين</span></strong></h3>
 <p><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>4<span dir="rtl">)</span></strong></p>
-<h1 class="عنوان-جدول-المحتويات" id="معدل-الطلبة-الخريجين-للبرنامج"><strong><span dir="rtl">معدل الطلبة الخريجين للبرنامج</span></strong></h1>
-<table style="width:100%;">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 9%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-</colgroup>
-<tbody>
-<tr class="odd">
-<td colspan="2" rowspan="2"><span dir="rtl"></span></td>
-<td colspan="4"><strong><span dir="rtl">عام التخرج</span></strong></td>
+<h3 class="عنوان-جدول-المحتويات" id="معدل-الطلبة-الخريجين-للبرنامج"><strong><span dir="rtl">معدل الطلبة الخريجين للبرنامج</span></strong></h3>
+<table class="statistics-table statistics-table-wide">
+<thead><tr class="odd">
+<th colspan="2" rowspan="2" scope="colgroup"><span dir="rtl"></span></th>
+<th colspan="4" scope="colgroup"><span dir="rtl">عام التخرج</span></th>
 </tr>
 <tr class="even">
-<td><p><strong><span dir="rtl">قبل ثلاثة أعوام</span></strong></p>
-<h1 id="section-9" class="عنوان-جدول-المحتويات"><strong>(2022)</strong></h1></td>
-<td><p><strong><span dir="rtl">قبل عامين</span></strong></p>
-<h1 id="section-10" class="عنوان-جدول-المحتويات"><strong>(2023)</strong></h1></td>
-<td><p><strong><span dir="rtl">العام الماضي</span></strong></p>
-<h1 id="section-11" class="عنوان-جدول-المحتويات"><strong>(2024)</strong></h1></td>
-<td><p><strong><span dir="rtl">العام الحالي</span></strong></p>
-<h1 id="section-12" class="عنوان-جدول-المحتويات"><strong>(2025)</strong></h1></td>
+<th scope="col"><p><strong><span dir="rtl">قبل ثلاثة أعوام</span></strong></p>
+<h3 id="section-9" class="عنوان-جدول-المحتويات"><strong>(2022)</strong></h3></th>
+<th scope="col"><p><strong><span dir="rtl">قبل عامين</span></strong></p>
+<h3 id="section-10" class="عنوان-جدول-المحتويات"><strong>(2023)</strong></h3></th>
+<th scope="col"><p><strong><span dir="rtl">العام الماضي</span></strong></p>
+<h3 id="section-11" class="عنوان-جدول-المحتويات"><strong>(2024)</strong></h3></th>
+<th scope="col"><p><strong><span dir="rtl">العام الحالي</span></strong></p>
+<h3 id="section-12" class="عنوان-جدول-المحتويات"><strong>(2025)</strong></h3></th>
 </tr>
+</thead><tbody>
 <tr class="odd">
-<td rowspan="3"><strong><span dir="rtl">عدد طلاب الدفعة الذين بدأوا البرنامج</span></strong></td>
-<td><strong><span dir="rtl">الطلاب</span></strong></td>
+<th rowspan="3" scope="rowgroup"><span dir="rtl">عدد طلاب الدفعة الذين بدأوا البرنامج</span></th>
+<th scope="row"><span dir="rtl">الطلاب</span></th>
 <td>414</td>
 <td>377</td>
 <td>368</td>
 <td>313</td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">الطالبات</span></strong></td>
+<th scope="row"><span dir="rtl">الطالبات</span></th>
 <td>580</td>
 <td>540</td>
 <td>482</td>
 <td>412</td>
 </tr>
-<tr class="odd">
-<td><strong><span dir="rtl">الاجمالي</span></strong></td>
-<td><strong>994</strong></td>
-<td><strong>917</strong></td>
-<td><strong>850</strong></td>
-<td><strong>725</strong></td>
+<tr class="statistics-total">
+<th scope="row"><span dir="rtl">الاجمالي</span></th>
+<td>994</td>
+<td>917</td>
+<td>850</td>
+<td>725</td>
 </tr>
 <tr class="even">
-<td rowspan="3"><strong><span dir="rtl">عدد طلاب الدفعة الذين تخرجوا من البرنامج</span></strong></td>
-<td><strong><span dir="rtl">الطلاب</span></strong></td>
+<th rowspan="3" scope="rowgroup"><span dir="rtl">عدد طلاب الدفعة الذين تخرجوا من البرنامج</span></th>
+<th scope="row"><span dir="rtl">الطلاب</span></th>
 <td>25</td>
 <td>52</td>
 <td>92</td>
 <td><span dir="rtl">---</span></td>
 </tr>
 <tr class="odd">
-<td><strong><span dir="rtl">الطالبات</span></strong></td>
+<th scope="row"><span dir="rtl">الطالبات</span></th>
 <td>65</td>
 <td>134</td>
 <td>158</td>
 <td><span dir="rtl">---</span></td>
 </tr>
-<tr class="even">
-<td><strong><span dir="rtl">الاجمالي</span></strong></td>
-<td><strong>90</strong></td>
-<td><strong>186</strong></td>
-<td><strong>250</strong></td>
-<td><strong><span dir="rtl">---</span></strong></td>
+<tr class="statistics-total">
+<th scope="row"><span dir="rtl">الاجمالي</span></th>
+<td>90</td>
+<td>186</td>
+<td>250</td>
+<td><span dir="rtl">---</span></td>
 </tr>
 <tr class="odd">
-<td rowspan="3"><strong><span dir="rtl">معدل التخرج</span></strong></td>
-<td><strong><span dir="rtl">الطلاب</span></strong></td>
+<th rowspan="3" scope="rowgroup"><span dir="rtl">معدل التخرج</span></th>
+<th scope="row"><span dir="rtl">الطلاب</span></th>
 <td>6.04</td>
 <td>13.79</td>
 <td>25.00</td>
 <td><span dir="rtl">---</span></td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">الطالبات</span></strong></td>
+<th scope="row"><span dir="rtl">الطالبات</span></th>
 <td>11.21</td>
 <td>24.81</td>
 <td>32.78</td>
 <td><span dir="rtl">---</span></td>
 </tr>
-<tr class="odd">
-<td><strong><span dir="rtl">الاجمالي</span></strong></td>
-<td><strong>9.05</strong></td>
-<td><strong>20.28</strong></td>
-<td><strong>29.41</strong></td>
-<td><strong><span dir="rtl">---</span></strong></td>
+<tr class="statistics-total">
+<th scope="row"><span dir="rtl">الاجمالي</span></th>
+<td>9.05</td>
+<td>20.28</td>
+<td>29.41</td>
+<td><span dir="rtl">---</span></td>
 </tr>
-<tr class="even">
-<td colspan="6"><p><strong><span dir="rtl">الشكل رقم (</span>0<span dir="rtl">-</span>4<span dir="rtl">)</span></strong></p>
-<p><strong><span dir="rtl">معدل الطلبة الخريجين للبرنامج</span></strong></p></td>
-</tr>
+
 <tr class="odd">
-<td colspan="6"><h1 id="مرفق-إحصائية-المقبولين-في-البرنامج-دائرة-القبول-والتسجيل-1" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">مرفق إحصائية المقبولين في البرنامج\\ دائرة القبول والتسجيل</span></strong></h1>
-<h1 id="مرفق-إحصائية-الخريجين-دائرة-القبول-والتسجيل-1" class="عنوان-جدول-المحتويات"><a href="https://yarmoukuniversity2014-my.sharepoint.com/:i:/g/personal/sharia_quality_yu_edu_jo/IQAi6NTiavZNSYPyM-lAJpveAf_Uf75QOKVl12Zr1ESXYTA?e=ncNx39"><strong><span dir="rtl">مرفق إحصائية الخريجين\\ دائرة القبول والتسجيل</span></strong></a> </h1>
+<td colspan="6">
+<h3 id="مرفق-إحصائية-الخريجين-دائرة-القبول-والتسجيل-1" class="عنوان-جدول-المحتويات"><a href="https://yarmoukuniversity2014-my.sharepoint.com/:i:/g/personal/sharia_quality_yu_edu_jo/IQAi6NTiavZNSYPyM-lAJpveAf_Uf75QOKVl12Zr1ESXYTA?e=ncNx39"><strong><span dir="rtl">مرفق إحصائية الخريجين\\ دائرة القبول والتسجيل</span></strong></a> </h3>
 <p><strong><span dir="rtl">التعليق على البيانات:</span></strong></p>
 <p><span dir="rtl"><strong>أولا:</strong> فيما يتعلق بالإحصائيات الخاصة بالعام الحالي (</span>2025<span dir="rtl">)، فهي غير متوفرة حتى تاريخه، إذ أعدت هذه الإحصائيات قبل تخرج أي طالب من طلبة دفعة</span> 2025 <span dir="rtl">من البرنامج</span></p>
 <p><span dir="rtl"><strong>ثانيا:</strong> تظهر البيانات الخاصة بمعدل تخرج الدفع اتجاها إيجابيا ومتسارعا على مدار الأعوام الثلاثة الماضية، حيث ارتفع المعدل الكلي من (</span>9.05<span dir="rtl">) لدفعة عام</span> 2022 <span dir="rtl">ليصل إلى (</span>29.41<span dir="rtl">) لدفعة عام</span> 2024<span dir="rtl">، ويمثل هذا الارتفاع قفزة نوعية تعكس تحسنا ملحوظا في قدرة البرنامج على الاحتفاظ بالطلاب واستكمالهم لمتطلبات التخرج بنجاح، مما قد يشير إلى فعالية الاستراتيجيات الأكاديمية وخدمات الدعم الطلابي المطبقة مؤخرا.</span></p>
@@ -834,48 +734,34 @@ const reportContent = {
 </tr>
 </tbody>
 </table>
-<p>1.11.1 <span dir="rtl">أعداد هيئة التدريس</span></p>
-<h1 class="عنوان-جدول-المحتويات" id="الجدول-رقم-0-5-أعداد-هيئة-التدريس"><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>5<span dir="rtl">) أعداد هيئة التدريس</span></strong></h1>
-<table style="width:100%;">
-<colgroup>
-<col style="width: 18%">
-<col style="width: 0%">
-<col style="width: 13%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-</colgroup>
+<h3>1.11.1 <span dir="rtl">أعداد هيئة التدريس</span></h3>
+<h3 class="عنوان-جدول-المحتويات" id="الجدول-رقم-0-5-أعداد-هيئة-التدريس"><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>5<span dir="rtl">) أعداد هيئة التدريس</span></strong></h3>
+<table class="statistics-table statistics-table-wide">
 <thead>
 <tr class="header">
-<th colspan="2" rowspan="2"><span dir="rtl"></span></th>
-<th rowspan="2"><strong><span dir="rtl">هيئة التدريس</span></strong></th>
-<th colspan="3"><strong><span dir="rtl">أردني</span></strong></th>
-<th colspan="3"><strong><span dir="rtl">غير أردني</span></strong></th>
-<th colspan="3"><p><strong><span dir="rtl">متوسط عبء التدريس</span></strong></p>
+<th colspan="2" rowspan="2" scope="colgroup"><span dir="rtl"></span></th>
+<th rowspan="2" scope="col"><span dir="rtl">هيئة التدريس</span></th>
+<th colspan="3" scope="colgroup"><span dir="rtl">أردني</span></th>
+<th colspan="3" scope="colgroup"><span dir="rtl">غير أردني</span></th>
+<th colspan="3" scope="colgroup"><p><strong><span dir="rtl">متوسط عبء التدريس</span></strong></p>
 <p><span dir="rtl"><strong>لإجمالي هيئة التدريس</strong></span></p></th>
 </tr>
 <tr class="odd">
-<th><strong><span dir="rtl">ذكور</span></strong></th>
-<th><strong><span dir="rtl">إناث</span></strong></th>
-<th><strong><span dir="rtl">إجمالي</span></strong></th>
-<th><strong><span dir="rtl">ذكور</span></strong></th>
-<th><strong><span dir="rtl">إناث</span></strong></th>
-<th><strong><span dir="rtl">إجمالي</span></strong></th>
-<th><strong><span dir="rtl">ذكور</span></strong></th>
-<th><strong><span dir="rtl">إناث</span></strong></th>
-<th><strong><span dir="rtl">إجمالي</span></strong></th>
+<th scope="col"><span dir="rtl">ذكور</span></th>
+<th scope="col"><span dir="rtl">إناث</span></th>
+<th scope="col"><span dir="rtl">إجمالي</span></th>
+<th scope="col"><span dir="rtl">ذكور</span></th>
+<th scope="col"><span dir="rtl">إناث</span></th>
+<th scope="col"><span dir="rtl">إجمالي</span></th>
+<th scope="col"><span dir="rtl">ذكور</span></th>
+<th scope="col"><span dir="rtl">إناث</span></th>
+<th scope="col"><span dir="rtl">إجمالي</span></th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td rowspan="5"><strong><span dir="rtl">أعضاء هيئة التدريس</span></strong></td>
-<td colspan="2"><strong><span dir="rtl">أستاذ</span></strong></td>
+<th rowspan="5" scope="rowgroup"><span dir="rtl">أعضاء هيئة التدريس</span></th>
+<th colspan="2" scope="row"><span dir="rtl">أستاذ</span></th>
 <td>8</td>
 <td>1</td>
 <td>9</td>
@@ -884,10 +770,10 @@ const reportContent = {
 <td><span dir="rtl">---</span></td>
 <td>9</td>
 <td>9</td>
-<td><strong>18</strong></td>
+<td>18</td>
 </tr>
 <tr class="even">
-<td colspan="2"><strong><span dir="rtl">أستاذ مشارك</span></strong></td>
+<th colspan="2" scope="row"><span dir="rtl">أستاذ مشارك</span></th>
 <td>2</td>
 <td>1</td>
 <td>3</td>
@@ -896,10 +782,10 @@ const reportContent = {
 <td><span dir="rtl">---</span></td>
 <td>12</td>
 <td>12</td>
-<td><strong>24</strong></td>
+<td>24</td>
 </tr>
 <tr class="odd">
-<td colspan="2"><strong><span dir="rtl">أستاذ مساعد</span></strong></td>
+<th colspan="2" scope="row"><span dir="rtl">أستاذ مساعد</span></th>
 <td><span dir="rtl">---</span></td>
 <td><span dir="rtl">---</span></td>
 <td><span dir="rtl">---</span></td>
@@ -908,10 +794,10 @@ const reportContent = {
 <td><span dir="rtl">---</span></td>
 <td><span dir="rtl">---</span></td>
 <td><span dir="rtl">---</span></td>
-<td><strong><span dir="rtl">---</span></strong></td>
+<td><span dir="rtl">---</span></td>
 </tr>
 <tr class="even">
-<td colspan="2"><strong><span dir="rtl">محاضر متفرغ</span></strong></td>
+<th colspan="2" scope="row"><span dir="rtl">محاضر متفرغ</span></th>
 <td><span dir="rtl">---</span></td>
 <td>2</td>
 <td>2</td>
@@ -920,47 +806,47 @@ const reportContent = {
 <td><span dir="rtl">---</span></td>
 <td><span dir="rtl">---</span></td>
 <td>12</td>
-<td><strong>12</strong></td>
+<td>12</td>
 </tr>
-<tr class="odd">
-<td colspan="2"><strong><span dir="rtl">الإجمالي</span></strong></td>
-<td><strong>10</strong></td>
-<td><strong>4</strong></td>
-<td><strong>14</strong></td>
-<td><strong><span dir="rtl">---</span></strong></td>
-<td><strong><span dir="rtl">---</span></strong></td>
-<td><strong><span dir="rtl">---</span></strong></td>
-<td><strong>21</strong></td>
-<td><strong>33</strong></td>
-<td><strong>54</strong></td>
-</tr>
-<tr class="even">
-<td rowspan="4"><strong><span dir="rtl">أعضاء هيئة التدريس من غير حملة الدكتوراه</span></strong></td>
-<td colspan="2"><strong><span dir="rtl">محاضر</span></strong></td>
+<tr class="statistics-total">
+<th colspan="2" scope="row"><span dir="rtl">الإجمالي</span></th>
+<td>10</td>
+<td>4</td>
+<td>14</td>
 <td><span dir="rtl">---</span></td>
 <td><span dir="rtl">---</span></td>
 <td><span dir="rtl">---</span></td>
-<td><span dir="rtl">---</span></td>
-<td><span dir="rtl">---</span></td>
-<td><span dir="rtl">---</span></td>
-<td><span dir="rtl">---</span></td>
-<td><span dir="rtl">---</span></td>
-<td><strong><span dir="rtl">---</span></strong></td>
-</tr>
-<tr class="odd">
-<td colspan="2"><strong><span dir="rtl">معيد</span></strong></td>
-<td><span dir="rtl">---</span></td>
-<td><span dir="rtl">---</span></td>
-<td><span dir="rtl">---</span></td>
-<td><span dir="rtl">---</span></td>
-<td><span dir="rtl">---</span></td>
-<td><span dir="rtl">---</span></td>
-<td><span dir="rtl">---</span></td>
-<td><span dir="rtl">---</span></td>
-<td><strong><span dir="rtl">---</span></strong></td>
+<td>21</td>
+<td>33</td>
+<td>54</td>
 </tr>
 <tr class="even">
-<td colspan="2"><strong><span dir="rtl">مدرس</span></strong></td>
+<th rowspan="4" scope="rowgroup"><span dir="rtl">أعضاء هيئة التدريس من غير حملة الدكتوراه</span></th>
+<th colspan="2" scope="row"><span dir="rtl">محاضر</span></th>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+</tr>
+<tr class="odd">
+<th colspan="2" scope="row"><span dir="rtl">معيد</span></th>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+</tr>
+<tr class="even">
+<th colspan="2" scope="row"><span dir="rtl">مدرس</span></th>
 <td><span dir="rtl">---</span></td>
 <td>1</td>
 <td>1</td>
@@ -969,71 +855,65 @@ const reportContent = {
 <td><span dir="rtl">---</span></td>
 <td><span dir="rtl">---</span></td>
 <td>15</td>
-<td><strong>15</strong></td>
+<td>15</td>
 </tr>
-<tr class="odd">
-<td colspan="2"><strong><span dir="rtl">الإجمالي</span></strong></td>
-<td><strong><span dir="rtl">---</span></strong></td>
-<td><strong>1</strong></td>
-<td><strong>1 <span dir="rtl"></span></strong></td>
-<td><strong><span dir="rtl">---</span></strong></td>
-<td><strong><span dir="rtl">---</span></strong></td>
-<td><strong><span dir="rtl">---</span></strong></td>
-<td><strong><span dir="rtl">---</span></strong></td>
-<td><strong>15</strong></td>
-<td><strong>15</strong></td>
+<tr class="statistics-total">
+<th colspan="2" scope="row"><span dir="rtl">الإجمالي</span></th>
+<td><span dir="rtl">---</span></td>
+<td>1</td>
+<td>1 <span dir="rtl"></span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td>15</td>
+<td>15</td>
 </tr>
 </tbody>
 </table>
 <p><span dir="rtl"><strong>التعليق على البيانات:</strong> يظهر الجدول أن اجمالي عدد أعضاء هيئة التدريس الحاصلين على الدكتوراه، وغير الحاصلين عليها يعادل</span> 15 <span dir="rtl">عضوا، وتتركز جميعهم ضمن فئة الأردني، وتعد تركيبة هيئة التدريس قوية من حيث الرتب الاكاديمية، حيث أن ما يقارب نصف الهيئة بل أكثر يحملون رتبة أستاذ مشارك، وأستاذ. لكن هنالك تحد واضح في عدم وجود أعضاء هيئة تدريس من حملة الجنسيات غير الأردني، وهنالك تفاوت بين الجنسين، فأعداد هيئة التدريس الذكور أعلى من الإناث. <a href="https://yarmoukuniversity2014-my.sharepoint.com/:f:/g/personal/sharia_quality_yu_edu_jo/IgBpXJou912fS56cmE_DlSskAZRH5XEtVL7qm5ra4ca9YPU?e=wGwF9s"><strong>مرفق المقررات التي يدرسها عضو هيئة التدريس</strong></a>/ <a href="https://yarmoukuniversity2014-my.sharepoint.com/:f:/g/personal/sharia_quality_yu_edu_jo/IgBpXJou912fS56cmE_DlSskAZRH5XEtVL7qm5ra4ca9YPU?e=wGwF9s"><strong>مرفق العبء الدراسي الخاص بالقسم</strong></a>/ <a href="https://aqac.yu.edu.jo/index.php/en/2023-05-28-10-11-24"><strong>نماذج العبء التدريسي على موقع الجامعة</strong></a>/ <a href="https://sharia.yu.edu.jo/index.php/islamiceco-acad-ar"><strong>أعضاء الهيئة التدريسية على موقع الجامعة</strong></a></span></p>
-<p><strong><span dir="rtl">تصنيف هيئة التدريس وفقاً (متفرغ / غير متفرغ)</span></strong></p>
+<h3><strong><span dir="rtl">تصنيف هيئة التدريس وفقاً (متفرغ / غير متفرغ)</span></strong></h3>
 <p><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>6<span dir="rtl">)</span></strong></p>
-<h1 class="عنوان-جدول-المحتويات" id="تصنيف-أعضاء-هيئة-التدريس"><strong><span dir="rtl">تصنيف أعضاء هيئة التدريس</span></strong></h1>
-<table>
-<colgroup>
-<col style="width: 28%">
-<col style="width: 23%">
-<col style="width: 22%">
-<col style="width: 25%">
-</colgroup>
+<h3 class="عنوان-جدول-المحتويات" id="تصنيف-أعضاء-هيئة-التدريس"><strong><span dir="rtl">تصنيف أعضاء هيئة التدريس</span></strong></h3>
+<table class="statistics-table">
 <thead>
 <tr class="header">
-<th rowspan="3"><strong><span dir="rtl">هيئة التدريس</span></strong></th>
-<th colspan="3"><span dir="rtl"></span></th>
+<th rowspan="3" scope="col"><span dir="rtl">هيئة التدريس</span></th>
+<th colspan="3" scope="colgroup"><span dir="rtl"></span></th>
 </tr>
 <tr class="odd">
-<th rowspan="2"><strong><span dir="rtl">متفرغ</span></strong></th>
-<th colspan="2"><strong><span dir="rtl">غير متفرغ</span></strong></th>
+<th rowspan="2" scope="col"><span dir="rtl">متفرغ</span></th>
+<th colspan="2" scope="colgroup"><span dir="rtl">غير متفرغ</span></th>
 </tr>
 <tr class="header">
-<th><strong><span dir="rtl">العدد</span></strong></th>
-<th><strong><span dir="rtl">ما يعادله بالدوام الكامل</span></strong></th>
+<th scope="col"><span dir="rtl">العدد</span></th>
+<th scope="col"><span dir="rtl">ما يعادله بالدوام الكامل</span></th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong><span dir="rtl">ذكور</span></strong></td>
+<th scope="row"><span dir="rtl">ذكور</span></th>
 <td>10</td>
 <td><span dir="rtl">---</span></td>
 <td><span dir="rtl">---</span></td>
 </tr>
 <tr class="even">
-<td><strong><span dir="rtl">إناث</span></strong></td>
+<th scope="row"><span dir="rtl">إناث</span></th>
 <td>5</td>
 <td><span dir="rtl">---</span></td>
 <td><span dir="rtl">---</span></td>
 </tr>
-<tr class="odd">
-<td><strong><span dir="rtl">الإجمالي</span></strong></td>
+<tr class="statistics-total">
+<th scope="row"><span dir="rtl">الإجمالي</span></th>
 <td>15</td>
 <td><span dir="rtl">---</span></td>
 <td><span dir="rtl">---</span></td>
 </tr>
 </tbody>
 </table>
-<h1 class="عنوان-جدول-المحتويات" id="مرفق-العبء-الدراسي"><a href="https://yarmoukuniversity2014-my.sharepoint.com/:f:/g/personal/sharia_quality_yu_edu_jo/IgBpXJou912fS56cmE_DlSskAZRH5XEtVL7qm5ra4ca9YPU?e=wGwF9s"><strong><span dir="rtl">مرفق العبء الدراسي</span></strong></a></h1>
-<h1 class="عنوان-جدول-المحتويات" id="نماذج-العبء-التدريسي-على-موقع-الجامعة"><a href="https://aqac.yu.edu.jo/index.php/en/2023-05-28-10-11-24"><strong><span dir="rtl">نماذج العبء التدريسي على موقع الجامعة</span></strong></a></h1>
-<h1 class="عنوان-جدول-المحتويات" id="أعضاء-الهيئة-التدريسية-على-موقع-الجامعة"><strong><span dir="rtl"><a href="https://sharia.yu.edu.jo/index.php/islamiceco-acad-ar">أعضاء الهيئة التدريسية على موقع الجامعة</a></span></strong> </h1>
+<h3 class="عنوان-جدول-المحتويات" id="مرفق-العبء-الدراسي"><a href="https://yarmoukuniversity2014-my.sharepoint.com/:f:/g/personal/sharia_quality_yu_edu_jo/IgBpXJou912fS56cmE_DlSskAZRH5XEtVL7qm5ra4ca9YPU?e=wGwF9s"><strong><span dir="rtl">مرفق العبء الدراسي</span></strong></a></h3>
+<h3 class="عنوان-جدول-المحتويات" id="نماذج-العبء-التدريسي-على-موقع-الجامعة"><a href="https://aqac.yu.edu.jo/index.php/en/2023-05-28-10-11-24"><strong><span dir="rtl">نماذج العبء التدريسي على موقع الجامعة</span></strong></a></h3>
+<h3 class="عنوان-جدول-المحتويات" id="أعضاء-الهيئة-التدريسية-على-موقع-الجامعة"><strong><span dir="rtl"><a href="https://sharia.yu.edu.jo/index.php/islamiceco-acad-ar">أعضاء الهيئة التدريسية على موقع الجامعة</a></span></strong> </h3>
 <ol type="1">
 <li><p><span dir="rtl">التقويم العام للبيانات الإحصائية للبرنامج التعليمي:</span></p></li>
 </ol>
@@ -1120,6 +1000,64 @@ const reportContent = {
 <p><span dir="rtl">أظهرت نتائج القياس البعدي تحسنا تدريجيا في بعض المؤشرات، خاصة المتعلقة بالاستقرار الأكاديمي وتوازن الموارد.</span></p>
 <p><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>7<span dir="rtl">)</span></p>
 <p><span dir="rtl">نتائج المؤشرات بعد التحسين</span></p>
+<table class="statistics-table">
+<thead><tr class="odd">
+<th scope="col"><h3 id="المؤشر" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">المؤشر</span></strong></h3></th>
+<th scope="col"><h3 id="النتيجة-المتوقعة-لعام-2027" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">النتيجة المتوقعة لعام</span> 2027</strong></h3></th>
+</tr>
+</thead><tbody>
+<tr class="even">
+<th scope="row"><h3 id="العدد-الكلي-للطلاب-الملتحقين" class="عنوان-جدول-المحتويات"><span dir="rtl">العدد الكلي للطلاب الملتحقين</span></h3></th>
+<td><h3 id="طالبا-تنبؤ-بانكماش-مستمر-بناء-على-الاتجاه-التاريخي" class="عنوان-جدول-المحتويات">575 <span dir="rtl">طالبا (تنبؤ بانكماش مستمر بناء على الاتجاه التاريخي)</span></h3></td>
+</tr>
+<tr class="odd">
+<th scope="row"><h3 id="نسبة-عدد-الطلاب-للهيئة-التدريسية-الإجمالي" class="عنوان-جدول-المحتويات"><span dir="rtl">نسبة عدد الطلاب للهيئة التدريسية (الإجمالي)</span></h3></th>
+<td><h3 id="انخفاض-حاد-ومستدام" class="عنوان-جدول-المحتويات">38.3 (<span dir="rtl">انخفاض حاد ومستدام</span>)</h3></td>
+</tr>
+<tr class="even">
+<th scope="row"><h3 id="متوسط-عدد-الطلاب-في-الشعب-الدراسية-الإجمالي" class="عنوان-جدول-المحتويات"><span dir="rtl">متوسط عدد الطلاب في الشعب الدراسية (الإجمالي)</span></h3></th>
+<td><h3 id="استقرار-مخطط" class="عنوان-جدول-المحتويات">47.0 (<span dir="rtl">استقرار مخطط</span>)</h3></td>
+</tr>
+<tr class="odd">
+<th scope="row"><h3 id="عدد-أعضاء-هيئة-التدريس" class="عنوان-جدول-المحتويات"><span dir="rtl">عدد أعضاء هيئة التدريس</span></h3></th>
+<td><h3 id="عضوا-بناء-على-عودة-الأعضاء-من-الاجازة" class="عنوان-جدول-المحتويات">15 <span dir="rtl">عضوا (بناء على عودة الأعضاء من الاجازة)</span></h3></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong><span dir="rtl">النتائج والمقارنة بين القياسين (قبل التحسين، بعد التحسين).</span></strong></p></li>
+</ul>
+<p><span dir="rtl">تشير النتائج إلى تحسن نسبي في الأداء العام، مع بقاء بعض المؤشرات التي تتطلب استمرارية في خطط التحسين.</span></p>
+<p><span dir="rtl">قبلياً: انخفاض أعداد الطلبة، وارتفاع العبء التدريسي، وضعف بيانات الخريجين.</span></p>
+<p><span dir="rtl">بعدياً: تحسن الاستدامة العددية، وانخفاض العبء التدريسي، وتحسن في معدلات التخرج.</span></p>
+<p><strong><span dir="rtl">أهم التوصيات والمقترحات.</span></strong></p>
+<p><span dir="rtl">معالجة التباين النوعي من خلال وضع استراتيجيات مستهدفة لاستقطاب الذكور وتقديم دعم أكاديمي خاص لرفع معدل تخرجهم ليقترب من مستوى الطالبات، واعتماد خطة استقطاب متعددة المسارات محليا ودوليا، وكذلك التوثيق الوظيفي من خلال البدء الفوري في جمع وتوثيق بيانات توظيف الخريجين ونسبتهم لأغراض الاعتماد والمقارنة، وتطوير استراتيجيات تسويقية الكترونية للمنصات المفضلة من قبل المرحلة العمرية المستهدفة لاستقطاب الطلبة، وتعزيز التعاون مع المجتمع المحلي بعقد اتفاقيات مختلفة، إضافة لتشجيع الطلبة على الانخراط في سوق العمل بعمل مشروعات ومبادرات فردية، والاستمرار في تعزيز جودة الكادر الأكاديمي كمياً ونوعياً، وأخيراً ربط البرنامج بسوق العمل عبر شراكات التدريب والتوظيف.</span></p>
+<p><strong><span dir="rtl">النتائج :</span></strong></p>
+<p><span dir="rtl">تعد زيادة أعداد الطلبة في البرنامج وتطورها دليلًا على نجاح البرنامج، كما يبين مؤشر رضا الطلبة وأعضاء هيئة التدريس عن البرنامج ارتفاع مستوى الرضا لديهم عمومًا.</span></p>
+`,
+  },
+  'study-process': {
+    content: `
+<p><span dir="rtl">أُعِدَّ تقرير الدراسة الذاتية بإشراف رئيس قسم الاقتصاد والمصارف الإسلامية، الأستاذ الدكتور إبراهيم عبادة، والدكتورة خلود طنش، بناءً على توجيهات العميد ومساعده لشؤون ضمان الجودة، وقد ساهم أعضاء هيئة التدريس بفاعلية في هذه العملية من خلال تشكيل لجان فرعية، كُلِّفت كلٌّ منها بمعالجة معايير الاعتماد المحددة، وفقًا لخبرة وتجربة أعضائها.</span></p>
+<p><span dir="rtl">بدأت عملية الإعداد بجمع البيانات وتنظيم سير العمل، واستُخدمت نماذج معتمدة لضمان توافقها مع معايير الاعتماد الوطنية. وكانت اللجان الفرعية مسؤولة عن صياغة الأقسام الأولية من التقرير وفقًا للمعايير المطلوبة. وعُقدت اجتماعات أسبوعية بين رؤساء اللجان لمناقشة التقدم المُحرز، ومشاركة المستجدات، وحل الإشكالات التي قد تنشأ خلال مرحلة الصياغة بشكل منهجي.</span></p>
+<p><span dir="rtl">وبعد التجميع الأولي، خضع التقرير لمرحلة مراجعة وتنقيح. راجعت الدكتورة خلود طنش المسودة الأولية وأجرت التعديلات اللازمة لتحسين وضوحها وتماسكها. ثمََ تمت مواءمة التقرير مع ملاحقه، وأُدرجت ملاحظات أعضاء هيئة التدريس في المراجعات اللاحقة لضمان اكتماله ودقته.</span></p>
+`,
+  },
+  'study-benchmarks': {
+    content: `
+<p><span dir="rtl">قام برنامج بكالوريوس الاقتصاد والمصارف الإسلامية بجمع البيانات والوثائق الخاصة بالبرنامج خلال الأعوام الخمس الماضية وتحليلها، إذ عمد إلى مقارنة البرنامج بمرجعيات محلية وإقليمية ودولية، وكذلك مقارنة أداء البرنامج بمعايير الجودة المعتمدة والتي تصدر عن هيئة اعتماد مؤسسات التعليم العالي، والتعديل عليها بشكل دوري، إضافة للتعاون مع الشركاء من الأطراف المعنية من أرباب العمل والمجتمع المحلي والخبراء على مستوى الأردن والعالم العربي، وعقد الشراكات لاستقطاب الطلبة الدوليين.</span></p>
+<p><span dir="rtl">ويعتمد البرنامج أيضًا على المقارنة المرجعية مع برامج مماثلة في كليات الشريعة بالجامعات المحلية والإقليمية والدولية، وتشمل هذه المقارنات مراجعة المناهج واستراتيجيات التدريس، وتحليل الفجوات، وتحديد مجالات التحسين، ويتم جمع البيانات وتحليلها باستخدام أدوات منهجية مثل تحليل</span> SWOT<span dir="rtl">، لاستنتاج نقاط القوة والضعف، وتطبيق التوصيات على السياسات والخطط الدراسية والممارسات المستقبلية للبرنامج.</span></p>
+`,
+  },
+  'study-method': {
+    content: `
+<p>يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةمعايير قياسية لإجراءات المقارنات المرجعية للبرنامج نفسه في الكلية وفي الكليات المناظرة في الجامعات الأخرى؛ وعمد البرنامج إلى تحديد المعايير والمؤشرات التي تستخدم في المقارنة المرجعية لأقسام الاقتصاد والمصارف الإسلاميةفي كليات الشريعة والاتصال بالجامعات المحلية والإقليمية والعالمية، وتتمثل المقارنات المرجعية من خلال العديد من الإجراءات كمتابعة نتائج اختبارات الكفاءة المعرفية لطلبة الجامعة، وإختيار المؤسسات المرجعية المحلية والدولية من خلال تحديد برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةفي الجامعات الأخرى وإجراء المقارنات اللازمة على أساسها، كما يلتزم برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةبإستخدام أدوات مختلفة لإجراء المقارنات المرجعية اللازمة كمراجعة المناهج التدريسية واستراتيجات التدريس المستخدمة واستخدام أدوات تحليل مناسبة لتقييم الفجوات وتحديد مجالات التحسين.</p>
+<p>يقوم البرنامج بتوضيح الإجراءات المتبعة لجمع البيانات وتحليلها وتقييم المؤهل بناءً على المقارنة المرجعية، ولجأ إلى تحليل نتائج المقارنة المرجعية لتحديد نقاط القوة والضعف في المؤهل من خلال التحليل الرباعي (SWOT)؛ ويقدم البرنامج تقريراً لمناقشة النتائج وظهر مدى توافق المؤهل مع مؤهلات إقليمية أو دولية من خلال المقارنات المرجعية، وتم تحليل البيانات المجمعة ومناقشتها وتوثيقها بمحاضر اجتماعات مجالس الحاكمية؛ لفهم النتائج واستخلاص الاستنتاجات، وكذلك استنتاج توصيات مستندة إلى نتائج وتحليلات المقارنة المرجعية، وتطبيق هذه التوصيات في السياسات والإجراءات والممارسات المستقبلية لتحسين الأداء والجودة، منها تعديل خطة البرنامج، وتعديل الخطة الدراسية للبرنامج بشكل دوري ومستمر.</p>
+`,
+  },
+  'study-indicators': {
+    content: `
+<p><span dir="rtl">أظهرت نتائج القياس البعدي تحسنا تدريجيا في بعض المؤشرات، خاصة المتعلقة بالاستقرار الأكاديمي وتوازن الموارد.</span></p>
 <table>
 <colgroup>
 <col style="width: 43%">
@@ -1148,16 +1086,49 @@ const reportContent = {
 </tr>
 </tbody>
 </table>
-<ul>
-<li><p><strong><span dir="rtl">النتائج والمقارنة بين القياسين (قبل التحسين، بعد التحسين).</span></strong></p></li>
-</ul>
 <p><span dir="rtl">تشير النتائج إلى تحسن نسبي في الأداء العام، مع بقاء بعض المؤشرات التي تتطلب استمرارية في خطط التحسين.</span></p>
 <p><span dir="rtl">قبلياً: انخفاض أعداد الطلبة، وارتفاع العبء التدريسي، وضعف بيانات الخريجين.</span></p>
 <p><span dir="rtl">بعدياً: تحسن الاستدامة العددية، وانخفاض العبء التدريسي، وتحسن في معدلات التخرج.</span></p>
-<p><strong><span dir="rtl">أهم التوصيات والمقترحات.</span></strong></p>
-<p><span dir="rtl">معالجة التباين النوعي من خلال وضع استراتيجيات مستهدفة لاستقطاب الذكور وتقديم دعم أكاديمي خاص لرفع معدل تخرجهم ليقترب من مستوى الطالبات، واعتماد خطة استقطاب متعددة المسارات محليا ودوليا، وكذلك التوثيق الوظيفي من خلال البدء الفوري في جمع وتوثيق بيانات توظيف الخريجين ونسبتهم لأغراض الاعتماد والمقارنة، وتطوير استراتيجيات تسويقية الكترونية للمنصات المفضلة من قبل المرحلة العمرية المستهدفة لاستقطاب الطلبة، وتعزيز التعاون مع المجتمع المحلي بعقد اتفاقيات مختلفة، إضافة لتشجيع الطلبة على الانخراط في سوق العمل بعمل مشروعات ومبادرات فردية، والاستمرار في تعزيز جودة الكادر الأكاديمي كمياً ونوعياً، وأخيراً ربط البرنامج بسوق العمل عبر شراكات التدريب والتوظيف.</span></p>
-<p><strong><span dir="rtl">النتائج :</span></strong></p>
 <p><span dir="rtl">تعد زيادة أعداد الطلبة في البرنامج وتطورها دليلًا على نجاح البرنامج، كما يبين مؤشر رضا الطلبة وأعضاء هيئة التدريس عن البرنامج ارتفاع مستوى الرضا لديهم عمومًا.</span></p>
+`,
+  },
+  'study-summary': {
+    content: `
+<h3><strong><span dir="rtl">ملخص المعيار الأول: إدارة البرنامج الأكاديمي</span></strong></h3>
+<p><span dir="rtl">يُظهر برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةفي جامعة اليرموك مستوىً متقدّمًا من التنظيم والتخطيط والإدارة الأكاديمية، من خلال هيكل مؤسسي واضح يعتمد على السياسات والأنظمة المعتمدة في الجامعة، ويضمن الشفافية والنزاهة والعدالة في جميع إجراءاته.</span></p>
+<p><span dir="rtl">يرتكز البرنامج على التخطيط الأكاديمي المنهجي الذي يشمل مراجعة دورية للأداء والتقارير السنوية، إضافة إلى تحديد نقاط القوة والضعف والفرص والتحديات، مما يساعد في تطوير السياسات وتحسين جودة المخرجات التعليمية باستمرار، كما يعتمد البرنامج على رسالة واضحة وأهداف واقعية قابلة للقياس، منسجمة مع رسالة كلية الشريعة والجامعة، ومتوافقة مع متطلبات الإطار الوطني الأردني للمؤهلات وسوق العمل المحلي والعالمي.</span></p>
+<p><span dir="rtl">يلتزم البرنامج بمبادئ النزاهة والشفافية عبر سياسات تقييم عادلة للطلبة وأعضاء هيئة التدريس، إضافة إلى إجراءات واضحة للتظلم والشكاوى، وحفظ حقوق الملكية الفكرية والبحثية، ويُعزّز ذلك بمشاركة أصحاب العلاقة من طلبة وأعضاء هيئة تدريس وخبراء وممثلين عن سوق العمل في عمليات التطوير والتحسين المستمر.</span></p>
+<p><span dir="rtl">أما على صعيد الكادر الأكاديمي، فقد نجح البرنامج في استقطاب أعضاء هيئة تدريس من خلفيات أكاديمية متنوعة بما يضمن التكامل بين الجوانب النظرية والتطبيقية، وتوظيف الخبرات البحثية والمهنية لخدمة العملية التعليمية. كما تتوفر آليات واضحة للتقييم والترقية والتطوير المهني، إلى جانب خطط للتفرغ العلمي والبحثي بما يدعم جودة الأداء الأكاديمي إجمالًا، يتمتع برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةبقدرة تنظيمية وإدارية قوية مكّنته من تحقيق إنجازات ملموسة في إدارة البرنامج الأكاديمي، مدعومة بالأدلة الرسمية والتقارير الداخلية والخارجية، ما يجعله نموذجًا متقدمًا في التخطيط الأكاديمي وإدارة الجودة وضمان التحسين المستمر.</span></p>
+<h3><strong><span dir="rtl">ملخص المعيار الثاني: التعليم والتعلّم</span></strong></h3>
+<p><span dir="rtl">يحرص برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةفي جامعة اليرموك على مواءمة خططه الدراسية مع أهداف البرنامج ونتاجاته التعليمية (المعارف، المهارات، والكفايات)، ويتم تحديثها بشكل دوري وفق متطلبات هيئة الاعتماد وسوق العمل وبمشاركة أصحاب العلاقة، كما يعتمد البرنامج على استراتيجيات تعليم وتعلّم حديثة ومتنوعة تشمل التعليم الوجاهي، الإلكتروني، والمدمج، بما يعزز التعلم النشط والتفكير النقدي وحل المشكلات.</span></p>
+<p><span dir="rtl">يدعم البرنامج بيئة تعليمية متكاملة من خلال تجهيز مختبرات وقاعات حديثة، وتوفير مصادر تعلم متنوعة، وأنظمة إلكترونية مثل (</span>Moodle<span dir="rtl">) لإدارة العملية التعليمية، كما يولي البرنامج اهتمامًا خاصًا بذوي الاحتياجات الخاصة بتوفير مرافق وخدمات ميسرة لهم.</span></p>
+<p><span dir="rtl">وفيما يتعلق بالقياس والتقويم، يعتمد البرنامج على آليات واضحة وموثقة لقياس مدى تحقق نواتج التعلم، من خلال الاختبارات، المشاريع، التدريب ، امتحان الكفاءة الجامعية، واستطلاعات رأي الطلبة وأرباب العمل، كما تُوظف التكنولوجيا في التعليم والتقويم، مع وجود سياسات لمعالجة الشكاوى وتقديم الاعتراضات بما يضمن العدالة والشفافية.</span></p>
+<p><span dir="rtl">بذلك يحقق البرنامج تكاملاً بين <strong>الخطة الدراسية، استراتيجيات التعليم، البيئة التعليمية، وعمليات القياس والتقويم</strong>، ما يعزز جودة العملية التعليمية ويدعم التحسين المستمر.</span></p>
+<h3><strong><span dir="rtl">ملخص المعيار الثالث: البحث العلمي والإيفاد والابتكار</span></strong></h3>
+<p><span dir="rtl">يعتمد برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةسياسة متكاملة تعزز البحث العلمي من خلال خطط بحثية سنوية، ودعم النشر في قواعد البيانات العالمية مثل</span> Scopus <span dir="rtl">و</span>Clarivate <span dir="rtl">مع حوافز مالية، مما أسهم في زيادة ملحوظة في الأبحاث والاستشهادات بين</span> 2021<span dir="rtl">-</span> 2026<span dir="rtl">، كما يعزز التعاون الأكاديمي عبر اتفاقيات بحثية دولية والمشاركة في المؤتمرات المصنفة.</span></p>
+<p><span dir="rtl">في مجال الإيفاد، يلتزم البرنامج بسياسات الجامعة المعتمدة ويطبق إجراءات إلكترونية واضحة، وتوفير برامج تدريبية لتطوير أعضاء الهيئة التدريسية في مجالات أكاديمية وبحثية متخصصة.</span></p>
+<p><span dir="rtl">أما الابتكار فيتم دعمه من خلال سياسات الملكية الفكرية وحاضنات الأعمال، وتشجيع الطلبة على المشاركة في مشاريع ريادية ومسابقات محلية وعربية، ما يعكس بيئة أكاديمية محفزة على الإبداع والتميز.</span></p>
+<h3><strong><span dir="rtl">المعيار الرابع: الطلبة</span></strong></h3>
+<p><span dir="rtl">يركز معيار الطلبة على ضمان جودة الخدمات والبرامج المقدمة لهم باعتبارهم محور العملية التعليمية، ويهدف إلى توفير بيئة تعليمية شاملة تدعم تنمية المهارات الأكاديمية والشخصية، وتمكن الطلبة من التميز في المجالات المختلفة.</span></p>
+<p><span dir="rtl">يسعى برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةلتطبيق سياسات وإجراءات واضحة وعادلة في جميع جوانب العملية التعليمية، بدءًا من قبول الطلبة وتسجيلهم، مرورًا بالإرشاد الأكاديمي والمهني، وانتهاءً بمتابعة الخريجين وتقييم مخرجات التعلم، مع مراعاة الشفافية وتكافؤ الفرص لجميع الطلبة.</span></p>
+<p><span dir="rtl">يحرص البرنامج على تقديم خدمات إرشاد أكاديمي ونفسي ومهني متكاملة، تشمل أدلة ونشرات إرشادية، وورش عمل وجلسات فردية وجماعية، بالإضافة إلى لقاءات دورية مع رئيس الجامعة وعميد الكلية وأعضاء هيئة التدريس والطلبة القدامى لتعزيز التوجيه والإرشاد، ويتابع المرشد الأكاديمي تقدم الطلبة بشكل دوري، مع تقديم الدعم اللازم للطلاب المتعثرين، ورصد نقاط القوة والضعف، وتصميم برامج تعزيزية لتنمية المهارات وتحقيق متطلبات التخرج، كما تتضمن برامج الدعم تشجيع الطلبة المبدعين والمتفوقين وذوي الاحتياجات الخاصة على الانخراط في الأنشطة الأكاديمية والمجتمعية، مع متابعة تقييم فاعلية هذه البرامج باستمرار.</span></p>
+<p><span dir="rtl">يشمل معيار الطلبة أيضًا تقديم الخدمات الطلابية الأساسية، مثل تسهيل إجراءات القبول والتسجيل، وتوفير المرافق الصحية ومصادر التعلم الرقمية والتقليدية، إلى جانب خدمات التعلم الإلكتروني والمختبرات والقاعات التعليمية والاستديوهات. ويعمل البرنامج على متابعة رضا الطلبة حول هذه الخدمات، وتحليل نتائج الاستبيانات لتطوير وتحسين مستوى الخدمات المقدمة. كما يوفر البرنامج خدمات الإرشاد المهني والدعم الوظيفي، بالتعاون مع مكتب الإرشاد الوظيفي في عمادة شؤون الطلبة، مع متابعة الخريجين واستطلاع آرائهم لضمان مواءمة مخرجات التعلم مع احتياجات سوق العمل.</span></p>
+<p><span dir="rtl">يهتم البرنامج بتمكين الطلبة من المشاركة في صنع القرار من خلال إشراكهم في اللجان الأكاديمية والأنشطة اللامنهجية، مع ضمان تطبيق مبدأ الشفافية وتكافؤ الفرص بين الذكور والإناث، في جميع الإجراءات الأكاديمية والإدارية، بما في ذلك تقييم المواد الدراسية، وتعيين أعضاء هيئة التدريس، وتوزيع النصاب التدريسي، كما يلتزم البرنامج بإجراءات واضحة للانتقال ومعادلة المواد الدراسية من برامج أو مؤسسات أخرى، لضمان تحقيق الشمولية والمعرفة المتكاملة للطلبة.</span></p>
+<p><span dir="rtl">ويركز البرنامج على إعداد خريجين متميزين يمتلكون المعارف المتخصصة والمهارات العملية والاتجاهات المهنية المطلوبة في سوق العمل الشرعي.</span></p>
+<p><span dir="rtl"> وقد خرج البرنامج خلال الأعوام</span> 2021/2022 <span dir="rtl">حتى</span> 2025/2026 <span dir="rtl"> أعدادًا من الطلبة الذين حققوا تميزًا أكاديميًا عكس جودة البرنامج وكفاءته في إعداد الخريجين القادرين على تلبية متطلبات سوق العمل، وتتم متابعة مخرجات التعلم بشكل دوري من خلال أدوات تقييم متنوعة واستطلاعات آراء أصحاب العلاقة، لضمان تحسين مستوى المؤهل الأكاديمي وتطويره بما يتوافق مع احتياجات الطلبة وسوق العمل.</span></p>
+<h3><strong><span dir="rtl">المعيار الخامس: الشراكة مع المجتمع والعلاقات الخارجية</span></strong></h3>
+<p><span dir="rtl">يعتمد برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةعلى تعزيز الشراكات المجتمعية والعلاقات الخارجية كأحد الركائز الأساسية التي تدعم رسالة البرنامج وتساهم في تلبية احتياجات المجتمع المحلي وسوق العمل. يسعى البرنامج إلى تطوير إجراءات وآليات واضحة وموثقة لمعرفة احتياجات سوق العمل والاحتياجات الوطنية، من خلال الدراسات والاستطلاعات الدورية، ومراجعة الأهداف والأنشطة والمخرجات المتوقعة، كما يتضمن البرنامج خطة واضحة لبناء جسور الثقة والتعاون مع المؤسسات المختلفة، وعقد اتفاقيات شراكة لتبادل الخبرات والاستفادة من المعلومات المتاحة لدى هذه الجهات في تطوير مخرجات البرنامج، بما يضمن مواءمتها مع متطلبات سوق العمل، ويعزز البرنامج إشراك أرباب العمل والمجتمع المحلي في تصميم المناهج والخطط الدراسية، إضافة إلى تقديم منح تعليمية للطلبة، وهو مؤشر على التعاون مع مؤسسات تعليمية ومجتمعية على المستوى الإقليمي.</span></p>
+<p><span dir="rtl">ويهتم البرنامج بتفعيل الأنشطة المجتمعية من خلال لجنة خدمة المجتمع التي تُعنى بتنظيم ومتابعة هذه الأنشطة على مدار العام الدراسي، ويشجع أعضاء هيئة التدريس والطلبة على المشاركة في برامج تدريبية واستشارية تخدم المجتمع، كما يطبق البرنامج السياسات والإجراءات المعتمدة من كلية الشريعة وجامعة اليرموك لضمان توثيق ومتابعة جميع الاتفاقيات والأنشطة المجتمعية بشكل دوري، ويجري تحليل أثر هذه الأنشطة بما يعزز فعالية الخدمات المجتمعية المقدمة.</span></p>
+<p><span dir="rtl">كما يسعى البرنامج إلى تعزيز البعد الدولي من خلال اتفاقيات التبادل الطلابي والأكاديمي مع جامعات عالمية، لتبادل الخبرات والمعارف الأكاديمية، وتطوير التجارب العملية للطلبة، ورفع مستوى مهاراتهم المهنية، ويدعم البرنامج مشاركة أعضاء هيئة التدريس في مشاريع بحثية مشتركة على المستوى المحلي والدولي، والأنشطة المجتمعية، والتحكيم والتحرير في الدوريات العلمية، بالإضافة إلى الانخراط في الجمعيات العلمية المتخصصة، بما يعزز حضور البرنامج في المجال الشرعي والعلمي على المستويين المحلي والدولي.</span></p>
+<p><span dir="rtl">ويظهر من خلال التحليل السنوي للبرنامج أن جهوده في هذا المجال شكلت نموذجًا يحتذى به، حيث حقق البرنامج إنجازات واضحة في التعاون مع الجهات الحكومية والخاصة، انعكست إيجابًا على المجتمع المحلي وعلى السمعة الأكاديمية للجامعة، وقد ساهمت هذه الجهود في تعزيز التفاعل مع المجتمع، من خلال عقد ندوات وورش عمل، والمشاركة في المحاضرات التفاعلية الإلكترونية، ودعم برامج التبادل الأكاديمي والطلابي، بما يعزز التواصل والتعاون بين الجامعة والمجتمع على المستوى المحلي والدولي.</span></p>
+<p><span dir="rtl">وبذلك يبرهن برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةعلى التزامه بمسؤوليته المجتمعية، مؤكداً دوره الريادي في بناء جسور التواصل والتعاون بين الجامعة والمجتمع المحلي والدولي، وتحقيق التكامل بين مخرجات البرنامج الأكاديمية ومتطلبات سوق العمل، مع تعزيز مشاركة الطلبة وأعضاء هيئة التدريس في خدمة المجتمع وتطوير مهاراتهم المهنية والعلمية.</span></p>
+<h3><strong><span dir="rtl">المعيار السادس: التقييم الذاتي والتطوير المستمر</span></strong></h3>
+<p><span dir="rtl">يعتمد برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةعلى سياسات وإجراءات واضحة ومحددة لضمان الجودة ونشر ثقافتها بما يتوافق مع سياسات جامعة اليرموك، ويتابع البرنامج بشكل مستمر احتياجاته التطويرية، بالتعاون مع وحدة التطوير وضمان الجودة، التي تقوم بتنفيذ عمليات الجودة والتأكد من سير جميع العمليات الأكاديمية والإدارية وفق المعايير الوطنية والدولية، وقد ساهم هذا النهج في حصول الجامعة على تجديد شهادة</span> ISO 9001:2015 <span dir="rtl">لعام</span> 2022<span dir="rtl">-</span>2025<span dir="rtl">، كما تم تسكين برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةوفق السياسات والآليات المطلوبة، ويشارك أعضاء هيئة التدريس بفاعلية في جميع مهام إدارة الجودة، بما في ذلك حضور ورش ودورات تدريبية متخصصة، ونشر ثقافة الجودة بين جميع الأطراف ذات العلاقة، مع توفير الأدوات اللازمة لتقييم فاعلية هذه الجهود.</span></p>
+<p><span dir="rtl">ويعتمد البرنامج على آليات فعّالة لمتابعة عملية التقييم بشكل مستمر، تشمل تقييم المدخلات، والمخرجات، والعمليات التعليمية، بما في ذلك آراء الطلبة، وأرباب العمل، وتقييم أعضاء هيئة التدريس، وفعالية البيئة التعليمية الإلكترونية، ويولي البرنامج اهتمامًا خاصًا بالتغذية الراجعة، حيث يتم تحليل نتائج تقييم الطلبة وأعضاء هيئة التدريس والخريجين وأصحاب العمل، لاستخلاص توصيات تحسين مستمرة في المناهج والخطط الدراسية والعملية التعليمية بشكل عام. كما يطبق البرنامج استبيانات دورية لتقييم مدى تحقق مخرجات التعلم وملاءمتها لمتطلبات سوق العمل، ويقوم بإعداد خطط تطوير مستندة إلى البيانات المجمعة.</span></p>
+<p><span dir="rtl">كما يولي البرنامج اهتمامًا كبيرًا بالتدقيق الداخلي والخارجي، لضمان الالتزام بمعايير الجودة الوطنية والدولية، ويوجد فريق متخصص في التدقيق الداخلي يقوم بتقييم الأداء التعليمي والإداري، ومراجعة تحقيق مخرجات التعلم ومدى توافقها مع الأهداف الاستراتيجية للبرنامج، أما التدقيق الخارجي، فيهدف إلى التحقق من مطابقة البرنامج لمتطلبات الاعتماد الأكاديمي، وتعزيز سمعته على المستوى المحلي والدولي، وتطوير المناهج والخطط الدراسية وفقًا لمخرجات التدقيق.</span></p>
+<p><span dir="rtl">كما يطبق البرنامج مراجعات دورية لضمان استمرارية الحاجة للمؤهل، ومراجعة الخطة الدراسية، وتطوير استراتيجيات التدريس لمواكبة المستجدات التقنية والتعليمية، وتشمل هذه المراجعات تقييم أداء أعضاء هيئة التدريس، وقياس تحقق مخرجات التعلم باستخدام أدوات متنوعة مثل الاختبارات والمشاريع والتقارير، لضمان مطابقتها لمتطلبات الإطار الوطني، وتتم متابعة نتائج المراجعات وتنفيذ التوصيات بشكل دوري لضمان التحسين المستمر للبرنامج.</span></p>
+<p><span dir="rtl">ويعتمد البرنامج أيضًا على المقارنة المرجعية مع برامج مماثلة في كليات الشريعة بالجامعات المحلية والإقليمية والدولية، وتشمل هذه المقارنات مراجعة المناهج واستراتيجيات التدريس، وتحليل الفجوات، وتحديد مجالات التحسين، ويتم جمع البيانات وتحليلها باستخدام أدوات منهجية مثل تحليل</span> SWOT<span dir="rtl">، لاستنتاج نقاط القوة والضعف، وتطبيق التوصيات على السياسات والخطط الدراسية والممارسات المستقبلية للبرنامج.</span></p>
+<p><span dir="rtl">في المجمل، يعكس برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةالتزامه القوي بمعايير التقييم الذاتي والتطوير المستمر من خلال متابعة دقيقة للعمليات الأكاديمية والإدارية، واستثمار التغذية الراجعة، وتفعيل التدقيق الداخلي والخارجي، واعتماد المقارنات المرجعية.</span></p>
 `,
   },
 };
@@ -1349,6 +1320,29 @@ function sectionButton(item, inSubmenu = false) {
   return button;
 }
 
+function homeMenuList(items, path) {
+  const list = document.createElement('ul');
+  list.className = 'submenu';
+  for (const item of items) {
+    const activePath = [...path, item.label];
+    const entry = document.createElement('li');
+    entry.append(sectionButton({ ...item, path: activePath }, true));
+    if (item.children) entry.append(homeMenuList(item.children, activePath));
+    list.append(entry);
+  }
+  return list;
+}
+
+function homeMenuGroup(label, items) {
+  const group = document.createElement('details');
+  group.className = 'side-item';
+  const summary = document.createElement('summary');
+  summary.className = 'side-btn';
+  summary.append(icon('folder-open', 'icon'), label, icon('chevron-down', 'caret'));
+  group.append(summary, homeMenuList(items, ['الرئيسية', label]));
+  return group;
+}
+
 function showHome() {
   const home = 'الرئيسية';
   sidebarLabel.textContent = 'محتويات الرئيسية';
@@ -1356,23 +1350,12 @@ function showHome() {
     { key: 'home-basic', label: 'معلومات أساسية' },
     { key: 'home-summary', label: 'الملخص التنفيذي' },
   ].map(item => sectionButton({ ...item, path: [home, item.label] }));
-
-  const programLabel = 'ملف البرنامج';
-  const group = document.createElement('details');
-  group.className = 'side-item';
-  const summary = document.createElement('summary');
-  summary.className = 'side-btn';
-  summary.append(icon('folder-open', 'icon'), programLabel, icon('chevron-down', 'caret'));
-  const list = document.createElement('ul');
-  list.className = 'submenu';
-
-  for (const [index, label] of programFileItems.entries()) {
-    const item = document.createElement('li');
-    item.append(sectionButton({ key: `home-file-${index}`, label, path: [home, programLabel, label] }, true));
-    list.append(item);
-  }
-  group.append(summary, list);
-  sidebarItems.replaceChildren(...items, group);
+  const programItems = programFileItems.map((label, index) => ({ key: `home-file-${index}`, label }));
+  sidebarItems.replaceChildren(
+    ...items,
+    homeMenuGroup('ملف البرنامج', programItems),
+    homeMenuGroup('الدراسة الذاتية للبرنامج التعليمي', selfStudyItems),
+  );
   setBreadcrumb([home]);
   contentTitle.textContent = 'مرحبًا بكم';
   contentBody.replaceChildren(welcome.content.cloneNode(true));
@@ -1428,12 +1411,10 @@ function addTopButton(key, label, showSection) {
 const criterionContent = {
   'crit1-intro': {
     content: `
-<p><strong><span dir="rtl">(درجة التقويم الإجمالية: .......)</span></strong></p>
 <p><span dir="rtl">يُعد تنظيم إدارة البرنامج الأكاديمي في جامعة اليرموك حجر الأساس لضمان جودة العملية التعليمية وتحقيق أهداف برنامج الاقتصاد والمصارف الاسلامية بكفاءة وفاعلية. فالإدارة الأكاديمية الفاعلة لا تتمثل فقط في الجوانب الإدارية والإجرائية، بل تشمل بناء هيكل تنظيمي واضح المعالم، وتوزيعاً دقيقاً للأدوار والمسؤوليات، إضافة إلى توفير آليات رقابية وتشغيلية تعزز الانسجام بين مكونات البرنامج كافة. ويقوم هذا المعيار على مبادئ الحوكمة الرشيدة التي تضمن اتخاذ القرارات الأكاديمية وفق أسس موضوعية، وتوفر بيئة تعليمية مستقرة وقادرة على التطور المستمر</span>.</p>
 <p><span dir="rtl">ويحرص البرنامج على الارتباط الوثيق برسالة ورؤية الكلية والجامعة، وترجمتها إلى خطط تنفيذية تسهم في تحقيق نواتج تعلم الطلبة ورفع سوية البحث العلمي وخدمة المجتمع. كما يضطلع القسم الأكاديمي بدور محوري في قيادة العملية التعليمية ومتابعة شؤون الطلبة وأعضاء هيئة التدريس، وفي تطوير الخطط الدراسية بما يتناسب مع التطورات العلمية والاحتياجات الوطنية والإقليمية. وتُعد اللجان الأكاديمية والجودة أحد المكونات الرئيسية التي تعزز فعالية الإدارة، من خلال متابعة الأداء، وتقييم الممارسات، وتقديم التوصيات المبنية على بيانات وشواهد موثقة</span>.</p>
 <p><span dir="rtl">ولا ينفصل هذا المعيار عن منظومة المساءلة والشفافية، حيث يعتمد البرنامج أساليب معلنة لتنظيم العمل الأكاديمي والإداري، ويحرص على التواصل المستمر مع أصحاب العلاقة من طلبة وخريجين وأعضاء هيئة تدريس. وتتيح هذه المنهجية أُطراً واضحة للتطوير المستمر، بما يسهم في تعزيز جودة التعليم، وتحسين المخرجات، وضمان مواءمتها لمتطلبات سوق العمل وتوقعات الجهات المهنية</span>.</p>
 <p><span dir="rtl">ويمثل هذا المعيار الأساس الذي تُبنى عليه بقية المعايير، إذ يوفّر الإطار المؤسسي والتنظيمي الذي يضمن تشغيل البرنامج بكفاءة، ويعزز من قدرته على التكيف مع التحديات، ويكرس ثقافة الجودة والتحسين المستمر داخل القسم والكلية والجامعة</span>.</p>
-<p><span dir="rtl">الشكل (1-1): المعايير الفرعية للمعيار الأول: إدارة البرنامج الأكاديمي</span></p>
 `,
   },
   'crit1-sub1': {
@@ -1543,12 +1524,10 @@ const criterionContent = {
   },
   'crit2-intro': {
     content: `
-<p><strong><span dir="rtl">(درجة التقويم الإجمالية: .......)</span></strong></p>
 <p><span dir="rtl">يحرص برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةفي جامعة اليرموك على مواءمة خططه الدراسية مع أهداف البرنامج ونتاجاته التعليمية (المعارف، المهارات، والكفايات)، ويتم تحديثها بشكل دوري وفق متطلبات هيئة الاعتماد وسوق العمل وبمشاركة أصحاب العلاقة، كما يعتمد البرنامج على استراتيجيات تعليم وتعلّم حديثة ومتنوعة تشمل التعليم الوجاهي، الإلكتروني، والمدمج، بما يعزز التعلم النشط والتفكير النقدي وحل المشكلات.</span></p>
 <p><span dir="rtl">يدعم البرنامج بيئة تعليمية متكاملة من خلال تجهيز مختبرات وقاعات حديثة، وتوفير مصادر تعلم متنوعة، وأنظمة إلكترونية مثل (</span>Moodle<span dir="rtl">) لإدارة العملية التعليمية، كما يولي البرنامج اهتمامًا خاصًا بذوي الاحتياجات الخاصة بتوفير مرافق وخدمات ميسرة لهم.</span></p>
 <p><span dir="rtl">وفيما يتعلق بالقياس والتقويم، يعتمد البرنامج على آليات واضحة وموثقة لقياس مدى تحقق نواتج التعلم، من خلال الاختبارات، المشاريع، التدريب ، امتحان الكفاءة الجامعية، واستطلاعات رأي الطلبة وأرباب العمل، كما تُوظف التكنولوجيا في التعليم والتقويم، مع وجود سياسات لمعالجة الشكاوى وتقديم الاعتراضات بما يضمن العدالة والشفافية.</span></p>
 <p><span dir="rtl">بذلك يحقق البرنامج تكاملاً بين <strong>الخطة الدراسية، استراتيجيات التعليم، البيئة التعليمية، وعمليات القياس والتقويم</strong>، ما يعزز جودة العملية التعليمية ويدعم التحسين المستمر.</span></p>
-<p><span dir="rtl">الشكل (</span>2<span dir="rtl">-</span>1<span dir="rtl">): المعايير الفرعية للمعيار الثاني: التعليم والتعلم</span></p>
 `,
   },
   'crit2-sub1': {
@@ -1683,7 +1662,6 @@ const criterionContent = {
   },
   'crit3-intro': {
     content: `
-<p><strong><span dir="rtl">(درجة التقويم الإجمالية: .......)</span></strong></p>
 <p><span dir="rtl">يعتمد برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةسياسة متكاملة تعزز البحث العلمي من خلال خطط بحثية سنوية، ودعم النشر في قواعد البيانات العالمية مثل</span> Scopus <span dir="rtl">و</span>Clarivate <span dir="rtl">مع حوافز مالية، مما أسهم في زيادة ملحوظة في الأبحاث والاستشهادات بين</span> 2021<span dir="rtl">-</span> 2026<span dir="rtl">، كما يعزز التعاون الأكاديمي عبر اتفاقيات بحثية دولية والمشاركة في المؤتمرات المصنفة.</span></p>
 <p><span dir="rtl">في مجال الإيفاد، يلتزم البرنامج بسياسات الجامعة المعتمدة ويطبق إجراءات إلكترونية واضحة، وتوفير برامج تدريبية لتطوير أعضاء الهيئة التدريسية في مجالات أكاديمية وبحثية متخصصة.</span></p>
 <p><span dir="rtl">أما الابتكار فيتم دعمه من خلال سياسات الملكية الفكرية وحاضنات الأعمال، وتشجيع الطلبة على المشاركة في مشاريع ريادية ومسابقات محلية وعربية، ما يعكس بيئة أكاديمية محفزة على الإبداع والتميز.</span></p>
@@ -1761,9 +1739,7 @@ const criterionContent = {
   },
   'crit4-intro': {
     content: `
-<p><strong><span dir="rtl">(درجة التقويم الإجمالية: .......)</span></strong></p>
 <p> <span dir="rtl">يمثل الطلبة محور العملية التعليمية وأساس نجاح المؤسسات الأكاديمية، حيث تسعى الجامعات إلى توفير بيئة تعليمية داعمة تضمن تمكينهم أكاديميًا ومهنيًا، وتعزز قدراتهم لتحقيق التميز في مختلف المجالات. ويشمل هذا المعيار مجموعة من المعايير الفرعية التي تهدف إلى تقديم الدعم الشامل للطلبة خلال مسيرتهم الدراسية.</span></p>
-<p><span dir="rtl">(</span>4-1<span dir="rtl">): المعايير الفرعية للمعيار الرابع: الطلبة</span></p>
 `,
   },
   'crit4-sub1': {
@@ -1872,13 +1848,11 @@ const criterionContent = {
   },
   'crit5-intro': {
     content: `
-<p><strong><span dir="rtl">(درجة التقويم الإجمالية: .......)</span></strong></p>
 <p><span dir="rtl">يعتمد برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةعلى تعزيز الشراكات المجتمعية والعلاقات الخارجية كأحد الركائز الأساسية التي تدعم رسالة البرنامج وتساهم في تلبية احتياجات المجتمع المحلي وسوق العمل. يسعى البرنامج إلى تطوير إجراءات وآليات واضحة وموثقة لمعرفة احتياجات سوق العمل والاحتياجات الوطنية، من خلال الدراسات والاستطلاعات الدورية، ومراجعة الأهداف والأنشطة والمخرجات المتوقعة، كما يتضمن البرنامج خطة واضحة لبناء جسور الثقة والتعاون مع المؤسسات المختلفة، وعقد اتفاقيات شراكة لتبادل الخبرات والاستفادة من المعلومات المتاحة لدى هذه الجهات في تطوير مخرجات البرنامج، بما يضمن مواءمتها مع متطلبات سوق العمل، ويعزز البرنامج إشراك أرباب العمل والمجتمع المحلي في تصميم المناهج والخطط الدراسية، إضافة إلى تقديم منح تعليمية للطلبة، وهو مؤشر على التعاون مع مؤسسات تعليمية ومجتمعية على المستوى الإقليمي.</span></p>
 <p><span dir="rtl">ويهتم البرنامج بتفعيل الأنشطة المجتمعية من خلال لجنة خدمة المجتمع التي تُعنى بتنظيم ومتابعة هذه الأنشطة على مدار العام الدراسي، ويشجع أعضاء هيئة التدريس والطلبة على المشاركة في برامج تدريبية واستشارية تخدم المجتمع، كما يطبق البرنامج السياسات والإجراءات المعتمدة من كلية الشريعة وجامعة اليرموك لضمان توثيق ومتابعة جميع الاتفاقيات والأنشطة المجتمعية بشكل دوري، ويجري تحليل أثر هذه الأنشطة بما يعزز فعالية الخدمات المجتمعية المقدمة.</span></p>
 <p><span dir="rtl">كما يسعى البرنامج إلى تعزيز البعد الدولي من خلال اتفاقيات التبادل الطلابي والأكاديمي مع جامعات عالمية، لتبادل الخبرات والمعارف الأكاديمية، وتطوير التجارب العملية للطلبة، ورفع مستوى مهاراتهم المهنية، ويدعم البرنامج مشاركة أعضاء هيئة التدريس في مشاريع بحثية مشتركة على المستوى المحلي والدولي، والأنشطة المجتمعية، والتحكيم والتحرير في الدوريات العلمية، بالإضافة إلى الانخراط في الجمعيات العلمية المتخصصة، بما يعزز حضور البرنامج في المجال الشرعي والعلمي على المستويين المحلي والدولي.</span></p>
 <p><span dir="rtl">ويظهر من خلال التحليل السنوي للبرنامج أن جهوده في هذا المجال شكلت نموذجًا يحتذى به، حيث حقق البرنامج إنجازات واضحة في التعاون مع الجهات الحكومية والخاصة، انعكست إيجابًا على المجتمع المحلي وعلى السمعة الأكاديمية للجامعة، وقد ساهمت هذه الجهود في تعزيز التفاعل مع المجتمع، من خلال عقد ندوات وورش عمل، والمشاركة في المحاضرات التفاعلية الإلكترونية، ودعم برامج التبادل الأكاديمي والطلابي، بما يعزز التواصل والتعاون بين الجامعة والمجتمع على المستوى المحلي والدولي.</span></p>
 <p><span dir="rtl">وبذلك يبرهن برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةعلى التزامه بمسؤوليته المجتمعية، مؤكداً دوره الريادي في بناء جسور التواصل والتعاون بين الجامعة والمجتمع المحلي والدولي، وتحقيق التكامل بين مخرجات البرنامج الأكاديمية ومتطلبات سوق العمل، مع تعزيز مشاركة الطلبة وأعضاء هيئة التدريس في خدمة المجتمع وتطوير مهاراتهم المهنية والعلمية.</span></p>
-<p><span dir="rtl">الشكل (</span>5<span dir="rtl">-</span>1<span dir="rtl">): المعايير الفرعية للمعيار الخامس: الشراكة المجتمعية والعلاقات الخارجية</span></p>
 `,
   },
   'crit5-sub1': {
@@ -1935,14 +1909,12 @@ const criterionContent = {
   },
   'crit6-intro': {
     content: `
-<p><strong><span dir="rtl">(درجة التقويم الإجمالية: .......)</span></strong></p>
 <p><span dir="rtl">يعتمد برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةعلى سياسات وإجراءات واضحة ومحددة لضمان الجودة ونشر ثقافتها بما يتوافق مع سياسات جامعة اليرموك، ويتابع البرنامج بشكل مستمر احتياجاته التطويرية، بالتعاون مع وحدة التطوير وضمان الجودة، التي تقوم بتنفيذ عمليات الجودة والتأكد من سير جميع العمليات الأكاديمية والإدارية وفق المعايير الوطنية والدولية، وقد ساهم هذا النهج في حصول الجامعة على تجديد شهادة</span> ISO 9001:2015 <span dir="rtl">لعام</span> 2022<span dir="rtl">-</span>2025<span dir="rtl">، كما تم تسكين برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةوفق السياسات والآليات المطلوبة، ويشارك أعضاء هيئة التدريس بفاعلية في جميع مهام إدارة الجودة، بما في ذلك حضور ورش ودورات تدريبية متخصصة، ونشر ثقافة الجودة بين جميع الأطراف ذات العلاقة، مع توفير الأدوات اللازمة لتقييم فاعلية هذه الجهود.</span></p>
 <p><span dir="rtl">ويعتمد البرنامج على آليات فعّالة لمتابعة عملية التقييم بشكل مستمر، تشمل تقييم المدخلات، والمخرجات، والعمليات التعليمية، بما في ذلك آراء الطلبة، وأرباب العمل، وتقييم أعضاء هيئة التدريس، وفعالية البيئة التعليمية الإلكترونية، ويولي البرنامج اهتمامًا خاصًا بالتغذية الراجعة، حيث يتم تحليل نتائج تقييم الطلبة وأعضاء هيئة التدريس والخريجين وأصحاب العمل، لاستخلاص توصيات تحسين مستمرة في المناهج والخطط الدراسية والعملية التعليمية بشكل عام. كما يطبق البرنامج استبيانات دورية لتقييم مدى تحقق مخرجات التعلم وملاءمتها لمتطلبات سوق العمل، ويقوم بإعداد خطط تطوير مستندة إلى البيانات المجمعة.</span></p>
 <p><span dir="rtl">كما يولي البرنامج اهتمامًا كبيرًا بالتدقيق الداخلي والخارجي، لضمان الالتزام بمعايير الجودة الوطنية والدولية، ويوجد فريق متخصص في التدقيق الداخلي يقوم بتقييم الأداء التعليمي والإداري، ومراجعة تحقيق مخرجات التعلم ومدى توافقها مع الأهداف الاستراتيجية للبرنامج، أما التدقيق الخارجي، فيهدف إلى التحقق من مطابقة البرنامج لمتطلبات الاعتماد الأكاديمي، وتعزيز سمعته على المستوى المحلي والدولي، وتطوير المناهج والخطط الدراسية وفقًا لمخرجات التدقيق.</span></p>
 <p><span dir="rtl">كما يطبق البرنامج مراجعات دورية لضمان استمرارية الحاجة للمؤهل، ومراجعة الخطة الدراسية، وتطوير استراتيجيات التدريس لمواكبة المستجدات التقنية والتعليمية، وتشمل هذه المراجعات تقييم أداء أعضاء هيئة التدريس، وقياس تحقق مخرجات التعلم باستخدام أدوات متنوعة مثل الاختبارات والمشاريع والتقارير، لضمان مطابقتها لمتطلبات الإطار الوطني، وتتم متابعة نتائج المراجعات وتنفيذ التوصيات بشكل دوري لضمان التحسين المستمر للبرنامج.</span></p>
 <p><span dir="rtl">ويعتمد البرنامج أيضًا على المقارنة المرجعية مع برامج مماثلة في كليات الشريعة بالجامعات المحلية والإقليمية والدولية، وتشمل هذه المقارنات مراجعة المناهج واستراتيجيات التدريس، وتحليل الفجوات، وتحديد مجالات التحسين، ويتم جمع البيانات وتحليلها باستخدام أدوات منهجية مثل تحليل</span> SWOT<span dir="rtl">، لاستنتاج نقاط القوة والضعف، وتطبيق التوصيات على السياسات والخطط الدراسية والممارسات المستقبلية للبرنامج.</span></p>
 <p><span dir="rtl">في المجمل، يعكس برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةالتزامه القوي بمعايير التقييم الذاتي والتطوير المستمر من خلال متابعة دقيقة للعمليات الأكاديمية والإدارية، واستثمار التغذية الراجعة، وتفعيل التدقيق الداخلي والخارجي، واعتماد المقارنات المرجعية.</span></p>
-<p><span dir="rtl">الشكل (</span>6<span dir="rtl">-</span>1<span dir="rtl">): المعايير الفرعية للمعيار السادس: التقييم الذاتي والتطوير المستمر</span></p>
 `,
   },
   'crit6-sub1': {
