@@ -1133,10 +1133,11 @@ const reportContent = {
   },
 };
 
-// أضف رقم الدليل بصيغة المعيار.الفرعي.الدليل ومسار ملف PDF الفعلي.
-const evidenceFiles = {
-  // '1.1.1': 'pdfs/1.1.1.pdf',
-};
+const criterionOneEvidenceRoot = [
+  'pdfs',
+  'المعيار الاول ادارة البرامج الاكاديمية قسم الاقتصاد',
+  'أدلة المعيار (1) ادارة البرامج الأكاديمية',
+];
 
 const topNav = document.getElementById('topNav');
 const sidebarLabel = document.getElementById('sidebarLabel');
@@ -1170,14 +1171,19 @@ function setBreadcrumb(parts) {
 
 const evidencePattern = /\[\s*(\d+\s*[.\-–]\s*\d+\s*[.\-–]\s*\d+)\s*(?:\]|\)|$)/g;
 
-function evidenceLink(reference, file) {
+function evidenceFolderLink(reference) {
+  const match = /^1\.([1-4])\.\d+$/.exec(reference);
+  if (!match) return null;
+
+  const subcriterion = match[1];
+  const folder = `أدلة المعيار الفرعي ${ordinals[subcriterion - 1]}  1.${subcriterion}`;
+  const path = [...criterionOneEvidenceRoot, folder, `[${reference}]`];
   const link = document.createElement('a');
-  link.className = 'pdf-link';
-  // Encode path components individually so spaces and punctuation in file names work.
-  link.href = file.split('/').map(encodeURIComponent).join('/');
+  link.className = 'evidence-link';
+  link.href = path.map(encodeURIComponent).join('/') + '/';
   link.target = '_blank';
   link.rel = 'noopener';
-  link.title = `الدليل ${reference}`;
+  link.title = `فتح مجلد الدليل ${reference}`;
   return link;
 }
 
@@ -1194,14 +1200,10 @@ function renderEvidenceNumber(nodes, start, end, reference) {
 
   const number = document.createElement('bdi');
   number.textContent = reference;
-  const file = evidenceFiles[reference];
-  let replacement = number;
-  if (file) {
-    replacement = evidenceLink(reference, file);
-    replacement.append(number);
-  }
+  const link = evidenceFolderLink(reference);
+  if (link) link.append(number);
   range.deleteContents();
-  range.insertNode(replacement);
+  range.insertNode(link ?? number);
 }
 
 function evidenceNumber(source, section) {
@@ -1212,8 +1214,7 @@ function evidenceNumber(source, section) {
   return source.replace(/\s/g, '');
 }
 
-function resolveEvidence(content, section) {
-  const references = new Set();
+function renderInlineEvidence(content, section) {
   for (const paragraph of content.querySelectorAll('p')) {
     const walker = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT);
     const nodes = [];
@@ -1228,7 +1229,6 @@ function resolveEvidence(content, section) {
     const numbers = [];
     for (const match of paragraph.textContent.matchAll(evidencePattern)) {
       const reference = evidenceNumber(match[1], section);
-      references.add(reference);
       const start = match.index + match[0].indexOf(match[1]);
       numbers.push({ start, end: start + match[1].length, reference });
     }
@@ -1236,51 +1236,6 @@ function resolveEvidence(content, section) {
       renderEvidenceNumber(nodes, start, end, reference);
     }
   }
-
-  for (const marker of content.querySelectorAll('[data-evidence-reference]')) {
-    const reference = evidenceNumber(marker.dataset.evidenceReference, section);
-    references.add(reference);
-    const file = evidenceFiles[reference];
-    if (file) {
-      const link = evidenceLink(reference, file);
-      link.append(...marker.childNodes);
-      marker.replaceWith(link);
-    }
-  }
-  return references;
-}
-
-function renderEvidence(references) {
-  const section = document.createElement('section');
-  section.className = 'evidence';
-  const title = document.createElement('h3');
-  title.textContent = 'الأدلة';
-  section.append(title);
-
-  if (references.size) {
-    const list = document.createElement('ul');
-    for (const reference of references) {
-      const item = document.createElement('li');
-      const number = document.createElement('bdi');
-      number.textContent = reference;
-      const file = evidenceFiles[reference];
-      if (file) {
-        const link = evidenceLink(reference, file);
-        link.append(icon('file-pdf'), number);
-        item.append(link);
-      } else {
-        item.append(number, ' — ملف الدليل غير متوفر');
-      }
-      list.append(item);
-    }
-    section.append(list);
-  } else {
-    const message = document.createElement('p');
-    message.textContent = 'لا توجد مراجع لأدلة في هذا المعيار الفرعي.';
-    section.append(message);
-  }
-
-  contentBody.append(section);
 }
 
 function renderSection(item, button) {
@@ -1304,7 +1259,7 @@ function renderSection(item, button) {
     contentBody.replaceChildren(message);
   }
 
-  if (item.number) renderEvidence(resolveEvidence(contentBody, item.number));
+  if (item.number) renderInlineEvidence(contentBody, item.number);
 }
 
 function sectionButton(item, inSubmenu = false) {

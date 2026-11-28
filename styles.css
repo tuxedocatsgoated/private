@@ -326,42 +326,7 @@ button:focus-visible, summary:focus-visible, a:focus-visible {
 }
 .report-content a:hover { color: var(--primary-light); }
 
-/* ===== رابط PDF داخل النص ===== */
-.pdf-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  background: #edf4ea;
-  color: #286236;
-  border: 1px solid #c2d6bf;
-  padding: 2px 10px;
-  border-radius: 6px;
-  font-size: inherit;
-  font-weight: 700;
-  text-decoration: none !important;
-  transition: all 0.25s ease;
-  margin: 0 4px;
-  vertical-align: middle;
-  white-space: nowrap;
-  direction: ltr;
-}
-.pdf-link i { font-size: 0.9em; }
-.report-content .pdf-link:hover {
-  background: #286236;
-  color: #fff !important;
-  border-color: #286236;
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(40, 98, 54, 0.3);
-}
-
-.evidence {
-  margin-top: 24px;
-  padding-top: 8px;
-  border-top: 1px solid var(--border);
-}
-
-.evidence p { color: var(--text-muted); }
-.evidence .pdf-link { white-space: normal; }
+.report-content .evidence-link { font-weight: 700; }
 
 /* ===== بلوك الترحيب (الآية) ===== */
 .welcome-box {
