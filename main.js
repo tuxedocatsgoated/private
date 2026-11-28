@@ -1133,12 +1133,6 @@ const reportContent = {
   },
 };
 
-const criterionOneEvidenceRoot = [
-  'pdfs',
-  'المعيار الاول ادارة البرامج الاكاديمية قسم الاقتصاد',
-  'أدلة المعيار (1) ادارة البرامج الأكاديمية',
-];
-
 const topNav = document.getElementById('topNav');
 const sidebarLabel = document.getElementById('sidebarLabel');
 const sidebarItems = document.getElementById('sidebarItems');
@@ -1172,18 +1166,31 @@ function setBreadcrumb(parts) {
 const evidencePattern = /\[\s*(\d+\s*[.\-–]\s*\d+\s*[.\-–]\s*\d+)\s*(?:\]|\)|$)/g;
 
 function evidenceFolderLink(reference) {
-  const match = /^1\.([1-4])\.\d+$/.exec(reference);
-  if (!match) return null;
+  if (!/^1\.[1-4]\.\d+$/.test(reference)) return null;
 
-  const subcriterion = match[1];
-  const folder = `أدلة المعيار الفرعي ${ordinals[subcriterion - 1]}  1.${subcriterion}`;
-  const path = [...criterionOneEvidenceRoot, folder, `[${reference}]`];
   const link = document.createElement('a');
   link.className = 'evidence-link';
-  link.href = path.map(encodeURIComponent).join('/') + '/';
-  link.target = '_blank';
-  link.rel = 'noopener';
+  link.href = './open-evidence';
   link.title = `فتح مجلد الدليل ${reference}`;
+  link.addEventListener('click', async event => {
+    event.preventDefault();
+    if (location.protocol !== 'http:' || location.hostname !== '127.0.0.1') {
+      alert('لفتح المجلد في مستكشف الملفات، شغّل Open Report.cmd من مجلد التقرير.');
+      return;
+    }
+
+    try {
+      const response = await fetch(link.href, { method: 'POST', body: reference });
+      if (response.ok) return;
+      if (response.status === 404) {
+        alert(`مجلد الدليل ${reference} غير موجود. تأكّد من فك ضغط مجلد التقرير بالكامل.`);
+        return;
+      }
+    } catch {
+      // The local launcher may have been closed.
+    }
+    alert('تعذّر فتح المجلد. افتح التقرير من خلال Open Report.cmd وحاول مرة أخرى.');
+  });
   return link;
 }
 
