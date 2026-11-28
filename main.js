@@ -75,18 +75,1094 @@ const programFileItems = [
 // محتوى الصفحة الرئيسية الحالي.
 const reportContent = {
   'home-basic': {
-    "title": "معلومات أساسية",
-    "content": "<p>هنا يُوضع النص الخاص بمعلومات البرنامج الأساسية...</p><ul><li>اسم الجامعة: ...</li><li>الكلية: ...</li></ul>"
+    content: `
+<table style="width:100%;">
+<colgroup>
+<col style="width: 37%">
+<col style="width: 62%">
+</colgroup>
+<tbody>
+<tr class="even">
+<td><strong><span dir="rtl">المؤسسة:</span></strong></td>
+<td><span dir="rtl">جامعة اليرموك</span></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">الكلية:</span></strong></td>
+<td><span dir="rtl">الشريعة <strong>والدراسات الإسلامية</strong></span></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">رئيس المؤسسة: التعليمية:</span></strong></td>
+<td><span dir="rtl">أ. د. مالك الشرايري</span></td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">عميد الكلية:</span></strong></td>
+<td><span dir="rtl">أ. د. محمد زهير المحمد</span></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">منسق التقرير:</span></strong></td>
+<td><span dir="rtl">د. خلود طنش</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong><span dir="rtl">المواقع الالكترونية:</span></strong></p>
+<p><strong><span dir="rtl">موقع جامعة اليرموك الالكتروني:</span></strong></p>
+<p><a href="https://www.yu.edu.jo/"><strong>https://www.yu.edu.jo<span dir="rtl">/</span></strong></a></p>
+<p><strong><span dir="rtl">موقع كلية الشريعة والدراسات الإسلامية الالكتروني:</span></strong></p>
+<p><a href="https://sharia.yu.edu.jo/index.php/2022-10-10-07-22-35/islamiceco-dept-ar"><strong>https://sharia.yu.edu.jo/index.php/2022-10-10-07-22-35/islamiceco-dept-ar</strong></a></p>
+<p><strong><span dir="rtl">نموذج رقم (</span>3<span dir="rtl">)</span></strong></p>
+<p><strong><span dir="rtl">تقرير الدراسة الذاتية للبرنامج</span></strong></p>
+<p><strong><span dir="rtl">للحصول على الاعتماد الأردني للبرامج الأكاديمية</span></strong></p>
+<table>
+<colgroup>
+<col style="width: 42%">
+<col style="width: 57%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong><span dir="rtl">رقم الطلب</span></strong></td>
+<td><span dir="rtl"></span></td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">المؤسسة:</span></strong></td>
+<td><span dir="rtl">جامعة اليرموك</span></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">الكلية:</span></strong></td>
+<td><span dir="rtl">الشريعة <strong>والدراسات الإسلامية</strong></span></td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">البرنامج :</span></strong></td>
+<td><span dir="rtl">الاقتصاد والمصارف الإسلامية</span></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">البرنامج:</span></strong></td>
+<td><span dir="rtl">بكالوريوس الاقتصاد والمصارف الإسلامية</span></td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">تاريخ إعداد التقرير:</span></strong></td>
+<td><span dir="rtl"></span>1 <span dir="rtl">/</span> 11 <span dir="rtl">/</span>2026</td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">المدة الزمنية التي يغطيها التقرير بالسنوات*</span></strong></td>
+<td><span dir="rtl">خمس سنوات</span></td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">مدير مكتب الاعتماد/ضمان الجودة</span></strong></td>
+<td><span dir="rtl">أ.د. أحمد منصور العمري</span></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">البريد الإلكتروني:</span></strong></td>
+<td>aomari@yu.edu.jo</td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">الهاتف:</span></strong></td>
+<td>02/7211111</td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">عميد الكلية</span></strong></td>
+<td><span dir="rtl">أ.د محمد طلافحة</span></td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">البريد الإلكتروني:</span></strong></td>
+<td><a href="mailto:tlafha@yu.edu.jo">tlafha@yu.edu.jo</a></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">الهاتف:</span></strong></td>
+<td>02/7211111 <span dir="rtl">فرعي:</span>5414</td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">مساعد العميد لشؤون الجودة</span></strong></td>
+<td><span dir="rtl">د. نهيل صالح</span></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">البريد الإلكتروني:</span></strong></td>
+<td>naheel.saleh@yu.edu.jo</td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">الهاتف:</span></strong></td>
+<td>02/7211111 <span dir="rtl">فرعي:</span>5351</td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">رئيس البرنامج:</span></strong></td>
+<td><span dir="rtl">د. أمجد لطايفة</span></td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">البريد الإلكتروني:</span></strong></td>
+<td><a href="mailto:amjad.s@yu.edu.jo">amjad.s@yu.edu.jo</a></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">الهاتف:</span></strong></td>
+<td>02/7211111 <span dir="rtl">فرعي:</span>5508</td>
+</tr>
+</tbody>
+</table>
+<p><span dir="rtl">*المدة الزمنية للتقرير يجب أَلّا تقل عن سنتين دراسيتين، وأَلّا تزيد عن خمس سنوات دراسية.</span></p>
+`,
   },
   'home-summary': {
-    "title": "الملخص التنفيذي ",
-    "content": "<p>يسعى برنامج أصول الدين إلى إعداد كوادر علمية مؤهلة من العلماء والدعاة والأئمة والمعلمين، يمتلكون الكفايات العلمية والمهارية التي تمكّنهم من مواكبة المتغيرات المعاصرة، والإسهام في خدمة الدين والوطن والمجتمع. ويحرص البرنامج على تأهيل خريجين قادرين على أداء رسالة الدعوة والإمامة والتعليم الشرعي بكفاءة، والعمل في المساجد، ومؤسسات الإفتاء، والجهات الدينية والتعليمية، بما يلبي احتياجات المجتمع وسوق العمل.كما يركز البرنامج على تنمية مهارات البحث العلمي، والتفكير النقدي، والتواصل الفعّال، وتوظيف أحدث استراتيجيات التعليم والتعلم، مع تعزيز التكامل بين الجانبين النظري والتطبيقي من خلال التدريب والأنشطة العلمية. ويولي البرنامج اهتمامًا مستمرًا بتطوير خططه وبرامجه الأكاديمية بما ينسجم مع معايير الجودة ومتطلبات سوق العمل واحتياجات المجتمع...</p>"},
+    content: `
+<table>
+<colgroup>
+<col style="width: 100%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><span dir="rtl"><strong>المقدمة:</strong></span></p>
+<p><span dir="rtl">تتضمن الدراسة الذاتية لبرنامج الاقتصاد والمصارف الإسلامية تقييمًا شاملًا يهدف إلى ضمان استيفاء البرنامج لمعايير الجودة التي وضعتها هيئة الاعتماد وضمان الجودة لمؤسسات التعليم العالي (</span>AQACHEI<span dir="rtl">). وتحدد هذه العملية نقاط القوة والضعف في البرنامج، وتضع خططًا للتحسين والتطوير، بهدف الارتقاء بالجودة الأكاديمية للبرنامج بما يعود بالنفع على الطلاب والمجتمع. ويعكس هذا التقرير جهدًا شاملًا ومنسقًا جيدًا يهدف إلى الحفاظ على التميز الأكاديمي، ويغطي الفترة من</span> 2021 <span dir="rtl">إلى</span> 2025<span dir="rtl">. وقد تحقق ذلك من خلال التعاون الفعال بين أعضاء هيئة التدريس والهيئة الإدارية والطلاب والجهات المعنية الخارجية.</span></p>
+<p><strong><span dir="rtl">المنهجية:</span></strong></p>
+<p><span dir="rtl">أُعِدَّ تقرير الدراسة الذاتية بإشراف رئيس قسم الاقتصاد والمصارف الإسلامية، الأستاذ الدكتور إبراهيم عبادة، والدكتورة خلود طنش، بناءً على توجيهات العميد ومساعده لشؤون ضمان الجودة، وقد ساهم أعضاء هيئة التدريس بفاعلية في هذه العملية من خلال تشكيل لجان فرعية، كُلِّفت كلٌّ منها بمعالجة معايير الاعتماد المحددة، وفقًا لخبرة وتجربة أعضائها.</span></p>
+<p><span dir="rtl">بدأت عملية الإعداد بجمع البيانات وتنظيم سير العمل، واستُخدمت نماذج معتمدة لضمان توافقها مع معايير الاعتماد الوطنية. وكانت اللجان الفرعية مسؤولة عن صياغة الأقسام الأولية من التقرير وفقًا للمعايير المطلوبة. وعُقدت اجتماعات أسبوعية بين رؤساء اللجان لمناقشة التقدم المُحرز، ومشاركة المستجدات، وحل الإشكالات التي قد تنشأ خلال مرحلة الصياغة بشكل منهجي.</span></p>
+<p><span dir="rtl">وبعد التجميع الأولي، خضع التقرير لمرحلة مراجعة وتنقيح. راجعت الدكتورة خلود طنش المسودة الأولية وأجرت التعديلات اللازمة لتحسين وضوحها وتماسكها. ثمََ تمت مواءمة التقرير مع ملاحقه، وأُدرجت ملاحظات أعضاء هيئة التدريس في المراجعات اللاحقة لضمان اكتماله ودقته.</span></p>
+<p><strong><span dir="rtl">نقاط القوة والإنجازات:</span></strong></p>
+<p><span dir="rtl">حقق برنامج الاقتصاد والمصارف الإسلامية تقدمًا ملحوظًا في تحسين الجودة الأكاديمية وبيئة التعلم. ويقدم البرنامج تعليماً أكاديمياً منظماً يعكس الالتزام بالمعايير العلمية والتربوية، ويغطي مجالات معرفية عدة وهي: النظرية الاقتصادية، وفقه المعاملات، والتطبيقات الاقتصادية، والمصارف الإسلامية والأسواق المالية والشركات والمحاسبة، وذلك ضمن خطة دراسية متوازنة، كما ويتميز البرنامج بكفاءة أعضاء هيئة التدريس، ووضوح الهيكل الأكاديمي، كما قام القسم من خلال الكلية بتحديث القاعات الدراسية بالتقنيات الحديثة، وتحديث المناهج الدراسية لتشمل مواضيع ناشئة مثل: الذكاء الاصطناعي وتطبيقاته في الاقتصاد والمصارف الاسلامية.</span></p>
+<p><span dir="rtl">علاوة على ذلك، يواصل القسم إظهار التزامه بالتميز الأكاديمي من خلال الاعتراف المستمر ببرامجه على المستويين الوطني والدولي. حيث تم اعتماد برنامج البكالوريوس في الاقتصاد والمصارف الإسلامية رسميًا في المستوى</span> 7 <span dir="rtl">ضمن الإطار الوطني للمؤهلات.</span></p>
+<p><span dir="rtl">وأظهر التقييم الذاتي أن البرنامج ينفذ بمستوى جيد جداً من الجودة، خاصة في الجوانب المعرفية والالتزام الأكاديمي، ودقة الإجراءات الإدارية، كما أجريت استبانات دورية وتحليلات بيانية داخل القسم ساعدت في تحديد جوانب القوة، والجوانب التي تحتاج للتحسين، وخلص التقرير إلى جملة من التوصيات التطويرية التي سيتم تنفيذها بعد صدور تقرير لجنة الاعتماد الوطني، مع تعهد القسم الكامل لتفعيل خطة تحسينية تتضمن آليات واضحة، ومؤشرات قابلة للقياس بالتنسيق مع وحدة الجودة في الكلية.</span></p>
+<p><span dir="rtl">ويسعى البرنامج للحصول على الاعتماد الأردني للبرامج الأكاديمية. ويؤكد استعداده الدائم للتطوير المستمر.</span></p>
+<p><strong><span dir="rtl">التحديات ومجالات التحسين</span></strong></p>
+<p><span dir="rtl">يُدرك برنامج الاقتصاد والمصارف الإسلامية وجود العديد من المجالات الرئيسية التي تتطلب مزيدًا من التطوير لتعزيز الجودة الشاملة للبيئة الأكاديمية والمهنية وهي:</span></p>
+<p><span dir="rtl">أولاً: يسعى البرنامج إلى تحسين خدمات الإرشاد الطلابي والدعم المهني، بما يُمكّن الطلاب من الحصول على توجيه جيد والاستعداد للوظائف من خلال الإرشاد والتدريب.</span></p>
+<p><span dir="rtl">ثانيًا: يسعى البرنامج إلى بناء شراكات دولية أقوى في مجال البحث والتبادل الطلابي، مما يُتيح للطلاب وأعضاء هيئة التدريس خبرة عالمية أوسع.</span></p>
+<p><span dir="rtl">ثالثًا: يُخطط البرنامج إنشاء المزيد من المقررات الدراسية التي تجمع بين موضوعات الاقتصاد والمصارف الإسلامية ومجالات أخرى، مثل: تكنولوجيا المعلومات، لمساعدة الطلاب على اكتساب المهارات اللازمة لسوق العمل اليوم.</span></p>
+<p><span dir="rtl">رابعاً: السعي لتوقيع الاتفاقيات مع الشركات والبنوك الاسلامية لتوفير فرص تدريب عملي عالية الجودة للطلاب، مما يُساعدهم على اكتساب خبرة عملية حقيقية قبل التخرج.</span></p>
+<p><strong><span dir="rtl">الخاتمة:</span></strong></p>
+<p><span dir="rtl">كان لعملية الدراسة الذاتية دورٌ فعّال في إبراز الإنجازات والمجالات التي تحتاج إلى تطوير في قسم الاقتصاد والمصارف الإسلامية بجامعة اليرموك. ومن خلال تطبيق التوصيات المقترحة وخطط العمل الاستراتيجية.</span></p></td>
+</tr>
+</tbody>
+</table>
+`,
+  },
   'home-file-0': {
-    "title": "رسالة البرنامج",
-    "content": "<p> يسعى قسم أصول الدين لإيجاد مخرجات علمية وفق معايير الجودة الشاملة في مجالات التعليم والبحث وتأهيل متخصصين متميزين في العقيدة والتفسير والحديث والدعوة يجمعون بين الأصالة وروح العصر، لتمكينهم من أداء دور فاعل في خدمة المجتمع في المجالات الشرعية النظرية والعملية تعكس صورة الإسلام الحق...</p>"},
+    content: `
+<p><span dir="rtl">يسعى برنامج الاقتصاد والمصارف الإسلامية في جامعة اليرموك إلى إعداد الكوادر البشرية المؤهلة المدربة المتوافقة مع حاجات سوق العمل في مجالات العمل المصرفي والمؤسسات الاقتصادية والتعليم والإفتاء والقضاء، وتقوم بدورها الفاعل في خدمة المجتمع، من خلال مواكبة المستجدات الاقتصادية والمصرفية، وفق قيم الأصالة والمعاصرة.</span></p>
+<p><span dir="rtl"><strong>الرؤية:</strong> برنامج رائد في تخريج كفاءات علمية متخصصة في الاقتصاد والمصارف الإسلامية بما يتفق مع قيم الصالة والمعاصرة والاعتدال.</span></p>
+`,
+  },
+  'home-file-1': {
+    content: `
+<p><span dir="rtl"> </span>1<span dir="rtl">. تزويد الطالب بالمعرفة الشاملة والمتكاملة والنظريات الأساسية في مجال الاقتصاد والمصارف الإسلامية.</span></p>
+<blockquote>
+<p>2<span dir="rtl">. تطوير مهارات الطالب الإدراكية وقدرته على التعلم الذاتي والبحث العلمي في مجال الاقتصاد والمصارف الإسلامية.</span></p>
+<p>3<span dir="rtl">. تمكين الطلاب من تطبيق المعرفة النظرية للمالية الإسلامية.</span></p>
+<p>4<span dir="rtl">. رفد مؤسسات المجتمع بالمختصين في مجالات الاقتصاد الإسلامي والمصارف الإسلامية.</span></p>
+<p>5<span dir="rtl">. تمكين الطالب من القيام بأدوار إيجابية فاعلة في مجتمعه وبيئة عمله في مجال الاقتصاد والمصارف الإسلامية، وموائمة مستجدات العصر.</span></p>
+</blockquote>
+`,
+  },
+  'home-file-2': {
+    content: `
+<p><span dir="rtl"> أنشئ برنامج الاقتصاد والمصارف الإسلامية مع مطلع العام الجامعي</span> 2001<span dir="rtl">\\</span>2002 <span dir="rtl">بقرار من مجلس العمداء رقم (</span>1/2001<span dir="rtl">)، لمنح درجة البكالوريوس في الاقتصاد والمصارف الإسلامية</span></p>
+<p><span dir="rtl">ويعد برنامج الاقتصاد والمصارف الإسلامية من البرامج الرائدة علمياً كباقي برامج كلية الشريعة والدراسات الإسلامية، إذ يسعى إلى توفير بيئة تعليميّة ملائمة لإعداد الكوادر المؤهلة والمدربة التي يحتاجها المجتمع وتتوافق مع حاجات سوق العمل ومتطلباته، وذلك لتلبية الحاجة إلى متخصصين في الاقتصاد الإسلامي والمصارف الإسلامية ممن يجمعون بين المعرفة في علوم الاقتصاد وعلوم الشريعة، خاصة بعد نمو هذا العلم وظهور النماذج التطبيقية لبعض مسائله وأحكامه، وتزايد الاهتمام به على المستوى المحلي والإسلامي والعالمي، لتقوم بدورها الفاعل في خدمة المجتمع، وفق قيم الأصالة والمعاصرة، الأمر الذي يسهم في مدّ جسور التعاون والتكامل مع المجتمع المحليّ والجامعيّ.</span> <a href="https://yarmoukuniversity2014-my.sharepoint.com/:w:/g/personal/sharia_quality_yu_edu_jo/EeM_qiNwQ9pPlcelxAszi4QB8S4l3VcrvLvRM_cXgbsARg?e=hJoG0t"><span dir="rtl">مرفق وصف البرنامج / نموذج</span> 3 <span dir="rtl"></span></a></p>
+<p><span dir="rtl">ويتكون برنامج البكالوريوس في الاقتصاد والمصارف الإسلامية من (</span>132<span dir="rtl">) ساعة معتمدة، وتم تقسيم الخطة وفقاً للتصنيفات الآتية: مقررات الجامعة الإجبارية (</span>15 <span dir="rtl">ساعة)، مقررات الجامعة الاختيارية (</span>12 <span dir="rtl">ساعة)، مقررات الكلية الإجبارية (</span>24 <span dir="rtl">ساعة)، مقررات التخصص الإجبارية (</span>72 <span dir="rtl">ساعة)، مقررات التخصص الاختيارية (</span> 9 <span dir="rtl">ساعة)، كما يدرس البرنامج خطته باللغة العربية، وتقع ضمن مجموعة مقررات تغطي أربعة أعوام (</span>8 <span dir="rtl">مستويات) بشكل تدريجي، ويتم تسهيل ذلك التدرج من خلال تسلسل محتوى مقررات البرنامج، والتي على أساسها تم وضع نظام المتطلبات السابقة لكل مقرر، بحيث يتمكن الطالب من الانتفال والتقدم من مستوى إلى الذي يليه. <a href="https://yarmoukuniversity2014-my.sharepoint.com/:w:/g/personal/sharia_quality_yu_edu_jo/ESl9hkci_DdCsTqojpG3QrsB6EoQg0P9ZhwIVHPDdiioYg?e=mNQ0Mm">مرفق خطة البرنامج</a></span></p>
+`,
+  },
+  'home-file-3': {
+    content: `
+<p><span dir="rtl">شهد قسم الاقتصاد والمصارف الإسلامية مجموعة من التغييرات الداخلية، والخارجية التي استهدفت الارتقاء بجودة البرنامج الأكاديمي، وتعزيز جاهزية خريجيه لتلبية احتياجات القطاعات المالي والاقتصادي والمصرفي والتعليمي. وقد أسهمت هذه التغييرات في إعداد كوادر مهنية مؤهلة قادرة على مواكبة المستجدات التكنولوجية، والرقمية في مجالات الاقتصاد والتمويل الإسلامي بما يمكنهم من تحقيق التميز والريادة في سوق العمل.</span></p>
+<p><strong><span dir="rtl">التغيرات في البيئة الداخلية للبرنامج والاعتمادات: أولاً</span>:</strong></p>
+<p>1<span dir="rtl">. تمت الموافقة على تسكين مؤهل الاقتصاد والمصارف الإسلامية- برنامج البكالوريوس ضمن الإطار الوطني للمؤهلات (المستوى السابع) بتاريخ</span> 17<span dir="rtl">\\</span>3<span dir="rtl">\\</span>2025<span dir="rtl">. <a href="https://sharia.yu.edu.jo/index.php/2025-04-04-16-46-24/2025-04-04-19-28-49/2025-04-04-19-31-49">مرفق قرار التسكين</a></span></p>
+<p>2<span dir="rtl">. التقدم بطلب الاعتماد الأردني لبرنامج البكالوريوس في الاقتصاد والمصارف الإسلامية للعام الجامعي</span> 2026<span dir="rtl">\\</span>2027<span dir="rtl">.</span></p>
+<p><strong><span dir="rtl">الموارد البشرية</span>: -</strong></p>
+<ol type="1">
+<li><p><span dir="rtl">حَرَصَ قسم الاقتصاد والمصارف الإسلامية على الارتقاء بقدرات أعضاء هيئة التدريس من خلال دعم مشاركتهم المستمرة في المؤتمرات الدولية وورش العمل، والدورات التدريبية المتخصصة. <a href="https://yarmoukuniversity2014-my.sharepoint.com/:b:/g/personal/sharia_quality_yu_edu_jo/EROCmM-k83tIooE7NnwmGkkBnilJzRD46PS6Qq4-2dq0bw?e=tH0lvD">مرفق كتب المشاركة في المؤتمر</a></span></p></li>
+<li><p><span dir="rtl">وخلال السنوات الخمس الماضية، استقبل قسم الاقتصاد والمصارف الإسلامية عدداً من أعضاء هيئة التدريس الجدد سواء ضمن برنامج التفرغ العلمي، أو من خلال التعيينات الأكاديمية الجديدة في القسم. <a href="https://yarmoukuniversity2014-my.sharepoint.com/:b:/g/personal/sharia_quality_yu_edu_jo/ERYRFOnzWVJJtsAaVGTPtsABg2udL3ICZ4vP-QPw0L7bLA?e=q0SDEg">مرفق كتب التعيين</a></span></p></li>
+</ol>
+<p><strong><span dir="rtl">تطوير البنية التحتية</span>: -</strong></p>
+<ol type="1">
+<li><p><span dir="rtl">تم استحداث قاعة مخصصة لمناقشات رسائل الماجستير والدكتوراه، وذلك بدعم من جهات مختلفة، حيث جهزت بكافة الأدوات والتقنيات الحديثة لتي ساهمت في تعزيز جودة العملية التعليمية والبحثية داخل القسم، وقد أطلق على هذه القاعات اسم المتبرعين تقديراً لدورهم الريادي في دعم العملية التعليمية، وذلك تأكيداً على أهمية الشراكة بين المؤسسات الأكاديمية، والقطاعات الأخرى سواء كانت فردية أو مؤسسية في خدمة المجتمع وتطوير المعرفة. <a href="https://yarmoukuniversity2014-my.sharepoint.com/:b:/g/personal/sharia_quality_yu_edu_jo/EeOR99vewaJJld60kOG_NrgBC9iS3iRjZ8P1KD2Y7Dgvcw?e=y31Tfw">مرفق استحداث قاعة الراجحي</a>. / <a href="https://yarmoukuniversity2014-my.sharepoint.com/:i:/g/personal/sharia_quality_yu_edu_jo/ETx37EC5iBdNrzZq2xfpt_wBbDvzpEj-5WDg1XjIsOn26A?e=lq6zth">مرفق استحداث قاعة الكيلاني</a></span></p></li>
+<li><p><span dir="rtl">شهدت القاعات الدراسية تحسينات كبيرة، شملت استبدال البنية التحتية القديمة، ودمج أدوات التدريس الحديثة. وقد ساهمت هذه التحسينات في خلق بيئة تعليمية أكثر راحة وفعالية، بما يتماشى مع المعايير التعليمية واستراتيجيات التدريس الحالية. <a href="https://yarmoukuniversity2014-my.sharepoint.com/:i:/g/personal/sharia_quality_yu_edu_jo/IQARzrCR0EF0SYLFxaYIxseqAfBk_VtxqgfL0z4mIIW1zUA?e=lNHlTj">مرفق للقاعات الذكية</a>/ مرفق تحديث مصلى الأبرار</span></p></li>
+<li><p><span dir="rtl">يتميز برنامج الاقتصاد والمصارف الإسلامية بخطة دراسية متوازنة، ومتعددة المعارف، ويلتزم بمراجعة وتحديث مقرَّراته الدراسية باستمرار، حيث قام بمراجعة الخطة مرتين خلال السنوات الخمس الماضية لضمان مواءمتها مع أحدث التطورات ومتطلبات سوق العمل. ويستند القسم في تحديثاته على ملاحظات أصحاب العمل، والتواصل مع المجلس الاستشاري، وإجراء عملية تقييم شاملة تُقارن البرنامج بنظرائه في المؤسسات الرائدة محليًا ودوليًا. <a href="https://yarmoukuniversity2014-my.sharepoint.com/:w:/g/personal/sharia_quality_yu_edu_jo/ESl9hkci_DdCsTqojpG3QrsB6EoQg0P9ZhwIVHPDdiioYg?e=czVRdA">مرفق خطة البرنامج</a>/</span> <a href="https://yarmoukuniversity2014-my.sharepoint.com/:w:/g/personal/sharia_quality_yu_edu_jo/EeM_qiNwQ9pPlcelxAszi4QB8S4l3VcrvLvRM_cXgbsARg?e=U9sz6m"><span dir="rtl">مرفق وصف البرنامج نموذج</span> 3 <span dir="rtl"></span></a><span dir="rtl">/ مرفق</span> <a href="https://yarmoukuniversity2014-my.sharepoint.com/:w:/g/personal/sharia_quality_yu_edu_jo/IQBBeIiDInKmSrIEuk3_mnbbARAfPLf9UMm9Jw7AVKqzwr8?e=U7NwKk"><span dir="rtl">الخطة المعدلة لمساق الذكاء الاصطناعي</span></a> <span dir="rtl"></span></p></li>
+</ol>
+<p><strong><span dir="rtl">ثانياً: التغيرات في البيئة الخارجية للبرنامج</span></strong></p>
+<p><span dir="rtl">أثرت العديد من التغييرات الخارجية على برنامج الاقتصاد والمصارف الإسلامية في السنوات الخمس الأخيرة، وكان لهذه التأثيرات سهمة إيجابية على البرنامج، ومن ذلك:</span></p>
+<ol type="1">
+<li><p><span dir="rtl">تأثير جائحة كوفيد-</span>19<span dir="rtl">: أحدثت جائحة كوفيد-</span>19 <span dir="rtl">اضطرابًا كبيرًا في التعليم العالي، مما دفع إلى تحول سريع نحو نماذج التعلم الإلكتروني والمدمج، وقد تكيف برنامج الاقتصاد والمصارف الإسلامية مع الوضع من خلال دمج الأدوات والمنصات الرقمية لضمان استمرارية التدريس والتعلم <a href="https://elearning.yu.edu.jo/login/index.php">(منصة التعلم الالكتروني).</a></span></p></li>
+<li><p><span dir="rtl">التقدم التكنولوجي: يلتزم برنامج الاقتصاد والمصارف الاسلامية بمواكبة التحولات التكنولوجية المتسارعة. وتماشيًا مع الرؤية الاستراتيجية للجامعة، قام البرنامج بتحديث مناهجه الدراسية لتشمل المواضيع المستجدة ذات الصلة والتطبيقات العملية. ويشمل ذلك دمج المقررات المتقدمة، ودمج التقنيات المتطورة في التدريس، مما يضمن إعداد الخريجين جيدًا لتلبية متطلبات بيئات العمل الحديثة. <a href="https://yarmoukuniversity2014-my.sharepoint.com/:w:/g/personal/sharia_quality_yu_edu_jo/IQBBeIiDInKmSrIEuk3_mnbbARAfPLf9UMm9Jw7AVKqzwr8?e=U7NwKk">خطط محدثة (ادخال مساق مقدمة في الذكاء الاصطناعي، وتطبيقات الذكاء الاصطناعي)</a></span></p></li>
+<li><p><span dir="rtl">العناية بردود الفعل من أصحاب العمل: أشارت ملاحظات أصحاب وجهات العمل إلى وجود فجوات في: المهارات الشخصية والقيادة والخبرة العملية، مما شجع البرنامج على دمج مكونات التطوير المهني والتدريب العملي للطلاب، بهدف تجهيز الخريجين بشكل أفضل لسوق العمل ورفع كفاءة البرنامج. <a href="https://yarmoukuniversity2014-my.sharepoint.com/:b:/g/personal/sharia_quality_yu_edu_jo/EVJ7V0asOKBJrfsO5KODBF0BXEqwdNUBU0z9W7Rb50t_3A?e=i71pFX">مرفق اليوم الوظيفي</a>/ <a href="https://yarmoukuniversity2014-my.sharepoint.com/:b:/g/personal/sharia_quality_yu_edu_jo/EToBNSw74H5BqaFoggjM7kYBeIPBs1pBNPdRnM0ztgsaQw?e=O61ZS7">مرفق مذكرة تعاون مع جهات العمل</a></span></p></li>
+</ol>
+<p><span dir="rtl">ويسعى البرنامج إلى استحداث وتطوير برامج أكاديمية نوعية تتوافق مع المتطلبات المحلية والإقليمية، وتسهم في إعداد خريجين يمتلكون الكفايات العلمية والمهارية والقيمية اللازمة للتميز في مجالات الدعوة والتعليم والبحث العلمي وخدمة المجتمع، كما ويولي البرنامج اهتمامًا بتطوير أساليب التعليم والتعلم والتقويم، وتشجيع البحث العلمي في القضايا والنوازل المعاصرة.</span></p>
+`,
+  },
+  'home-file-4': {
+    content: `
+<p><strong><span dir="rtl">نقاط القوة والإنجازات:</span></strong></p>
+<p><span dir="rtl">حقق برنامج الاقتصاد والمصارف الإسلامية تقدمًا ملحوظًا في تحسين الجودة الأكاديمية وبيئة التعلم. ويقدم البرنامج تعليماً أكاديمياً منظماً يعكس الالتزام بالمعايير العلمية والتربوية، ويغطي مجالات معرفية عدة وهي: النظرية الاقتصادية، وفقه المعاملات، والتطبيقات الاقتصادية، والمصارف الإسلامية والأسواق المالية والشركات والمحاسبة، وذلك ضمن خطة دراسية متوازنة، كما ويتميز البرنامج بكفاءة أعضاء هيئة التدريس، ووضوح الهيكل الأكاديمي، كما قام القسم من خلال الكلية بتحديث القاعات الدراسية بالتقنيات الحديثة، وتحديث المناهج الدراسية لتشمل مواضيع ناشئة مثل: الذكاء الاصطناعي وتطبيقاته في الاقتصاد والمصارف الاسلامية.</span></p>
+<p><span dir="rtl">علاوة على ذلك، يواصل القسم إظهار التزامه بالتميز الأكاديمي من خلال الاعتراف المستمر ببرامجه على المستويين الوطني والدولي. حيث تم اعتماد برنامج البكالوريوس في الاقتصاد والمصارف الإسلامية رسميًا في المستوى</span> 7 <span dir="rtl">ضمن الإطار الوطني للمؤهلات.</span></p>
+<p><span dir="rtl">وأظهر التقييم الذاتي أن البرنامج ينفذ بمستوى جيد جداً من الجودة، خاصة في الجوانب المعرفية والالتزام الأكاديمي، ودقة الإجراءات الإدارية، كما أجريت استبانات دورية وتحليلات بيانية داخل القسم ساعدت في تحديد جوانب القوة، والجوانب التي تحتاج للتحسين، وخلص التقرير إلى جملة من التوصيات التطويرية التي سيتم تنفيذها بعد صدور تقرير لجنة الاعتماد الوطني، مع تعهد القسم الكامل لتفعيل خطة تحسينية تتضمن آليات واضحة، ومؤشرات قابلة للقياس بالتنسيق مع وحدة الجودة في الكلية.</span></p>
+<p><span dir="rtl">ويسعى البرنامج للحصول على الاعتماد الأردني للبرامج الأكاديمية. ويؤكد استعداده الدائم للتطوير المستمر.</span></p>
+`,
+  },
+  'home-file-5': {
+    content: `
+<p><span dir="rtl">تم تسكين برنامج البكالوريوس في الاقتصاد والمصارف الإسلامية على المستوى السابع ضمن الإطار الوطني للمؤهلات بتاريخ</span> 17<span dir="rtl">\\</span>3<span dir="rtl">\\</span>2025<span dir="rtl">. <a href="https://sharia.yu.edu.jo/index.php/2025-04-04-16-46-24/2025-04-04-19-28-49/2025-04-04-19-31-49">مرفق قرار التسكين</a></span></p>
+`,
+  },
+  'home-file-6': {
+    content: `
+<p colspan="2">7.1 <span dir="rtl">إجمالي الساعات المعتمدة (</span>132<span dir="rtl">)</span></p>
+`,
+  },
+  'home-file-7': {
+    content: `
+<table>
+<colgroup>
+<col style="width: 56%">
+<col style="width: 43%">
+</colgroup>
+<tbody>
+<tr class="even">
+<td><strong><span dir="rtl">المجال المعرفي</span></strong></td>
+<td><p><strong><span dir="rtl">إجمالي الساعات المعتمدة</span></strong></p>
+<p><strong><span dir="rtl">(لكل مجال)</span></strong></p></td>
+</tr>
+<tr class="odd">
+<td><ol type="1">
+<li><p><span dir="rtl">متطلبات الجامعة اجبارية واختيارية</span></p></li>
+</ol></td>
+<td><span dir="rtl">(</span>27<span dir="rtl">) ساعة</span></td>
+</tr>
+<tr class="even">
+<td><ol start="2" type="1">
+<li><p><span dir="rtl">متطلبات الكلية الاجبارية</span></p></li>
+</ol></td>
+<td><span dir="rtl">(</span>24<span dir="rtl">) ساعة</span></td>
+</tr>
+<tr class="odd">
+<td><ol start="3" type="1">
+<li><p><span dir="rtl">النظرية الاقتصادية</span></p></li>
+</ol></td>
+<td><span dir="rtl">(</span>21<span dir="rtl">) ساعة</span></td>
+</tr>
+<tr class="even">
+<td><ol start="4" type="1">
+<li><p><span dir="rtl">الاقتصاد التطبيقي</span></p></li>
+</ol></td>
+<td><span dir="rtl">(</span>24<span dir="rtl">) ساعة</span></td>
+</tr>
+<tr class="odd">
+<td><span dir="rtl"></span>5<span dir="rtl">. فقه المعاملات الإسلامية</span></td>
+<td><span dir="rtl">(</span>6<span dir="rtl">) ساعات</span></td>
+</tr>
+<tr class="even">
+<td><span dir="rtl"></span>6<span dir="rtl">. الاقتصاد الرياضي والاحصاء</span></td>
+<td><span dir="rtl">(</span>6<span dir="rtl">) ساعات</span></td>
+</tr>
+<tr class="odd">
+<td><span dir="rtl">المجموع</span></td>
+<td><p><span dir="rtl">؟؟؟؟</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+`,
+  },
+  'home-file-8': {
+    content: `
+<table>
+<colgroup>
+<col style="width: 56%">
+<col style="width: 43%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong><span dir="rtl">الشهادات/ المؤهل الممنوح</span></strong></td>
+<td><strong><span dir="rtl">إجمالي الساعات المعتمدة</span></strong></td>
+</tr>
+<tr class="even">
+<td><ol type="1">
+<li><p><span dir="rtl">.</span>1<span dir="rtl">برنامج البكالوريوس في الاقتصاد والمصارف الإسلامية</span></p></li>
+</ol></td>
+<td>132 <span dir="rtl">ساعة</span></td>
+</tr>
+</tbody>
+</table>
+`,
+  },
+  'home-file-9': {
+    content: `
+<ol type="1">
+<li><p><span dir="rtl">الفرع العلمي</span></p></li>
+<li><p><span dir="rtl">الفرع الأدبي والشرعي</span></p></li>
+<li><p><span dir="rtl">فرع الادارة المعلوماتية</span></p></li>
+<li><p><span dir="rtl">القانون والشريعة (الحقل الجديد)</span></p></li>
+</ol>
+`,
+  },
+  'home-file-10': {
+    content: `
+<p><strong>1.11.1 <span dir="rtl">تطور أعداد الطلاب الملتحقين بالبرنامج</span></strong></p>
+<h1 class="عنوان-جدول-المحتويات" id="الجدول-رقم-0-1"><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>1<span dir="rtl">)</span></strong></h1>
+<p><strong><span dir="rtl">تطور أعداد الطلاب الملتحقين بالبرنامج</span></strong></p>
+<table>
+<colgroup>
+<col style="width: 28%">
+<col style="width: 9%">
+<col style="width: 10%">
+<col style="width: 14%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 0%">
+<col style="width: 12%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td colspan="2"><strong><span dir="rtl">الطلاب</span></strong></td>
+<td><p><strong><span dir="rtl">قبل عامين</span></strong></p>
+<h1 id="section" class="عنوان-جدول-المحتويات"><strong>(2023)</strong></h1></td>
+<td><p><strong><span dir="rtl">العام الماضي</span></strong></p>
+<h1 id="section-1" class="عنوان-جدول-المحتويات"><strong>(2024)</strong></h1></td>
+<td><p><strong><span dir="rtl">العام الحالي</span></strong></p>
+<h1 id="section-2" class="عنوان-جدول-المحتويات"><strong>(2025)</strong></h1></td>
+<td colspan="2"><p><strong><span dir="rtl">المتوقع</span></strong></p>
+<p><span dir="rtl"><strong>بعد عام</strong></span></p>
+<h1 id="section-3" class="عنوان-جدول-المحتويات"><strong>(2026)</strong></h1></td>
+<td><p><strong><span dir="rtl">المتوقع</span></strong></p>
+<p><strong><span dir="rtl">بعد عامين</span></strong></p>
+<h1 id="section-4" class="عنوان-جدول-المحتويات"><strong>(2027)</strong></h1></td>
+</tr>
+<tr class="even">
+<td rowspan="3"><p><strong><span dir="rtl">عدد الطلاب</span></strong></p>
+<p><strong><span dir="rtl">المخطط التحاقهم بالبرنامج</span></strong></p></td>
+<td><strong><span dir="rtl">ذكور</span></strong></td>
+<td>415</td>
+<td>405</td>
+<td>344</td>
+<td>362</td>
+<td colspan="2">380</td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">إناث</span></strong></td>
+<td>594</td>
+<td>530</td>
+<td>454</td>
+<td>476</td>
+<td colspan="2">500</td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">الإجمالي</span></strong></td>
+<td><strong>1009</strong></td>
+<td><strong>935</strong></td>
+<td><strong>798</strong></td>
+<td><strong>838</strong></td>
+<td colspan="2"><strong>880</strong></td>
+</tr>
+<tr class="odd">
+<td rowspan="3"><p><strong><span dir="rtl">العدد الكلي للطلاب</span></strong></p>
+<p><span dir="rtl"><strong>الملتحقين بالبرنامج</strong></span></p></td>
+<td><strong><span dir="rtl">ذكور</span></strong></td>
+<td>377</td>
+<td>368</td>
+<td>313</td>
+<td>279</td>
+<td colspan="2">248</td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">إناث</span></strong></td>
+<td>540</td>
+<td>482</td>
+<td>412</td>
+<td>367</td>
+<td colspan="2">327</td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">الإجمالي</span></strong></td>
+<td><strong>917</strong></td>
+<td><strong>850</strong></td>
+<td><strong>725</strong></td>
+<td><strong>646</strong></td>
+<td colspan="2"><strong>575</strong></td>
+</tr>
+<tr class="even">
+<td rowspan="3"><p><strong><span dir="rtl">عدد الطلاب الدوليين</span></strong></p>
+<p><strong><span dir="rtl">الملتحقين بالبرنامج</span></strong></p></td>
+<td><strong><span dir="rtl">ذكور</span></strong></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td colspan="2">1</td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">إناث</span></strong></td>
+<td>4</td>
+<td>3</td>
+<td>2</td>
+<td>2</td>
+<td colspan="2">2</td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">الإجمالي</span></strong></td>
+<td><strong>4</strong></td>
+<td><strong>3</strong></td>
+<td><strong>3</strong></td>
+<td><strong>2</strong></td>
+<td colspan="2"><strong>3</strong></td>
+</tr>
+<tr class="odd">
+<td rowspan="3"><p><strong><span dir="rtl">متوسط عدد الطلاب</span></strong></p>
+<p><strong><span dir="rtl">في الشُعب الدراسية</span></strong></p></td>
+<td><strong><span dir="rtl">ذكور</span></strong></td>
+<td>20.0</td>
+<td>20.4</td>
+<td>20.3</td>
+<td>20.3</td>
+<td colspan="2">20.3</td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">إناث</span></strong></td>
+<td>28.6</td>
+<td>26.7</td>
+<td>26.8</td>
+<td>26.7</td>
+<td colspan="2">26.7</td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">الإجمالي</span></strong></td>
+<td><strong>48.6</strong></td>
+<td><strong>47.16</strong></td>
+<td><strong>47.16</strong></td>
+<td><strong>47.0</strong></td>
+<td colspan="2"><strong>47.0</strong></td>
+</tr>
+<tr class="even">
+<td rowspan="3"><strong><span dir="rtl">نسبة عدد الطلاب للهيئة التعليمية</span></strong></td>
+<td><strong><span dir="rtl">ذكور</span></strong></td>
+<td>22.17</td>
+<td>26.28</td>
+<td>24.07</td>
+<td>18.6</td>
+<td colspan="2">16.5</td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">إناث</span></strong></td>
+<td>31.76</td>
+<td>34.4</td>
+<td>31.6</td>
+<td>24.4</td>
+<td colspan="2">21.8</td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">الإجمالي</span></strong></td>
+<td>53.9</td>
+<td>60.7</td>
+<td>55.7</td>
+<td>43.06</td>
+<td colspan="2">38<span dir="rtl">.</span></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><blockquote>
+<p><strong><span dir="rtl">الشكل رقم (</span>0<span dir="rtl">-</span>1<span dir="rtl">)</span></strong></p>
+</blockquote>
+<h1 id="تطور-أعداد-الملتحقين-بالبرنامج" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">تطور أعداد الملتحقين بالبرنامج</span></strong></h1>
+<blockquote>
+
+
+
+
+
+
+
+
+
+<p><strong><span dir="rtl"><a href="https://yarmoukuniversity2014-my.sharepoint.com/:i:/g/personal/sharia_quality_yu_edu_jo/IQC30osRxHBzRL-gLoje9JHwATm9OXQTVU3l2MEZSLRqzMY?e=h8yac4">مرفق إحصائية المقبولين في البرنامج\\ دائرة القبول والتسجيل</a></span></strong></p>
+<p><a href="https://yarmoukuniversity2014-my.sharepoint.com/:f:/g/personal/sharia_quality_yu_edu_jo/IgBwDdHmkFUuS6pjirNEtfaEAcAIQ6MopXb9oVm-LHRzAwA?e=bVWzS5"><strong><span dir="rtl">مرفق إحصائية عدد الطلاب في الشعب</span></strong></a></p>
+</blockquote>
+<p><strong><span dir="rtl">التعليق على البيانات:</span></strong></p>
+<h1 id="منهجية-تحديد-خانة-الطلاب-المخطط-التحاقهم-في-البرنامج" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">منهجية تحديد خانة الطلاب المخطط التحاقهم في البرنامج</span></strong></h1>
+<p><span dir="rtl">تمثل الأرقام المدرجة تحت بند "عدد الطلاب المخطط التحاقهم بالبرنامج" الأهداف الاستراتيجية الطموحة التي وضعها القسم، وهي لا تعكس بالضرورة الأعداد الفعلية التي تحققت، بل تعكس الطاقة الاستيعابية والجهود الترويجية المستهدفة وفيما يلي كيف تم تقدير الأهداف الماضية والمستقبلية.</span></p>
+<h1 id="الأهداف-الماضية-2023-2025-تم-تقدير-الأهداف-التخطيطية-للأعوام-الماضية-على-أساس-افتراض-أن-الخطة-الموضوعة-من-قبل-القسم-كانت-تتجاوز-الإنجاز-الفعلي-بنسبة-10-وذلك-يعكس-الطموح-الإداري-والفرص-المتاحة-في-السوق-التي-كان-يستهدفها-القسم.-وتم-توزيع-هذا-الهدف-الإجمالي-بناء-على-النسبة-النوعية-الفعلية-للالتحاق-في-كل-عام." class="عنوان-جدول-المحتويات"><span dir="rtl">الأهداف الماضية (</span>2023<span dir="rtl">-</span>2025<span dir="rtl">): تم تقدير الأهداف التخطيطية للأعوام الماضية على أساس افتراض أن الخطة الموضوعة من قبل القسم كانت تتجاوز الإنجاز الفعلي بنسبة</span> 10<span dir="rtl">%، وذلك يعكس الطموح الإداري والفرص المتاحة في السوق التي كان يستهدفها القسم. وتم توزيع هذا الهدف الإجمالي بناء على النسبة النوعية الفعلية للالتحاق في كل عام.</span></h1>
+<h1 id="الأهداف-المستقبلية-2026-2027-على-الرغم-من-التناقص-الذي-أظهرته-الأعداد-الفعلية-في-الفترة-الماضية-فقد-قرر-القسم-وضع-هدف-تخطيطي-طموح-يعكس-خطط-الاستقطاب-والترويج-الجديدة-حيث-تم-تحديد-هدف-نمو-سنوي-بنسبة-5-بدءا-من-الهدف-المخطط-له-لعام-2025-ما-يشير-إلى-التزام-القسم-بتنفيذ-برامج-استقطاب-فعالة-لقلب-تجاه-التناقص-وتحقيق-النمو-المستدام." class="عنوان-جدول-المحتويات"><span dir="rtl">الأهداف المستقبلية (</span>2026<span dir="rtl">-</span>2027<span dir="rtl">): على الرغم من التناقص الذي أظهرته الأعداد الفعلية في الفترة الماضية، فقد قرر القسم وضع هدف تخطيطي طموح يعكس خطط الاستقطاب والترويج الجديدة، حيث تم تحديد هدف نمو سنوي بنسبة</span> 5<span dir="rtl">% بدءا من الهدف المخطط له لعام</span> 2025 <span dir="rtl">ما يشير إلى التزام القسم بتنفيذ برامج استقطاب فعالة لقلب تجاه التناقص وتحقيق النمو المستدام.</span> </h1>
+<h1 id="منهجية-التنبؤ-بأعداد-الطلاب-الملتحقين-الكلي-والدوليين--في-البرنامج" class="عنوان-جدول-المحتويات"><strong>2<span dir="rtl">.منهجية التنبؤ بأعداد الطلاب الملتحقين –الكلي والدوليين- في البرنامج</span></strong></h1>
+<h1 id="تم-تقدير-الأعداد-المتوقعة-للطلاب-المخطط-التحاقهم-بالبرنامج-للعامين-2026-2027-بالاعتماد-على-منهجية-تحليل-الاتجاه-التاريخ-وذلك-باستخدام-طريقة-نسبة-النمو-السنوية-المركبة-وقد-لوحظ-أن-الأعداد-الاجمالية-للطلاب-الملتحقين-قد-شهدت-تناقصا-خلال-الفترة-المرجعية-2023-2025." class="عنوان-جدول-المحتويات"><span dir="rtl">تم تقدير الأعداد المتوقعة للطلاب المخطط التحاقهم بالبرنامج للعامين (</span>2026<span dir="rtl">-</span>2027<span dir="rtl">) بالاعتماد على منهجية تحليل الاتجاه التاريخ، وذلك باستخدام طريقة نسبة النمو السنوية المركبة، وقد لوحظ أن الأعداد الاجمالية للطلاب الملتحقين قد شهدت تناقصا خلال الفترة المرجعية (</span>2023<span dir="rtl">-</span>2025<span dir="rtl">).</span></h1>
+<h1 id="وتعكس-هذه-التقديرات-واقع-التحديات-الديموغرافية-والتحولات-في-سوق-العمل-وهذا-التنبؤ-ضروري-كأداة-تخطيطية-حيوية-لضمان-كفاءة-استخدام-الموارد-وتصميم-خطط-استقطاب-فعالة-على-المستوى-المحلي-والدولي-تستهدف-معالجة-التناقص-المسجل." class="عنوان-جدول-المحتويات"><span dir="rtl">وتعكس هذه التقديرات واقع التحديات الديموغرافية والتحولات في سوق العمل، وهذا التنبؤ ضروري كأداة تخطيطية حيوية لضمان كفاءة استخدام الموارد وتصميم خطط استقطاب فعالة على المستوى المحلي والدولي تستهدف معالجة التناقص المسجل.</span></h1>
+<p><span dir="rtl">لكن لابد من الإشارة إلى ملاحظة تمثل خصوصية لكلية الشريعة وأقسامها الأكاديمية ولها علاقة بالطلبة المقبولين في البرنامج العادي والدولي وهي: يتبنى القسم استراتيجية فاعلة ومستدامة لاستقطاب الطلبة الوافدين، ترتكز بشكل أساسي على تفعيل مذكرات التفاهم واتفاقيات التعاون الدولي التي تربط كلية الشريعة بمؤسسات تعليمية ودول عدة لا سيما دول شرق آسيا.</span> <strong><a href="https://yarmoukuniversity2014-my.sharepoint.com/:b:/g/personal/sharia_quality_yu_edu_jo/IQBpbxQMR7BSSpr8QFxDkio_AUhpphk_A7nPe6uPi-LqisE?e=vxQVIs"><span dir="rtl">مذكرة تفاهم</span> 1</a><span dir="rtl">،</span> <a href="https://yarmoukuniversity2014-my.sharepoint.com/:i:/g/personal/sharia_quality_yu_edu_jo/EQr386ddxUdMgOrWliNM9TcBBfiwxoJDvJANsoJcdOot3Q?e=tDwS51"><span dir="rtl">مذكرة تفاهم</span> 2</a><span dir="rtl">.</span></strong></p>
+<p><span dir="rtl">وقد أشارت البيانات السابقة إلى انخفاض أعداد الطلبة على البرنامج الدولي، إلا أن ذلك لا يعد مؤشرا على تراجع القدرة الاستقطابية؛ بل هو نتيجة مباشرة لسياسة الكلية في تقديم تسهيلات نوعية لهؤلاء الطلبة بموجب الاتفاقيات المبرمة، حيث يتم معاملتهم معاملة "البرنامج العادي" من حيث الرسوم. والجدول التالي يبين ذلك:</span></p>
+<h1 id="وبالنظر-إلى-الأرقام-الفعلية-المرفقة-بالإحصائية-الصادرة-عن-القبول-والتسجيل-نجح-القسم-في-استقطاب-269-طالبا-وطالبة-عام-2023م-و246-طالبا-وطالبة-عام-2024م-و171-طالبا-وطالبة-عام-2025-من-غير-الأردنيين-مما-يعزز-من-مكانة-البرنامج-في-معايير-الاعتماد-الوطني-ويؤكد-قدرته-التنافسية-في-استقطاب-الجنسيات-المتعددة-وخلق-بيئة-تعليمية-متنوعة-ثقافيا-متجاوزا-بذلك-المفهوم-الضيق-للمسميات-البرامجية-إلى-قياس-الأثر-الاستقطابي-الفعلي.-وفيما-يلي-الجدول-الذي-يوضح-ما-سبق." class="عنوان-جدول-المحتويات"><span dir="rtl">وبالنظر إلى الأرقام الفعلية المرفقة بالإحصائية الصادرة عن القبول والتسجيل، نجح القسم في استقطاب:</span> 269 <span dir="rtl">طالبا وطالبة عام</span> 2023<span dir="rtl">م، و</span>246 <span dir="rtl">طالبا وطالبة عام</span> 2024<span dir="rtl">م، و</span>171 <span dir="rtl">طالبا وطالبة عام</span> 2025 <span dir="rtl">من غير الأردنيين، مما يعزز من مكانة البرنامج في معايير الاعتماد الوطني، ويؤكد قدرته التنافسية في استقطاب الجنسيات المتعددة وخلق بيئة تعليمية متنوعة ثقافيا، متجاوزا بذلك المفهوم الضيق للمسميات البرامجية إلى قياس الأثر الاستقطابي الفعلي. وفيما يلي الجدول الذي يوضح ما سبق.</span></h1>
+<p><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>2<span dir="rtl">)</span></strong></p>
+<h1 id="أعداد-الطلبة-الملتحقين-بالبرنامج-على-النظام-التنافسي" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">أعداد الطلبة الملتحقين بالبرنامج على النظام التنافسي</span></strong></h1>
+<table>
+<colgroup>
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 12%">
+<col style="width: 8%">
+<col style="width: 12%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 12%">
+<col style="width: 18%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><span dir="rtl"></span></td>
+<td><span dir="rtl"></span></td>
+<td><strong><span dir="rtl">تنافسي\\</span>2025</strong></td>
+<td><span dir="rtl"></span></td>
+<td><strong><span dir="rtl">تنافسي\\</span>2024</strong></td>
+<td><span dir="rtl"></span></td>
+<td><span dir="rtl"></span></td>
+<td><strong><span dir="rtl">تنافسي\\</span>2023</strong></td>
+<td><span dir="rtl"></span></td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">الاردنيين</span></strong></td>
+<td><strong><span dir="rtl">غير الاردنيين</span></strong></td>
+<td><strong><mark><span dir="rtl">المجموع</span></mark></strong></td>
+<td><strong><span dir="rtl">الاردنيين</span></strong></td>
+<td><strong><span dir="rtl">غير الاردنيين</span></strong></td>
+<td><strong><mark><span dir="rtl">المجموع</span></mark></strong></td>
+<td><strong><span dir="rtl">الأردنيين</span></strong></td>
+<td><strong><span dir="rtl">غير الاردنيين</span></strong></td>
+<td><strong><mark><span dir="rtl">المجموع</span></mark></strong></td>
+</tr>
+<tr class="odd">
+<td>572</td>
+<td>153</td>
+<td><strong><mark>725</mark></strong></td>
+<td>612</td>
+<td>246</td>
+<td><strong><mark>858</mark></strong></td>
+<td>665</td>
+<td>269</td>
+<td><strong><mark>934</mark></strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong><span dir="rtl">الشكل رقم (</span>0<span dir="rtl">-</span>2<span dir="rtl">)</span></strong></p>
+<h1 id="أعداد-الطلبة-الملتحقين-بالبرنامج-على-النظام-التنافسي-1" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">أعداد الطلبة الملتحقين بالبرنامج على النظام التنافسي</span></strong></h1>
+<h1 id="section-5" class="عنوان-جدول-المحتويات"></h1>
+
+
+
+
+
+<h1 id="مرفق-إحصائية-المقبولين-في-البرنامج-دائرة-القبول-والتسجيل" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">مرفق إحصائية المقبولين في البرنامج\\ دائرة القبول والتسجيل</span></strong></h1>
+
+<h1 id="منهجية-التعامل-مع-متوسط-عدد-الطلاب-في-الشعب-الدراسية" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">منهجية التعامل مع متوسط عدد الطلاب في الشعب الدراسية</span></strong></h1>
+<p><span dir="rtl"><strong>أولاً:</strong> بخصوص بيانات (</span>2025<span dir="rtl">) المتوفر منها في وقت إعداد التقييم الذاتي هي جدول الفصل الدراسي الأول فقط، حيث بلغ عدد شعب الفصل الأول (</span>37<span dir="rtl">) شعبة، عدد الطلاب الكلي المسجلين بهذه الشعب (</span>1745<span dir="rtl">) طالبا.</span></p>
+<h1 id="ثانيا-منهجية-احتساب-وتفصيل-متوسط-عدد-الطلاب-في-الشعب-الدراسية-اعتمد-على-المتوسط-الإجمالي-الفعلي-المستخرج-من-قسمة-العدد-الكلي-للطلاب-على-العدد-الكلي-للشعب" class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>ثانياً:</strong> منهجية احتساب وتفصيل متوسط عدد الطلاب في الشعب الدراسية اعتمد على المتوسط الإجمالي الفعلي المستخرج من قسمة العدد الكلي للطلاب على العدد الكلي للشعب</span></h1>
+<h1 id="اما-بالنسبة-للتفصيل-النوعي-بتقسيم-المتوسط-الإجمالي-المحتسب-لكل-عام-على-فئتي-الذكور-والاناث-فاعتمد-على-استخدام-نسبة-التوزيع-الفعلي-للطلاب-الملتحقين-في-ذلك-العام-مع-افتراض-أن-هذه-النسبة-تنطبق-على-توزيع-العدد-داخل-كل-شعبة." class="عنوان-جدول-المحتويات"><span dir="rtl">اما بالنسبة للتفصيل النوعي بتقسيم المتوسط الإجمالي المحتسب لكل عام على فئتي الذكور والاناث فاعتمد على استخدام نسبة التوزيع الفعلي للطلاب الملتحقين في ذلك العام، مع افتراض أن هذه النسبة تنطبق على توزيع العدد داخل كل شعبة.</span> </h1>
+<h1 id="ثالثا-بالنسبة-لتقدير-المتوسطات-المستقبلية-افترضنا-ثبات-المتوسط-عند-47-طالبا-في-الشعبة-تقريبا-لعام-2026-و-2027-وسنستخدم-نسبة-التوزيع-لعام-2025-للتوزيع-النوعي-المستقبلي." class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>ثالثا:</strong> بالنسبة لتقدير المتوسطات المستقبلية افترضنا ثبات المتوسط عند</span> <strong>47 <span dir="rtl">طالبا </span></strong><span dir="rtl">في الشعبة تقريباً لعام (</span>2026<span dir="rtl">) و (</span>2027<span dir="rtl">) وسنستخدم نسبة التوزيع لعام (</span>2025<span dir="rtl">) للتوزيع النوعي المستقبلي.</span></h1>
+<p><span dir="rtl"><strong>رابعا:</strong> يشير متوسط عدد الطلاب في الشعب الدراسية إلى كفاءة عالية في استغلال الكوادر الأكاديمية والمساحات الصفية، وجودة البيئة التعليمة، كما أن المتوسط كان مستقر تقريبا وهذا الاستقرار على الرغم من انخفاض العدد الكلي للطلاب يشير إلى أن القسم اتخذ إجراءات إدارية لتقليل عدد الشعب المطروحة للحفاظ على مستوى معين من الكفاءة.</span></p>
+<p><span dir="rtl">كما أن التوقعات المستقبلية تؤكد التزام القسم بالحفاظ على كفاءة استخدام الموارد وإدارة انكماش اعداد الطلاب عن طريق تخفيض عدد الشعب الدراسية بدلا من السماح بانخفاض حاد في حجم الشعبة.</span></p>
+<p><span dir="rtl">كما نلاحظ سيطرة الاناث على التوزيع، فالنسبة الأكبر من الطلاب داخل الشعبة هي من الاناث مما يؤكد أن التركيبة النوعية للبرنامج تميل بشكل واضح نحو الاناث، وهذا يتناسب مع تفصيلات العدد الكلي للمقبولين في البرنامج حيث ان عدد الاناث أكبر من عدد الذكور، وهذه الملاحظة على تستدعي ضرورة وضع استراتيجيات من قبل القسم لاستقطاب الذكور لمعالجة اختلاف نسبة توزيع الذكور عن الاناث.</span></p>
+<h1 id="منهجية-التعامل-مع-نسبة-عدد-الطلاب-للهيئة-التعلمية" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">منهجية التعامل مع نسبة عدد الطلاب للهيئة التعلمية</span></strong></h1>
+<h1 id="أولا-منهجية-احتساب-وتفصيل-نسبة-عدد-الطلاب-للهيئة-التعلمية-اعتمد-على-المتوسط-الإجمالي-المستخرج-من-قسمة-عدد-الطلبة-المقبولين-في-البرنامج-في-كل-عام-على-العدد-الإجمالي-للهيئة-التدريسية." class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>أولاً:</strong> منهجية احتساب وتفصيل نسبة عدد الطلاب للهيئة التعلمية اعتمد على المتوسط الإجمالي المستخرج من قسمة عدد الطلبة المقبولين في البرنامج في كل عام على العدد الإجمالي للهيئة التدريسية.</span></h1>
+<h1 id="ثانيا-بخصوص-أعداد-الهيئة-التعلمية-شهدت-أعداد-أعضاء-الهيئة-التعليمية-في-القسم-تغيرا-طفيفا-عبر-الأعوام-الثلاثة-الماضية-نتيجة-عوامل-تنظيمية-وأكاديمية-تمثلت-في-التقاعد-والاستقالة-وانتهاء-العقود-إضافة-إلى-الإجازات-العلمية-والتعيينات-الجديدة.-وقد-جاءت-الأعداد-على-النحو-الآتي" class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>ثانيا:</strong> بخصوص أعداد الهيئة التعلمية: شهدت أعداد أعضاء الهيئة التعليمية في القسم تغيراً طفيفاً عبر الأعوام الثلاثة الماضية نتيجة عوامل تنظيمية وأكاديمية، تمثلت في التقاعد، والاستقالة، وانتهاء العقود، إضافة إلى الإجازات العلمية والتعيينات الجديدة. وقد جاءت الأعداد على النحو الآتي:</span></h1>
+<ul>
+<li><p><span dir="rtl">عام</span> 2023<span dir="rtl">: بلغ عدد أعضاء الهيئة التعليمية (</span>17<span dir="rtl">) عضواً.</span></p></li>
+<li><p><span dir="rtl">عام</span> 2024<span dir="rtl">: انخفض العدد إلى (</span>14<span dir="rtl">) عضواً بسبب تقاعد أحد أعضاء الهيئة، وانتهاء عقد عضو، واستقالة عضو آخر.</span></p></li>
+<li><p><span dir="rtl">عام</span> 2025<span dir="rtl">: بلغ العدد (</span>13<span dir="rtl">) عضواً نتيجة تقاعد أحد أعضاء الهيئة، وإجازة تفرغ علمي لعضوين، مقابل تعيين عضوين جديدين.</span></p></li>
+</ul>
+<p><span dir="rtl">وبناءً على ذلك، تم اعتماد عدد مستقبلي تقديري يبلغ (</span>15<span dir="rtl">) عضواً، باحتساب العدد الفعلي في عام</span> 2025 <span dir="rtl">وعودة عضوي الهيئة من إجازة التفرغ العلمي.</span></p>
+<h1 id="ثالثا-شهدت-نسبة-عدد-الطلاب-للهيئة-التعليمية-ارتفاعا-غير-مرغوب-فيه-في-2024-وصلت-إلى-60.7-بسبب-نقص-الكادر-الأكاديمي-تقاعد-واستقالة.-لمعالجة-هذا-التحدي-وضع-القسم-خطة-استراتيجية-لخفض-النسبة-بشكل-حاد-ومستدام-حيث-من-المتوقع-أن-تصل-إلى-38.3-في-عام-2027-وذلك-بفضل-القرار-الإداري-لتعزيز-الكادر-من-خلال-تعيين-عضوين-وعودة-عضوين-تدريس-مما-يؤكد-التزام-القسم-بتحسين-جودة-التفاعل-الأكاديمي-والالتزام-بمعايير-الاعتماد." class="عنوان-جدول-المحتويات"><span dir="rtl"><strong>ثالثا:</strong> شهدت نسبة عدد الطلاب للهيئة التعليمية ارتفاعاً غير مرغوب فيه في</span> 2024 <span dir="rtl">(وصلت إلى</span> 60.7<span dir="rtl">) بسبب نقص الكادر الأكاديمي (تقاعد واستقالة). لمعالجة هذا التحدي، وضع القسم خطة استراتيجية لخفض النسبة بشكل حاد ومستدام، حيث من المتوقع أن تصل إلى</span> 38.3 <span dir="rtl">في عام</span> 2027<span dir="rtl">، وذلك بفضل القرار الإداري لتعزيز الكادر (من خلال: تعيين عضوين وعودة عضوين تدريس)، مما يؤكد التزام القسم بتحسين جودة التفاعل الأكاديمي والالتزام بمعايير الاعتماد.</span></h1></td>
+</tr>
+<tr class="even">
+<td><span dir="rtl"></span></td>
+</tr>
+</tbody>
+</table>
+<p><span dir="rtl">* يتم إدراج جدول منفصل للمقرر الرئيس ولكل فرع من فروع البرنامج</span></p>
+<p><strong>2.11.1 <span dir="rtl">تطور أعداد خريجي البرنامج</span></strong></p>
+<p><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>3<span dir="rtl">)</span></strong></p>
+<h1 class="عنوان-جدول-المحتويات" id="تطور-أعداد-خريجي-البرنامج"><strong><span dir="rtl">تطور أعداد خريجي البرنامج</span></strong></h1>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 40%">
+<col style="width: 18%">
+<col style="width: 1%">
+<col style="width: 17%">
+<col style="width: 1%">
+<col style="width: 21%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong><span dir="rtl">الخريجون</span></strong></td>
+<td><p><strong><span dir="rtl">قبل ثلاثة أعوام</span></strong></p>
+<h1 id="section-6" class="عنوان-جدول-المحتويات"><strong>(2022)</strong></h1></td>
+<td colspan="2"><p><strong><span dir="rtl">قبل عامين</span></strong></p>
+<h1 id="section-7" class="عنوان-جدول-المحتويات"><strong>(2023)</strong></h1></td>
+<td colspan="2"><p><strong><span dir="rtl">العام الماضي</span></strong></p>
+<h1 id="section-8" class="عنوان-جدول-المحتويات"><strong>(2024)</strong></h1></td>
+</tr>
+<tr class="even">
+<td colspan="6"><strong><span dir="rtl">أعداد الخريجين</span></strong></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">بكالوريوس\\ اقتصاد ومصارف إسلامية</span></strong></td>
+<td colspan="2">90</td>
+<td colspan="2">186</td>
+<td>250</td>
+</tr>
+<tr class="even">
+<td><strong><mark><span dir="rtl">المجموع</span></mark></strong></td>
+<td colspan="2"><strong><mark>90</mark></strong></td>
+<td colspan="2"><strong><mark>186</mark></strong></td>
+<td><strong><mark>250</mark></strong></td>
+</tr>
+<tr class="odd">
+<td colspan="6"><strong><span dir="rtl">توظيف الخريجين</span></strong></td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">عدد الموظفين من خريجي البرنامج</span></strong></td>
+<td colspan="2"><span dir="rtl">غير متوفر</span></td>
+<td colspan="2"><span dir="rtl">غير متوفر</span></td>
+<td><span dir="rtl">غير متوفر</span></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">نسبة الموظفين إلى إجمالي الخريجين</span></strong></td>
+<td colspan="2">0%</td>
+<td colspan="2">0%</td>
+<td>0%</td>
+</tr>
+</tbody>
+</table>
+<h1 class="عنوان-جدول-المحتويات" id="مرفق-إحصائية-الخريجين-دائرة-القبول-والتسجيل"><strong><a href="https://yarmoukuniversity2014-my.sharepoint.com/:i:/g/personal/sharia_quality_yu_edu_jo/IQAi6NTiavZNSYPyM-lAJpveAf_Uf75QOKVl12Zr1ESXYTA?e=ncNx39"><span dir="rtl">مرفق إحصائية الخريجين\\ دائرة القبول والتسجيل</span></a></strong> </h1>
+<p><strong><span dir="rtl">التعليق على بيانات</span></strong></p>
+<p><span dir="rtl"><strong>أولاً:</strong> يعد معدل توظيف الخريجين مؤشرا حيوياً لقياس مدى تحقيق البرنامج لأهدافه التعليمية، ومدى تلبية مخرجاته لاحتياجات سوق العمل، وأظهرت البيانات الحالية أن مؤشر التوظيف (عدد الموظفين ونسبتهم) غير متوفرة لجميع الدفعات المدرجة (</span>2022<span dir="rtl">-</span>2024<span dir="rtl">) بسبب عدم وجود آلية رسمية ومنتظمة لمسح ومتابعة الخريجين في الماضي، وتم ادراج نسبة صفر بالمئة (</span>0<span dir="rtl">%) في الجدول وذلك لغرض الإشارة إلى الفجوة في البيانات وليس لتمثيل معدل التوظيف الفعلي للخريجين.</span></p>
+<p><span dir="rtl"><strong>ثانياً:</strong> إدراكا لأهمية تحديد عدد الخريجين فسيعمد البرنامج إلى اتخاذ إجراءات تصحيحية تتمثل بإيجاد آلية تساعد البرنامج في توفير بيانات دقيقة بشأن التوظيف.</span></p>
+<p><strong>3.11.1 <span dir="rtl">معدل الطلبة الخريجين</span></strong></p>
+<p><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>4<span dir="rtl">)</span></strong></p>
+<h1 class="عنوان-جدول-المحتويات" id="معدل-الطلبة-الخريجين-للبرنامج"><strong><span dir="rtl">معدل الطلبة الخريجين للبرنامج</span></strong></h1>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 9%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td colspan="2" rowspan="2"><span dir="rtl"></span></td>
+<td colspan="4"><strong><span dir="rtl">عام التخرج</span></strong></td>
+</tr>
+<tr class="even">
+<td><p><strong><span dir="rtl">قبل ثلاثة أعوام</span></strong></p>
+<h1 id="section-9" class="عنوان-جدول-المحتويات"><strong>(2022)</strong></h1></td>
+<td><p><strong><span dir="rtl">قبل عامين</span></strong></p>
+<h1 id="section-10" class="عنوان-جدول-المحتويات"><strong>(2023)</strong></h1></td>
+<td><p><strong><span dir="rtl">العام الماضي</span></strong></p>
+<h1 id="section-11" class="عنوان-جدول-المحتويات"><strong>(2024)</strong></h1></td>
+<td><p><strong><span dir="rtl">العام الحالي</span></strong></p>
+<h1 id="section-12" class="عنوان-جدول-المحتويات"><strong>(2025)</strong></h1></td>
+</tr>
+<tr class="odd">
+<td rowspan="3"><strong><span dir="rtl">عدد طلاب الدفعة الذين بدأوا البرنامج</span></strong></td>
+<td><strong><span dir="rtl">الطلاب</span></strong></td>
+<td>414</td>
+<td>377</td>
+<td>368</td>
+<td>313</td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">الطالبات</span></strong></td>
+<td>580</td>
+<td>540</td>
+<td>482</td>
+<td>412</td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">الاجمالي</span></strong></td>
+<td><strong>994</strong></td>
+<td><strong>917</strong></td>
+<td><strong>850</strong></td>
+<td><strong>725</strong></td>
+</tr>
+<tr class="even">
+<td rowspan="3"><strong><span dir="rtl">عدد طلاب الدفعة الذين تخرجوا من البرنامج</span></strong></td>
+<td><strong><span dir="rtl">الطلاب</span></strong></td>
+<td>25</td>
+<td>52</td>
+<td>92</td>
+<td><span dir="rtl">---</span></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">الطالبات</span></strong></td>
+<td>65</td>
+<td>134</td>
+<td>158</td>
+<td><span dir="rtl">---</span></td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">الاجمالي</span></strong></td>
+<td><strong>90</strong></td>
+<td><strong>186</strong></td>
+<td><strong>250</strong></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+</tr>
+<tr class="odd">
+<td rowspan="3"><strong><span dir="rtl">معدل التخرج</span></strong></td>
+<td><strong><span dir="rtl">الطلاب</span></strong></td>
+<td>6.04</td>
+<td>13.79</td>
+<td>25.00</td>
+<td><span dir="rtl">---</span></td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">الطالبات</span></strong></td>
+<td>11.21</td>
+<td>24.81</td>
+<td>32.78</td>
+<td><span dir="rtl">---</span></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">الاجمالي</span></strong></td>
+<td><strong>9.05</strong></td>
+<td><strong>20.28</strong></td>
+<td><strong>29.41</strong></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+</tr>
+<tr class="even">
+<td colspan="6"><p><strong><span dir="rtl">الشكل رقم (</span>0<span dir="rtl">-</span>4<span dir="rtl">)</span></strong></p>
+<p><strong><span dir="rtl">معدل الطلبة الخريجين للبرنامج</span></strong></p></td>
+</tr>
+<tr class="odd">
+<td colspan="6"><h1 id="مرفق-إحصائية-المقبولين-في-البرنامج-دائرة-القبول-والتسجيل-1" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">مرفق إحصائية المقبولين في البرنامج\\ دائرة القبول والتسجيل</span></strong></h1>
+<h1 id="مرفق-إحصائية-الخريجين-دائرة-القبول-والتسجيل-1" class="عنوان-جدول-المحتويات"><a href="https://yarmoukuniversity2014-my.sharepoint.com/:i:/g/personal/sharia_quality_yu_edu_jo/IQAi6NTiavZNSYPyM-lAJpveAf_Uf75QOKVl12Zr1ESXYTA?e=ncNx39"><strong><span dir="rtl">مرفق إحصائية الخريجين\\ دائرة القبول والتسجيل</span></strong></a> </h1>
+<p><strong><span dir="rtl">التعليق على البيانات:</span></strong></p>
+<p><span dir="rtl"><strong>أولا:</strong> فيما يتعلق بالإحصائيات الخاصة بالعام الحالي (</span>2025<span dir="rtl">)، فهي غير متوفرة حتى تاريخه، إذ أعدت هذه الإحصائيات قبل تخرج أي طالب من طلبة دفعة</span> 2025 <span dir="rtl">من البرنامج</span></p>
+<p><span dir="rtl"><strong>ثانيا:</strong> تظهر البيانات الخاصة بمعدل تخرج الدفع اتجاها إيجابيا ومتسارعا على مدار الأعوام الثلاثة الماضية، حيث ارتفع المعدل الكلي من (</span>9.05<span dir="rtl">) لدفعة عام</span> 2022 <span dir="rtl">ليصل إلى (</span>29.41<span dir="rtl">) لدفعة عام</span> 2024<span dir="rtl">، ويمثل هذا الارتفاع قفزة نوعية تعكس تحسنا ملحوظا في قدرة البرنامج على الاحتفاظ بالطلاب واستكمالهم لمتطلبات التخرج بنجاح، مما قد يشير إلى فعالية الاستراتيجيات الأكاديمية وخدمات الدعم الطلابي المطبقة مؤخرا.</span></p>
+<p><span dir="rtl"><strong>ثالثا:</strong> بالنسبة للمقارنة بين معدلات تخرج الطلاب والطالبات، فعلى الرغم من التحسن العام لكن يظهر معدل تخرج الطالبات تفوقا واضحا ومستمرا على معدل تخرج الطلاب في جميع الأعوام المرصودة، وهذا التباين يستدعي تحديد العوامل التي قد تؤثر سلبا على أداء واستكمال الطلاب الذكور للبرنامج. ونقترح تدخلات مستهدفة لدعم هذه الفئة ورفع معدل تخرجها ليقترب من المستوى المحقق للطالبات.</span></p></td>
+</tr>
+</tbody>
+</table>
+<p>1.11.1 <span dir="rtl">أعداد هيئة التدريس</span></p>
+<h1 class="عنوان-جدول-المحتويات" id="الجدول-رقم-0-5-أعداد-هيئة-التدريس"><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>5<span dir="rtl">) أعداد هيئة التدريس</span></strong></h1>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 0%">
+<col style="width: 13%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+</colgroup>
+<thead>
+<tr class="header">
+<th colspan="2" rowspan="2"><span dir="rtl"></span></th>
+<th rowspan="2"><strong><span dir="rtl">هيئة التدريس</span></strong></th>
+<th colspan="3"><strong><span dir="rtl">أردني</span></strong></th>
+<th colspan="3"><strong><span dir="rtl">غير أردني</span></strong></th>
+<th colspan="3"><p><strong><span dir="rtl">متوسط عبء التدريس</span></strong></p>
+<p><span dir="rtl"><strong>لإجمالي هيئة التدريس</strong></span></p></th>
+</tr>
+<tr class="odd">
+<th><strong><span dir="rtl">ذكور</span></strong></th>
+<th><strong><span dir="rtl">إناث</span></strong></th>
+<th><strong><span dir="rtl">إجمالي</span></strong></th>
+<th><strong><span dir="rtl">ذكور</span></strong></th>
+<th><strong><span dir="rtl">إناث</span></strong></th>
+<th><strong><span dir="rtl">إجمالي</span></strong></th>
+<th><strong><span dir="rtl">ذكور</span></strong></th>
+<th><strong><span dir="rtl">إناث</span></strong></th>
+<th><strong><span dir="rtl">إجمالي</span></strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td rowspan="5"><strong><span dir="rtl">أعضاء هيئة التدريس</span></strong></td>
+<td colspan="2"><strong><span dir="rtl">أستاذ</span></strong></td>
+<td>8</td>
+<td>1</td>
+<td>9</td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td>9</td>
+<td>9</td>
+<td><strong>18</strong></td>
+</tr>
+<tr class="even">
+<td colspan="2"><strong><span dir="rtl">أستاذ مشارك</span></strong></td>
+<td>2</td>
+<td>1</td>
+<td>3</td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td>12</td>
+<td>12</td>
+<td><strong>24</strong></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><strong><span dir="rtl">أستاذ مساعد</span></strong></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+</tr>
+<tr class="even">
+<td colspan="2"><strong><span dir="rtl">محاضر متفرغ</span></strong></td>
+<td><span dir="rtl">---</span></td>
+<td>2</td>
+<td>2</td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td>12</td>
+<td><strong>12</strong></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><strong><span dir="rtl">الإجمالي</span></strong></td>
+<td><strong>10</strong></td>
+<td><strong>4</strong></td>
+<td><strong>14</strong></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+<td><strong>21</strong></td>
+<td><strong>33</strong></td>
+<td><strong>54</strong></td>
+</tr>
+<tr class="even">
+<td rowspan="4"><strong><span dir="rtl">أعضاء هيئة التدريس من غير حملة الدكتوراه</span></strong></td>
+<td colspan="2"><strong><span dir="rtl">محاضر</span></strong></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><strong><span dir="rtl">معيد</span></strong></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+</tr>
+<tr class="even">
+<td colspan="2"><strong><span dir="rtl">مدرس</span></strong></td>
+<td><span dir="rtl">---</span></td>
+<td>1</td>
+<td>1</td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+<td>15</td>
+<td><strong>15</strong></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><strong><span dir="rtl">الإجمالي</span></strong></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+<td><strong>1</strong></td>
+<td><strong>1 <span dir="rtl"></span></strong></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+<td><strong><span dir="rtl">---</span></strong></td>
+<td><strong>15</strong></td>
+<td><strong>15</strong></td>
+</tr>
+</tbody>
+</table>
+<p><span dir="rtl"><strong>التعليق على البيانات:</strong> يظهر الجدول أن اجمالي عدد أعضاء هيئة التدريس الحاصلين على الدكتوراه، وغير الحاصلين عليها يعادل</span> 15 <span dir="rtl">عضوا، وتتركز جميعهم ضمن فئة الأردني، وتعد تركيبة هيئة التدريس قوية من حيث الرتب الاكاديمية، حيث أن ما يقارب نصف الهيئة بل أكثر يحملون رتبة أستاذ مشارك، وأستاذ. لكن هنالك تحد واضح في عدم وجود أعضاء هيئة تدريس من حملة الجنسيات غير الأردني، وهنالك تفاوت بين الجنسين، فأعداد هيئة التدريس الذكور أعلى من الإناث. <a href="https://yarmoukuniversity2014-my.sharepoint.com/:f:/g/personal/sharia_quality_yu_edu_jo/IgBpXJou912fS56cmE_DlSskAZRH5XEtVL7qm5ra4ca9YPU?e=wGwF9s"><strong>مرفق المقررات التي يدرسها عضو هيئة التدريس</strong></a>/ <a href="https://yarmoukuniversity2014-my.sharepoint.com/:f:/g/personal/sharia_quality_yu_edu_jo/IgBpXJou912fS56cmE_DlSskAZRH5XEtVL7qm5ra4ca9YPU?e=wGwF9s"><strong>مرفق العبء الدراسي الخاص بالقسم</strong></a>/ <a href="https://aqac.yu.edu.jo/index.php/en/2023-05-28-10-11-24"><strong>نماذج العبء التدريسي على موقع الجامعة</strong></a>/ <a href="https://sharia.yu.edu.jo/index.php/islamiceco-acad-ar"><strong>أعضاء الهيئة التدريسية على موقع الجامعة</strong></a></span></p>
+<p><strong><span dir="rtl">تصنيف هيئة التدريس وفقاً (متفرغ / غير متفرغ)</span></strong></p>
+<p><strong><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>6<span dir="rtl">)</span></strong></p>
+<h1 class="عنوان-جدول-المحتويات" id="تصنيف-أعضاء-هيئة-التدريس"><strong><span dir="rtl">تصنيف أعضاء هيئة التدريس</span></strong></h1>
+<table>
+<colgroup>
+<col style="width: 28%">
+<col style="width: 23%">
+<col style="width: 22%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th rowspan="3"><strong><span dir="rtl">هيئة التدريس</span></strong></th>
+<th colspan="3"><span dir="rtl"></span></th>
+</tr>
+<tr class="odd">
+<th rowspan="2"><strong><span dir="rtl">متفرغ</span></strong></th>
+<th colspan="2"><strong><span dir="rtl">غير متفرغ</span></strong></th>
+</tr>
+<tr class="header">
+<th><strong><span dir="rtl">العدد</span></strong></th>
+<th><strong><span dir="rtl">ما يعادله بالدوام الكامل</span></strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong><span dir="rtl">ذكور</span></strong></td>
+<td>10</td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+</tr>
+<tr class="even">
+<td><strong><span dir="rtl">إناث</span></strong></td>
+<td>5</td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+</tr>
+<tr class="odd">
+<td><strong><span dir="rtl">الإجمالي</span></strong></td>
+<td>15</td>
+<td><span dir="rtl">---</span></td>
+<td><span dir="rtl">---</span></td>
+</tr>
+</tbody>
+</table>
+<h1 class="عنوان-جدول-المحتويات" id="مرفق-العبء-الدراسي"><a href="https://yarmoukuniversity2014-my.sharepoint.com/:f:/g/personal/sharia_quality_yu_edu_jo/IgBpXJou912fS56cmE_DlSskAZRH5XEtVL7qm5ra4ca9YPU?e=wGwF9s"><strong><span dir="rtl">مرفق العبء الدراسي</span></strong></a></h1>
+<h1 class="عنوان-جدول-المحتويات" id="نماذج-العبء-التدريسي-على-موقع-الجامعة"><a href="https://aqac.yu.edu.jo/index.php/en/2023-05-28-10-11-24"><strong><span dir="rtl">نماذج العبء التدريسي على موقع الجامعة</span></strong></a></h1>
+<h1 class="عنوان-جدول-المحتويات" id="أعضاء-الهيئة-التدريسية-على-موقع-الجامعة"><strong><span dir="rtl"><a href="https://sharia.yu.edu.jo/index.php/islamiceco-acad-ar">أعضاء الهيئة التدريسية على موقع الجامعة</a></span></strong> </h1>
+<ol type="1">
+<li><p><span dir="rtl">التقويم العام للبيانات الإحصائية للبرنامج التعليمي:</span></p></li>
+</ol>
+<p><span dir="rtl"><strong>المنهجية المتبعة في التحسين</strong></span></p>
+<p><span dir="rtl">قام برنامج بكالوريوس الاقتصاد والمصارف الإسلامية بجمع البيانات والوثائق الخاصة بالبرنامج خلال الأعوام الخمس الماضية وتحليلها، إذ عمد إلى مقارنة البرنامج بمرجعيات محلية وإقليمية ودولية، وكذلك مقارنة أداء البرنامج بمعايير الجودة المعتمدة والتي تصدر عن هيئة اعتماد مؤسسات التعليم العالي، والتعديل عليها بشكل دوري، إضافة للتعاون مع الشركاء من الأطراف المعنية من أرباب العمل والمجتمع المحلي والخبراء على مستوى الأردن والعالم العربي، وعقد الشراكات لاستقطاب الطلبة الدوليين.</span></p>
+<p>1<span dir="rtl">. تحليل البيانات الكمية للطلبة والخريجين وهيئة التدريس لقياس الأداء وتحديد الفجوات.</span></p>
+<p>2<span dir="rtl">. اعتماد المقارنة بين القياس القبلي والبعدي للتحقق من الأثر.</span></p>
+<p>3<span dir="rtl">. المراجعة المنتظمة والتدخلات المستهدفة ومراقبة النتائج.</span></p>
+<ul>
+<li><p><strong><span dir="rtl">الملخص</span></strong></p></li>
+</ul>
+<p><span dir="rtl">أظهرت نتائج التحليل وجود تحديات رئيسة تمثلت في: تناقص أعداد الطلبة مما استدعى وضع أهداف تخطيطية طموحة بنسبة نمو</span> 5<span dir="rtl">% لقلب اتجاه التناقص، كما وأظهرت النتائج ارتفاع نسبة الطلبة إلى الهيئة التدريسية في بعض السنوات، وضعف البيانات الخاصة بتوظيف الخريجين.</span></p>
+<p><span dir="rtl">وفي المقابل كشفت البيانات عن تحسن ملحوظ في معدلات التخرج، مع تحدي التباين النوعي لصالح الطالبات، كما وتحسنت كفاءة التشغيل من خلال الحفاظ على ثبات متوسط أعداد الطلبة في الشعب الدراسية. كما وأن انخفاض الكادر الأكاديمي رفع نسبة عدد الطلاب للهيئة التدريسية، في بعض السنوات إلا أن خطة تعزيز الكادر تهدف لخفضها بحلول عام</span> 2027<span dir="rtl">.</span></p>
+<p><span dir="rtl">وبناء عليه ركزت خطة التحسين على الاستدامة ورفع الكفاءة الأكاديمية، وتعزيز مخرجات البرنامج بما يتوافق مع متطلبات الاعتماد الوطني.</span></p>
+<ul>
+<li><p><strong><span dir="rtl">جوانب القوة:</span></strong></p></li>
+</ul>
+<blockquote>
+<p><span dir="rtl">تتلخص جوانب قوة البرنامج في الجوانب الآتية:</span></p>
+</blockquote>
+<ol type="1">
+<li><p><span dir="rtl">خطة دراسية متكاملة ومناهج دراسية قوية وشاملة ومتوافقة مع متطلبات سوق العمل.</span></p></li>
+<li><p><span dir="rtl">المرافق جيدة ومجهزة بما يتناسب مع حاجات البرنامج.</span></p></li>
+<li><p><span dir="rtl">قوة التركيبة الأكاديمية فهي متخصصة وذات خبرة بمجال التخصص وأكثر من نصفهم يحملون رتبة أستاذ أو أستاذ مشارك.</span></p></li>
+<li><p><span dir="rtl">كفاءة التخطيط للموارد فمن الملاحظ استقرار متوسط عدد الطلاب في الشعب الدراسية.</span></p></li>
+<li><p><span dir="rtl">تحسن معدلات التخرج.</span></p></li>
+<li><p><span dir="rtl">وجود خطة مستقبلية واضحة لخفض نسبة الطلاب إلى أعداد التدريس.</span></p></li>
+</ol>
+<ul>
+<li><p><strong><span dir="rtl">الجوانب التي تحتاج إلى تحسين</span></strong></p></li>
+</ul>
+<ol type="1">
+<li><p><span dir="rtl">زيادة أعداد الطلبة الملتحقين فعليا بالبرنامج.</span></p></li>
+<li><p><span dir="rtl">موازنة نسبة الطلبة إلى الهيئة التدريسية في عام</span> 2024 <span dir="rtl">بشكل يتوافق مع معايير الجودة.</span></p></li>
+<li><p><span dir="rtl">وضع خطة لاستقطاب الطلبة الذكور مقارنة بالإناث.</span></p></li>
+<li><p><span dir="rtl">محاولة رفع معدلات تخرج الطلبة الذكور على نحو يوازي معدلات تخرج الإناث.</span></p></li>
+<li><p><span dir="rtl">دعم البرنامج الدولي والعمل على زيادة أعداده، مع العلم أن الطلبة الوافدين من شرق أسيا والذين يعاملون معاملة الطلبة الأردنيين من حيث الرسوم يدعموا نقطة البرنامج الدولي.</span></p></li>
+<li><p><span dir="rtl">وضع خطة لتوثيق البيانات الخاصة بتوظيف الخريجين.</span></p></li>
+<li><p><span dir="rtl">التدريب والتوظيف وتوسيع فرص اكتساب الخبرة العملية والتواصل.</span></p></li>
+<li><p><span dir="rtl">التحديث على المناهج الدراسية بما يواكب المتطلبات المعاصرة.</span></p></li>
+</ol>
+<ul>
+<li><p><strong><span dir="rtl">أولويات التحسين</span></strong></p></li>
+</ul>
+<ol type="1">
+<li><p><span dir="rtl">تحسين الاستقطاب الطلابي المحلي والدولي.</span></p></li>
+<li><p><span dir="rtl">خفض نسبة الطلاب للهيئة التدريسية.</span></p></li>
+<li><p><span dir="rtl">دعم الطلاب الذكور سواء من حيث زيادة أعدادهم، ورفع معدلات تخرجهم.</span></p></li>
+<li><p><span dir="rtl">بناء نظام تتبع وتوثيق لتوظيف الخريجين.</span></p></li>
+</ol>
+<ul>
+<li><p><strong><span dir="rtl">أهداف خطة التحسين</span></strong></p></li>
+</ul>
+<ol type="1">
+<li><p><span dir="rtl">رفع أعداد الطلبة الملتحقين بالبرنامج بنسبة نمو سنوي لا تقل عن</span> 5<span dir="rtl">%.</span></p></li>
+<li><p><span dir="rtl">خفض نسبة الطلبة إلى الهيئة التدريسية.</span></p></li>
+<li><p><span dir="rtl">تقليص الفجوة بين معدلات تخرج الذكور والإناث.</span></p></li>
+<li><p><span dir="rtl">الإبقاء على متوسط عدد الطلاب في الشعب ثابتا تقريبا عند</span> 47<span dir="rtl">.</span></p></li>
+</ol>
+<ul>
+<li><p><strong><span dir="rtl">البيانات والقياسات ونتائج المؤشرات القبلية.</span></strong></p></li>
+</ul>
+<p><span dir="rtl">أظهرت البيانات القبلية تباينا في أعداد الطلبة وتوزيع العبء التدريسي، مع الحاجة إلى ضبط بعض المؤشرات بما ينسجم مع معايير الاعتماد.</span></p>
+<ul>
+<li><p><strong><span dir="rtl">الاجراءات التي اتبعت في المنهجية (التحسين).</span></strong></p></li>
+</ul>
+<p><span dir="rtl">يتم تقييم برنامج بكالوريوس الاقتصاد والمصارف الإسلامية باتباع منهجية علمية واضحة، ابتداءً من توجيه الطلبة واستقطابهم للبرنامج، مرورًا بجميع الإجراءات المتبعة خلال سنوات الدراسة لإكساب الطالب التميز، وجعله قادرا على الانخراط في سوق العمل بنجاح. وبرنامج بكالوريوس الاقتصاد والمصارف الإسلاميةيقوم بتطبيق الإجراءات والسياسات المتبعة في جامعة اليرموك، من خلال تشكيل اللجان العلمية الأكاديمية منذ بداية كل عام دراسي، والتي تعمل كل منها لرفع سوية البرنامج من خلال الآتي:</span></p>
+<ol type="1">
+<li><p><span dir="rtl">التحديث المستمر للخطط الدراسية وخطط المقررات، والمحتوى التعليمي.</span></p></li>
+<li><p><span dir="rtl">رفع سوية التدريس والتعلم، من خلال الابتكار والاستعانة بالتقنيات قدر المستطاع.</span></p></li>
+<li><p><span dir="rtl">توضيح كيفية بناء الاختبارات وتقييمها لأعضاء هيئة التدريس وللطلبة على حدّ سواء.</span></p></li>
+<li><p><span dir="rtl">صياغة الأسس العملية وتقييمها، مع مراعاة التخصصات العلمية لأعضاء هيئة التدريس للحصول على أفضل المخرجات.</span></p></li>
+</ol>
+<p><strong><span dir="rtl">البيانات ونتائج المؤشرات بعد التحسين.</span></strong></p>
+<p><span dir="rtl">من خلال الاستبانات، والتعرف على ما وصل إليه البرنامج، قياسا مع البرامج الأخرى المشابهة داخل الجامعة مما يرتبط مع البرنامج ويتقاطع في الشراكات والمصالح، وأيضا المقارنات المعيارية مع شبيهات البرنامج من برامج أخرى في جامعات محلية ودولية.</span></p>
+<ol type="1">
+<li><p><span dir="rtl">تعزيز الكادر الأكاديمي لخفض نسبة الطلاب للهيئة.</span></p></li>
+<li><p><span dir="rtl">إدارة كفاءة التشغيل من خلال اتخاذ إجراءات إدارية لتقليل عدد الشعب المطروحة للحفاظ على مستوى ثابت من الكفاءة.</span></p></li>
+<li><p><span dir="rtl">الاستقطاب المستقبلي من خلال تحديد هدف نمو مستقبلي طموح بنسبة</span> 5<span dir="rtl">% للسنوات المستقبلية.</span></p></li>
+</ol>
+<ul>
+<li><p><strong><span dir="rtl">البيانات ونتائج المؤشرات بعد التحسين.</span></strong></p></li>
+</ul>
+<p><span dir="rtl">أظهرت نتائج القياس البعدي تحسنا تدريجيا في بعض المؤشرات، خاصة المتعلقة بالاستقرار الأكاديمي وتوازن الموارد.</span></p>
+<p><span dir="rtl">الجدول رقم (</span>0<span dir="rtl">-</span>7<span dir="rtl">)</span></p>
+<p><span dir="rtl">نتائج المؤشرات بعد التحسين</span></p>
+<table>
+<colgroup>
+<col style="width: 43%">
+<col style="width: 56%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><h1 id="المؤشر" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">المؤشر</span></strong></h1></td>
+<td><h1 id="النتيجة-المتوقعة-لعام-2027" class="عنوان-جدول-المحتويات"><strong><span dir="rtl">النتيجة المتوقعة لعام</span> 2027</strong></h1></td>
+</tr>
+<tr class="even">
+<td><h1 id="العدد-الكلي-للطلاب-الملتحقين" class="عنوان-جدول-المحتويات"><span dir="rtl">العدد الكلي للطلاب الملتحقين</span></h1></td>
+<td><h1 id="طالبا-تنبؤ-بانكماش-مستمر-بناء-على-الاتجاه-التاريخي" class="عنوان-جدول-المحتويات">575 <span dir="rtl">طالبا (تنبؤ بانكماش مستمر بناء على الاتجاه التاريخي)</span></h1></td>
+</tr>
+<tr class="odd">
+<td><h1 id="نسبة-عدد-الطلاب-للهيئة-التدريسية-الإجمالي" class="عنوان-جدول-المحتويات"><span dir="rtl">نسبة عدد الطلاب للهيئة التدريسية (الإجمالي)</span></h1></td>
+<td><h1 id="انخفاض-حاد-ومستدام" class="عنوان-جدول-المحتويات">38.3 (<span dir="rtl">انخفاض حاد ومستدام</span>)</h1></td>
+</tr>
+<tr class="even">
+<td><h1 id="متوسط-عدد-الطلاب-في-الشعب-الدراسية-الإجمالي" class="عنوان-جدول-المحتويات"><span dir="rtl">متوسط عدد الطلاب في الشعب الدراسية (الإجمالي)</span></h1></td>
+<td><h1 id="استقرار-مخطط" class="عنوان-جدول-المحتويات">47.0 (<span dir="rtl">استقرار مخطط</span>)</h1></td>
+</tr>
+<tr class="odd">
+<td><h1 id="عدد-أعضاء-هيئة-التدريس" class="عنوان-جدول-المحتويات"><span dir="rtl">عدد أعضاء هيئة التدريس</span></h1></td>
+<td><h1 id="عضوا-بناء-على-عودة-الأعضاء-من-الاجازة" class="عنوان-جدول-المحتويات">15 <span dir="rtl">عضوا (بناء على عودة الأعضاء من الاجازة)</span></h1></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong><span dir="rtl">النتائج والمقارنة بين القياسين (قبل التحسين، بعد التحسين).</span></strong></p></li>
+</ul>
+<p><span dir="rtl">تشير النتائج إلى تحسن نسبي في الأداء العام، مع بقاء بعض المؤشرات التي تتطلب استمرارية في خطط التحسين.</span></p>
+<p><span dir="rtl">قبلياً: انخفاض أعداد الطلبة، وارتفاع العبء التدريسي، وضعف بيانات الخريجين.</span></p>
+<p><span dir="rtl">بعدياً: تحسن الاستدامة العددية، وانخفاض العبء التدريسي، وتحسن في معدلات التخرج.</span></p>
+<p><strong><span dir="rtl">أهم التوصيات والمقترحات.</span></strong></p>
+<p><span dir="rtl">معالجة التباين النوعي من خلال وضع استراتيجيات مستهدفة لاستقطاب الذكور وتقديم دعم أكاديمي خاص لرفع معدل تخرجهم ليقترب من مستوى الطالبات، واعتماد خطة استقطاب متعددة المسارات محليا ودوليا، وكذلك التوثيق الوظيفي من خلال البدء الفوري في جمع وتوثيق بيانات توظيف الخريجين ونسبتهم لأغراض الاعتماد والمقارنة، وتطوير استراتيجيات تسويقية الكترونية للمنصات المفضلة من قبل المرحلة العمرية المستهدفة لاستقطاب الطلبة، وتعزيز التعاون مع المجتمع المحلي بعقد اتفاقيات مختلفة، إضافة لتشجيع الطلبة على الانخراط في سوق العمل بعمل مشروعات ومبادرات فردية، والاستمرار في تعزيز جودة الكادر الأكاديمي كمياً ونوعياً، وأخيراً ربط البرنامج بسوق العمل عبر شراكات التدريب والتوظيف.</span></p>
+<p><strong><span dir="rtl">النتائج :</span></strong></p>
+<p><span dir="rtl">تعد زيادة أعداد الطلبة في البرنامج وتطورها دليلًا على نجاح البرنامج، كما يبين مؤشر رضا الطلبة وأعضاء هيئة التدريس عن البرنامج ارتفاع مستوى الرضا لديهم عمومًا.</span></p>
+`,
+  },
 };
 
-// أضف رقم الدليل ومساره الفعلي عند رفع ملف PDF، مع إبقاء النقاط والشرطات كما في التقرير.
+// أضف رقم الدليل بصيغة المعيار.الفرعي.الدليل ومسار ملف PDF الفعلي.
 const evidenceFiles = {
   // '1.1.1': 'pdfs/1.1.1.pdf',
 };
@@ -134,7 +1210,7 @@ function evidenceLink(reference, file) {
   return link;
 }
 
-function linkEvidenceNumber(nodes, start, end, reference, file) {
+function renderEvidenceNumber(nodes, start, end, reference) {
   const first = nodes.find(node => start < node.end);
   const last = nodes.find(node => end <= node.end);
   const range = document.createRange();
@@ -145,12 +1221,27 @@ function linkEvidenceNumber(nodes, start, end, reference, file) {
       last.text.parentElement.closest('a') ||
       range.cloneContents().querySelector('a')) return;
 
-  const link = evidenceLink(reference, file);
-  link.append(range.extractContents());
-  range.insertNode(link);
+  const number = document.createElement('bdi');
+  number.textContent = reference;
+  const file = evidenceFiles[reference];
+  let replacement = number;
+  if (file) {
+    replacement = evidenceLink(reference, file);
+    replacement.append(number);
+  }
+  range.deleteContents();
+  range.insertNode(replacement);
 }
 
-function resolveEvidence(content) {
+function evidenceNumber(source, section) {
+  const [criterion, subcriterion] = section.split('.');
+  const [first, middle, last] = source.split(/\s*[.\-–]\s*/);
+  if (middle === subcriterion && first === criterion) return `${section}.${last}`;
+  if (middle === subcriterion && last === criterion) return `${section}.${first}`;
+  return source.replace(/\s/g, '');
+}
+
+function resolveEvidence(content, section) {
   const references = new Set();
   for (const paragraph of content.querySelectorAll('p')) {
     const walker = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT);
@@ -163,23 +1254,20 @@ function resolveEvidence(content) {
       offset = end;
     }
 
-    const links = [];
+    const numbers = [];
     for (const match of paragraph.textContent.matchAll(evidencePattern)) {
-      const reference = match[1].replace(/\s/g, '');
+      const reference = evidenceNumber(match[1], section);
       references.add(reference);
-      const file = evidenceFiles[reference];
-      if (file) {
-        const start = match.index + match[0].indexOf(match[1]);
-        links.push({ start, end: start + match[1].length, reference, file });
-      }
+      const start = match.index + match[0].indexOf(match[1]);
+      numbers.push({ start, end: start + match[1].length, reference });
     }
-    for (const link of links.reverse()) {
-      linkEvidenceNumber(nodes, link.start, link.end, link.reference, link.file);
+    for (const { start, end, reference } of numbers.reverse()) {
+      renderEvidenceNumber(nodes, start, end, reference);
     }
   }
 
   for (const marker of content.querySelectorAll('[data-evidence-reference]')) {
-    const reference = marker.dataset.evidenceReference;
+    const reference = evidenceNumber(marker.dataset.evidenceReference, section);
     references.add(reference);
     const file = evidenceFiles[reference];
     if (file) {
@@ -245,7 +1333,7 @@ function renderSection(item, button) {
     contentBody.replaceChildren(message);
   }
 
-  if (item.subcriterion) renderEvidence(resolveEvidence(contentBody));
+  if (item.number) renderEvidence(resolveEvidence(contentBody, item.number));
 }
 
 function sectionButton(item, inSubmenu = false) {
@@ -305,12 +1393,14 @@ function showCriterion(criterion, index) {
   group.append(groupTitle);
 
   for (const [subIndex, label] of criterion.subcriteria.entries()) {
+    const number = `${index + 1}.${subIndex + 1}`;
+    const numberedLabel = `${number} ${label}`;
     group.append(sectionButton({
       key: `${key}-sub${subIndex + 1}`,
-      label,
-      heading: `المعيار الفرعي ${ordinals[subIndex]}: ${label}`,
-      path: [name, label],
-      subcriterion: true,
+      label: numberedLabel,
+      heading: `${number} المعيار الفرعي ${ordinals[subIndex]}: ${label}`,
+      path: [name, numberedLabel],
+      number,
     }));
   }
 
@@ -339,11 +1429,11 @@ const criterionContent = {
   'crit1-intro': {
     content: `
 <p><strong><span dir="rtl">(درجة التقويم الإجمالية: .......)</span></strong></p>
-<p><span dir="rtl">يُظهر برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةفي جامعة اليرموك مستوىً متقدّمًا من التنظيم والتخطيط والإدارة الأكاديمية، من خلال هيكل مؤسسي واضح يعتمد على السياسات والأنظمة المعتمدة في الجامعة، ويضمن الشفافية والنزاهة والعدالة في جميع إجراءاته.</span></p>
-<p><span dir="rtl">يرتكز البرنامج على التخطيط الأكاديمي المنهجي الذي يشمل مراجعة دورية للأداء والتقارير السنوية، إضافة إلى تحديد نقاط القوة والضعف والفرص والتحديات، مما يساعد في تطوير السياسات وتحسين جودة المخرجات التعليمية باستمرار، كما يعتمد البرنامج على رسالة واضحة وأهداف واقعية قابلة للقياس، منسجمة مع رسالة كلية الشريعة والجامعة، ومتوافقة مع متطلبات الإطار الوطني الأردني للمؤهلات وسوق العمل المحلي والعالمي.</span></p>
-<p><span dir="rtl">يلتزم البرنامج بمبادئ النزاهة والشفافية عبر سياسات تقييم عادلة للطلبة وأعضاء هيئة التدريس، إضافة إلى إجراءات واضحة للتظلم والشكاوى، وحفظ حقوق الملكية الفكرية والبحثية، ويُعزّز ذلك بمشاركة أصحاب العلاقة من طلبة وأعضاء هيئة تدريس وخبراء وممثلين عن سوق العمل في عمليات التطوير والتحسين المستمر.</span></p>
-<p><span dir="rtl">أما على صعيد الكادر الأكاديمي، فقد نجح البرنامج في استقطاب أعضاء هيئة تدريس من خلفيات أكاديمية متنوعة بما يضمن التكامل بين الجوانب النظرية والتطبيقية، وتوظيف الخبرات البحثية والمهنية لخدمة العملية التعليمية. كما تتوفر آليات واضحة للتقييم والترقية والتطوير المهني، إلى جانب خطط للتفرغ العلمي والبحثي بما يدعم جودة الأداء الأكاديمي إجمالًا، يتمتع برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةبقدرة تنظيمية وإدارية قوية مكّنته من تحقيق إنجازات ملموسة في إدارة البرنامج الأكاديمي، مدعومة بالأدلة الرسمية والتقارير الداخلية والخارجية، ما يجعله نموذجًا متقدمًا في التخطيط الأكاديمي وإدارة الجودة وضمان التحسين المستمر.</span></p>
-<p><span dir="rtl">الشكل (</span>1<span dir="rtl">-</span>1<span dir="rtl">): المعايير الفرعية للمعيار الأول: إدارة البرنامج الأكاديمي</span></p>
+<p><span dir="rtl">يُعد تنظيم إدارة البرنامج الأكاديمي في جامعة اليرموك حجر الأساس لضمان جودة العملية التعليمية وتحقيق أهداف برنامج الاقتصاد والمصارف الاسلامية بكفاءة وفاعلية. فالإدارة الأكاديمية الفاعلة لا تتمثل فقط في الجوانب الإدارية والإجرائية، بل تشمل بناء هيكل تنظيمي واضح المعالم، وتوزيعاً دقيقاً للأدوار والمسؤوليات، إضافة إلى توفير آليات رقابية وتشغيلية تعزز الانسجام بين مكونات البرنامج كافة. ويقوم هذا المعيار على مبادئ الحوكمة الرشيدة التي تضمن اتخاذ القرارات الأكاديمية وفق أسس موضوعية، وتوفر بيئة تعليمية مستقرة وقادرة على التطور المستمر</span>.</p>
+<p><span dir="rtl">ويحرص البرنامج على الارتباط الوثيق برسالة ورؤية الكلية والجامعة، وترجمتها إلى خطط تنفيذية تسهم في تحقيق نواتج تعلم الطلبة ورفع سوية البحث العلمي وخدمة المجتمع. كما يضطلع القسم الأكاديمي بدور محوري في قيادة العملية التعليمية ومتابعة شؤون الطلبة وأعضاء هيئة التدريس، وفي تطوير الخطط الدراسية بما يتناسب مع التطورات العلمية والاحتياجات الوطنية والإقليمية. وتُعد اللجان الأكاديمية والجودة أحد المكونات الرئيسية التي تعزز فعالية الإدارة، من خلال متابعة الأداء، وتقييم الممارسات، وتقديم التوصيات المبنية على بيانات وشواهد موثقة</span>.</p>
+<p><span dir="rtl">ولا ينفصل هذا المعيار عن منظومة المساءلة والشفافية، حيث يعتمد البرنامج أساليب معلنة لتنظيم العمل الأكاديمي والإداري، ويحرص على التواصل المستمر مع أصحاب العلاقة من طلبة وخريجين وأعضاء هيئة تدريس. وتتيح هذه المنهجية أُطراً واضحة للتطوير المستمر، بما يسهم في تعزيز جودة التعليم، وتحسين المخرجات، وضمان مواءمتها لمتطلبات سوق العمل وتوقعات الجهات المهنية</span>.</p>
+<p><span dir="rtl">ويمثل هذا المعيار الأساس الذي تُبنى عليه بقية المعايير، إذ يوفّر الإطار المؤسسي والتنظيمي الذي يضمن تشغيل البرنامج بكفاءة، ويعزز من قدرته على التكيف مع التحديات، ويكرس ثقافة الجودة والتحسين المستمر داخل القسم والكلية والجامعة</span>.</p>
+<p><span dir="rtl">الشكل (1-1): المعايير الفرعية للمعيار الأول: إدارة البرنامج الأكاديمي</span></p>
 `,
   },
   'crit1-sub1': {
@@ -354,63 +1444,16 @@ const criterionContent = {
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><p><span dir="rtl">يتوفر في كلية الشريعة برنامج اكاديمي يمنح درجة البكالوريوس في كلية الشريعة وفق هيكل اداري يتبع للهيكل التنظيمي لكلية الشريعة في جامعة اليرموك، يقوم مجلس القسم بالعديد من المهام وله العديد من الصلاحيات المحددة والمعلنة لجميع أعضائه . [</span>1.1.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">جدول</span> <span data-evidence-reference="1.1.1" data-word-href="../../workspace/private/pdfs/1%20المعيار%20الأول-إدارة%20البرنامج%20الأكاديمي/1.1%20المعيار%20الفرعي%20الأول-التخطيط%20الأكاديمي/1.1.1"><span dir="rtl">(</span>1<span dir="rtl">-</span>1<span dir="rtl">)</span></span> <span dir="rtl">نقاط القوة، ونقاط الضعف، والفرص والتحديات التي يواجهها برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةوتم أخذ هذه الملاحظات بناء على الاستبانة الموجهة بين طلبة الشريعة وأرباب العمل.</span></p>
-<table>
-<colgroup>
-<col style="width: 52%">
-<col style="width: 47%">
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><strong><span dir="rtl">أولًا: نقاط القوة (</span>Strengths<span dir="rtl">)</span></strong></td>
-<td><strong><span dir="rtl">نقاط الضعف (</span>Weaknesses<span dir="rtl">)</span></strong></td>
-</tr>
-<tr class="even">
-<td><p>1<span dir="rtl">-تلبية الإدارة العليا في الجامعة – بمختلف مستوياتها – لاحتياجات الكلية الواردة في موازنتها السنوية.</span></p>
-<p><strong>2<span dir="rtl">-</span></strong> <span dir="rtl">العدد الكافي لأعضاء هيئة التدريس من أصحاب الكفاءة العالية في جميع المجالات المعرفية للكلية، وبمختلف الرتب الأكاديمية.</span></p>
-<p><strong>3<span dir="rtl">-</span></strong><span dir="rtl">التواصل المرن بين أعضاء هيئة التدريس والمستفيدين مما يعين على تحقيق غايات الكلية وأهدافها .</span></p>
-<p><strong>4<span dir="rtl">-</span></strong> <span dir="rtl">تشجيع الجامعة للبحث العلمي ودعمها المشاريع المقدمة من أعضاء هيئة التدريس ومكافأتهم على البحوث المنشورة في مجلات علمية مميزة وتغطية تكاليف النشر فيها .</span></p>
-<p><strong>5<span dir="rtl">-</span></strong> <span dir="rtl">توفر الطاقة الاستيعابية لبرامج الكلية</span></p>
-<p><strong>6<span dir="rtl">-</span></strong> <span dir="rtl">توفر بنية تحتية تعليمية من مصليات ومختبر تلاوة للتعليم والبرامج القرآنية كالختمة الملكية وقاعات صفية ومكتبة تخريج وقاعات محوسبة ومنصات تعليمية معروفة سهلة الاستخدام.</span></p>
-<p><strong>7<span dir="rtl">-</span></strong> <span dir="rtl">توفر منصات تعليم عن بعد ذات سهولة ومرونة في الاستخدام تزيد من فرص استقطاب طلبة جدد.</span></p>
-<p><strong>8</strong><span dir="rtl">- المرونة في معادلة مواد الطلبة المجسرين بما يتوافق مع الأنظمة والتعليمات، مما يعزز من القدرة التنافسية لاستقبال الطلبة.</span></p>
-<p><strong>9</strong><span dir="rtl">- السمعة التي تحظى بها الكلية وبخاصة تلك المتعلقة برضى المستفيدين وحصولها على شهادة اعتماد ضمان الجودة والمركز الأول في امتحان .</span></p></td>
-<td><ul>
-<li><p><span dir="rtl">محدودية بيانات تتبع الخريجين وصعوبة قياس مدى اندماجهم في سوق العمل.</span></p></li>
-<li><p><span dir="rtl">محدودية الدراسات التي تقيّم العلاقة بين مخرجات البرنامج وكفاءات سوق العمل.</span></p></li>
-</ul></td>
-</tr>
-<tr class="odd">
-<td><strong><span dir="rtl">الفرص (</span>Opportunities<span dir="rtl">)</span></strong></td>
-<td><strong><span dir="rtl">التهديدات (</span>Threats<span dir="rtl">)</span></strong></td>
-</tr>
-<tr class="even">
-<td><p><span dir="rtl"></span><strong>1</strong><span dir="rtl">- حاجة المملكة المستمرة لخريجي تخصصات كلية الشريعة للعمل في المدارس والمساجد والمحاكم الشرعية وغيرها -</span>2 <span dir="rtl">تزايد أعداد الطلبة الراغبين بدراسة تخصصات الشريعة من خريجي الدراسة الثانوية والمجسرين من كليات المجتمع.</span></p>
-<p><strong>3</strong><span dir="rtl">- عدم وجود جامعات خاصة أخرى قريبة يتوفر فيها تخصص الشريعة.</span></p>
-<p><strong>4</strong><span dir="rtl">- توفر عدد من الجمعيات الخيرية التابعة للوزارة الحكومية التي تقدم الدعم للطلبة الراغبين بدراسة العلم الشرعي.</span></p>
-<p><strong>5</strong><span dir="rtl">- وجود نسبة عالية من خريجي كليات المجتمع الراغبين بإكمال دراسة البكالوريوس في تخصصات الشريعة.</span></p>
-<p><strong>6</strong><span dir="rtl">- رغبة عدد من الناس (وخاصة الإناث) بدراسة العلم الشرعي للاستفادة من فقه العبادات وحفظ القرآن الكريم والفهم الصحيح لوسطية الإسلام.</span></p>
-<p><strong>7</strong><span dir="rtl">- رغبة عدد من موظفي وزارة الأوقاف والمحاكم الشرعية وغيرها بالترقية وتعديل مسماهم الوظيفي بعد الحصول على شهادة بكالوريوس.</span></p>
-<p><strong>8<span dir="rtl">-</span></strong> <span dir="rtl">الخصومات في رسوم البرامج الأكاديمية التي تعد الأفضل على مستوى الجامعات الأردنية.</span></p>
-<p><strong>9<span dir="rtl">-</span></strong><span dir="rtl">عقد الجامعة اتفاقيات مع مؤسسات لرفد الكلية بطلبة من حملة الجنسية غير الأردنية.</span></p>
-<p>10<span dir="rtl">-وجود عدد من أبناء الجاليات الإسلامية</span></p></td>
-<td>
-<p><strong>1</strong><span dir="rtl">- اشتراط حصول الطالب الراغب بدراسة تخصص الشريعة على معدل (</span>75 <span dir="rtl">% ).</span></p>
-<p><strong>2</strong><span dir="rtl">- الظروف المادية التي تمر بها المنطقة أدت إلى عدم قدرة بعض الجمعيات الخيرية وأولياء أمور الطلبة على الوفاء بالالتزامات المالية للدراسة الجامعية.</span></p>
-<p><strong>3<span dir="rtl">-</span></strong> <span dir="rtl">اكتفاء دول الخليج المحيطة بتخصص الشريعة.</span></p>
-<p><strong>4</strong><span dir="rtl">- ندرة المجلات العالمية الرصينة التي تنشر أبحاثاً في التخصصات الشرعية وصعوبة النشر في المجلات المتخصصة.</span></p>
-<p><strong>5</strong><span dir="rtl">- إلغاء تخصص دبلوم العلوم الشرعية في كليات المجتمع للإناث مما يؤدي إلى تقليل العدد المتوقع للمجسرات .</span></p>
-<p><strong>6</strong><span dir="rtl">- فتح باب القبول المباشر للطلبة الراغبين بدراسة الشريعة في الجامعات الحكومية خارج قوائم القبول الموحد.</span></p>
-<p>7<span dir="rtl">-عدم الوصول إلى دول بحاجة إلى العلم الشرعي إما لبعد المسافة وإما لقصور في الدعم للكلية.</span></p>
-<p>8<span dir="rtl">-النظرة المجتمعية التي تحتاج إلى توعية إعلامية لعدم ربط العلم الشرعي بالحياة المادية فقط.</span></p>
-</td>
-</tr>
-</tbody>
-</table>
-<p><span dir="rtl">يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية السياسات والإجراءات اللازمة لقبول الطلبة وهي موثقة بشكل رسمي، حيث يتم إتباع هذه السياسات بناء على السياسات التي تصدرها وزارة التعليم العالي وجامعة اليرموك سنويًا، حيث تتميز هذه السياسات بأنها واضحة ومعلنة وموثقة لأصحاب العلاقة. [</span>2.1.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">تم تسكين برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةفي الإطار الوطني الأردني للمؤهلات الأكاديمية في عام</span> 2024<span dir="rtl">م، ويشتمل البرنامج على كافة المتطلبات الواردة في هذا الإطار، كما تتوفر في البرنامج إجراءات وآليات واضحة لدى أصحاب العلاقة، تتعلق بمراجعة متطلبات الإطار الوطني للمؤهلات . [</span>3.1.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">تتشكل في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةلجان خاصة في بداية كل عام دراسي، وذلك بقرار من مجلس برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةوكلية الشريعة، وترتبط مهام هذه اللجان بكافة الجوانب الأكاديمية والإدارية التي تتبع للبرنامج، ولكل لجنة مهام خاصة بها وتقدم التقارير الدورية لتوضيح خطط عملها وتبيان نقاط القوة والضعف وذلك للمساهمة في تحقيق أهداف البرنامج. حيث يتم تقييم عمل اللجان بشكل دوري وبطريقة واضحة وموثقة ومعلنة لجميع الأطراف. [</span>4.1.1<span dir="rtl">]</span></p></td>
+<td><p><span dir="rtl">يتوفر في كلية الشريعة والدراسات الإسلامية برنامج اكاديمي يمنح درجة البكالوريوس في الاقتصاد والمصارف الإسلامية[1.1.1]، وفق هيكل اداري يتبع للهيكل التنظيمي لكلية الشريعة والدراسات الإسلامية في جامعة اليرموك، يقوم مجلس القسم بالعديد من المهام وله العديد من الصلاحيات المحددة والمعلنة لجميع أعضائه [2.1.1]، ويضم قسم الاقتصاد والمصارف الاسلامية مجلس قسم فعّال يمارس صلاحياته وفق تعليمات رسمية معتمدة [3.1.1]، تشمل: تنظيم العبء التدريسي بين أعضاء هيئة التدريس[4.1.1]، اعتماد الخطة الدراسية ومتابعة تطبيقها، ومتابعة سير العملية التعليمية في المساقات النظرية، وتقييم أداء أعضاء هيئة التدريس</span> <span dir="rtl">[5.1.1]، واعتماد إجراءات الامتحانات وأساليب التقويم [6.1.1].</span></p>
+<p><span dir="rtl">كما يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية السياسات والإجراءات اللازمة لقبول الطلبة وهي موثقة بشكل رسمي، ويتم إتباع هذه السياسات بناء على السياسات التي تصدرها وزارة التعليم العالي وجامعة اليرموك سنويًا، حيث تتميز هذه السياسات بأنها واضحة ومعلنة وموثقة لأصحاب العلاقة [7.1.1].</span></p>
+<p><span dir="rtl">تم تسكين برنامج بكالوريوس الاقتصاد والمصارف الإسلامية في الإطار الوطني الأردني للمؤهلات الأكاديمية في عام 2025م [8.1.1]، ويشتمل البرنامج على كافة المتطلبات الواردة في هذا الإطار، كما تتوفر في البرنامج إجراءات وآليات واضحة لدى أصحاب العلاقة، تتعلق بمراجعة متطلبات الإطار الوطني للمؤهلات، ويعنى بربط مخرجات التعلم مع واصفات الإطار الوطني وقياس نسب تحققها [9.1.1].</span></p>
+<p><span dir="rtl">وتتشكل في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية لجان خاصة في بداية كل عام دراسي، وذلك بقرار من مجلس برنامج بكالوريوس الاقتصاد والمصارف الإسلامية [10.1.1]، ومجلس كلية الشريعة والدراسات الإسلامية [11.1.1]، وتعمل كل لجنة وفق كتاب تكليف رسمي يحدد مهامها وصلاحياتها، وهو ما يعزز الحوكمة الأكاديمية ويُسهم في تطبيق سياسات الجامعة بكفاءة. وتُظهر محاضر هذه اللجان انتظامًا في الاجتماعات، واتخاذ قرارات بنّاءة، وتقديم توصيات تطويرية تُرفع إلى مجلس القسم لاعتمادها. [12.1.1].</span></p>
+<p><span dir="rtl">بناءً على ما سبق، يتضح أن البرنامج:</span></p>
+<p><span dir="rtl">• يتبع قسمًا أكاديميًا مستقرًا وواضحًا في الهيكل التنظيمي.</span></p>
+<p><span dir="rtl">• يمتلك مجلس قسم فعّالًا.</span></p>
+<p><span dir="rtl">• يطبّق إجراءات موثقة.</span></p>
+<p><span dir="rtl">• يعمل وفق نظام حوكمة أكاديمية متقدم.</span></p>
+<p><span dir="rtl">• وتتوفر لديه أدلة واضحة ومتعددة تؤكد تحقيق هذا المؤشر بمستوى عالٍ ومتقدم.</span></p></td>
 </tr>
 </tbody>
 </table>
@@ -424,19 +1467,18 @@ const criterionContent = {
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><p><span dir="rtl">تتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةرسالة واضحة ومعتمدة ومعلنة لجميع أطراف العلاقة، وتنص على أن يسعى برنامج بكالوريوس الاقتصاد والمصارف الإسلامية لإيجاد مخرجات علمية وفق معايير الجودة الشاملة في مجالات التعليم والبحث وتأهيل متخصصين متميزين في العقيدة والتفسير والحديث والدعوة يجمعون بين الأصالة وروح العصر، لتمكينهم من أداء دور فاعل في خدمة المجتمع في المجالات الشرعية النظرية والعملية تعكس صورة الإسلام الحق، وقد تم إعداد الرسالة بمنهجية واضحة وبمشاركة أصحاب العلاقة من الخبراء والخريجين وأرباب العمل، بالإضافة الى المقارنات المرجعية للجامعات المحلية والإجنبية، وقد تم إعتمادها من قبل المجالس الحاكمية في الكلية، و تنسجم رسالة برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةمع رسالة الجامعة؛ إذ تنبثق من رسالة كلية الشريعة في الجامعة، وتعكس في مضمونها القيم والأهداف التي تسعى الجامعة لتحقيقها في مجال التعليم العالي، وفي هذا السياق تم إعداد مصفوفة ارتباط تبين توافق رسالة البرنامج، وذلك ضمن سياق التخطيط الأكاديمي المنظم والمعتمد في الجامعة، كما تتوافق رسالة برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةمع متطلبات الإطار الوطني الأردني للمؤهلات الأكاديمية. [</span>1.2.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">يمتلك برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةأهدافًا واضحة ومعتمدة ومعلنة، وقد تم بناء هذه الأهداف وفق منهجية واضحة، وبما ينسجم مع أهداف كلية الشريعة في جامعة اليرموك. حيث تتمثل أهداف البرنامج فيما يلي: يأمل القسم من الطالب بعد حصوله على شهادة البكالوريوس في الاقتصاد والمصارف الإسلاميةأن يكون: </span></p>
-<blockquote>
-<p>1<span dir="rtl">. إعداد خريجين مؤهلين يمتلكون المعرفة الراسخة في علوم الاقتصاد والمصارف الإسلامية، وقادرين على توظيفها في معالجة القضايا المعاصرة في ضوء مقاصد الشريعة الإسلامية.</span></p>
-<p>2<span dir="rtl">. تعزيز الوعي الديني والفكري لدى أفراد المجتمع، وترسيخ قيم الالتزام بأحكام الشريعة الإسلامية وفق منهج الاعتدال والوسطية.</span></p>
-<p>3<span dir="rtl">. تنمية البحث العلمي وتشجيع المشاركة الفاعلة في المؤتمرات والندوات والأنشطة العلمية، بما يسهم في دراسة القضايا المستجدة وتقديم حلول علمية تخدم المجتمع.</span></p>
-<p>4<span dir="rtl">. إبراز الصورة الحضارية لعلوم الاقتصاد والمصارف الإسلامية، وترسيخ المنهج العلمي الموضوعي القائم على الوسطية والاعتدال والانفتاح المسؤول.</span></p>
-<p>5<span dir="rtl">. بناء شخصية إسلامية متوازنة، معتزة بدينها ووطنها وأمتها، تمتلك فهماً صحيحاً للإسلام، وتستوعب مقاصد الشريعة وقيمها في التعامل مع الواقع.</span></p>
-</blockquote>
-<p>6<span dir="rtl">. تطوير الخطط الدراسية وأساليب التعليم والتعلم في البرنامج بما يواكب التطورات العلمية والتقنية، ويلبي احتياجات المجتمع وسوق العمل، ويرفع من جودة مخرجات التعلم.</span></p>
-<p><span dir="rtl">يتبع برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةمنهجية واضحة من أجل التأكد من وضوح الأهداف ودقتها وقابليتها للقياس، وذلك من خلال عرضها على أصحاب العلاقة من خبراء، وأعضاء هيئة التدريس وخريجين وأرباب العمل، حيث تم الإستعانة بهم والأخذ بأرائهم في عملية تطوير أهداف البرنامج. وتتم مراجعة أهداف البرنامج بشكل دوري ووفق إجراءات وأليات معتمدة من قبل مجالس الحاكمية في الكلية، بالإضافة الى توثيق عملية المراجعة لها وإجراءات التحسين المستمر بناء على نتائج المراجع وبشكل دوري وبمحاضر رسمية، ترتبط أهداف البرنامج بشكل مباشر بالخطة التنفيذية للكلية، حيث يشتق منها المبادرات والمشاريع والأنشطة الأكاديمية والبحثية والمجتمعية، ويتم توظيفها في توجيه عمل اللجان وتنفيذ الخطط التشغيلية، بما يسهم في تحقيق رسالة الكلية والجامعة، ويعزز من مواءمة مخرجات البرنامج مع متطلبات الإطار الوطني الأردني للمؤهلات ومتطلبات سوق العمل. [</span>2.2.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">يمتلك برنامج البكالوريوس في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةمصفوفة واضحة تبين ارتباط مخرجات التعلم للبرنامج مع أهداف كلية الشريعة، حيث يتم بناؤها واعتمادها وتوثيقها في المجالس الحاكمية، وتم الإعلان عنها لجميع أصحاب العلاقة من أعضاء هيئة التدريس والطلاب والخريجين وأرباب العمل، وتساهم هذه المصفوفة في توجيه العملية التعليمية وتطوير المناهج وعمليات التقويم والتدريس والتدريب. [</span>3.2.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">يتبع برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةإجراءات وأليات واضحة ومعلنة وموثقة في محاضر الكلية،لغايات مراجعة رسالة البرنامج وأهدافه ونتائج التعلم للبرنامج، حيث تتم مراجعته بشكل سنوي، وكلما دعت الحاجة لذلك وذلك بناء على ما يصدر من قرارات من المؤسسات الرسمية وكذلك التغذية الراجعة من اصحاب العلاقة (الطلبة، أعضاء هيئة التدريس والخريجون، وممثلون عن سوق العمل) ويتم توثيق هذه المشاركة في محاضر المجالس الحاكمية، كما وتستفيد لجان البرنامج من أراء اصحاب العلاقة في إجراء عملية المتابعة والتحسين المستمر على الرسالة وأهداف البرنامج ونتائج التعلم لتبقى موائمة للتطورات والمستجدات ومتطلبات سوق العمل والمجتمع. [</span>4.2.1<span dir="rtl">]</span></p></td>
+<td><p><span dir="rtl">تتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية رسالة واضحة ومعتمدة ومعلنة لجميع أطراف العلاقة [1.2.1]، وتنص على أن يسعى برنامج الاقتصاد والمصارف الإسلامية في جامعة اليرموك إلى إعداد الكوادر البشرية المؤهلة المدربة المتوافقة مع حاجات سوق العمل في مجالات العمل المصرفي والمؤسسات الاقتصادية والتعليم والإفتاء والقضاء، وتقوم بدورها الفاعل في خدمة المجتمع، من خلال مواكبة المستجدات الاقتصادية والمصرفية، وفق قيم الأصالة والمعاصرة [2.2.1]، وقد تم إعتمادها من قبل المجالس الحاكمية في الكلية، وتنسجم رسالة برنامج بكالوريوس الاقتصاد والمصارف الإسلامية مع رسالة الجامعة؛ إذ تنبثق من رسالة كلية الشريعة والدراسات الإسلامية في الجامعة</span> <span dir="rtl">[3.2.1]، وتعكس في مضمونها القيم والأهداف التي تسعى الجامعة لتحقيقها في مجال التعليم العالي، وفي هذا السياق تم إعداد مصفوفة ارتباط تبين توافق رسالة البرنامج [4.2.1]، وذلك ضمن سياق التخطيط الأكاديمي المنظم والمعتمد في الجامعة، كما تتوافق رسالة برنامج بكالوريوس الاقتصاد والمصارف الإسلامية مع متطلبات الإطار الوطني الأردني للمؤهلات الأكاديمية [5.2.1]، ومتطلبات إدماج التعلم الالكتروني [6.2.1].</span></p>
+<p><span dir="rtl">ويمتلك برنامج بكالوريوس الاقتصاد والمصارف الإسلامية أهدافًا واضحة ومعتمدة ومعلنة [7.2.1]، وقد تم بناء هذه الأهداف وفق منهجية واضحة، وبما ينسجم مع أهداف كلية الشريعة والدراسات الإسلامية في جامعة اليرموك. حيث تتمثل أهداف البرنامج فيما يلي: يأمل القسم من الطالب بعد حصوله على شهادة البكالوريوس في الاقتصاد والمصارف الإسلامية أن يكون: </span></p>
+<ol type="1">
+<li><p><span dir="rtl">تزويد الطالب بالمعرفة الشاملة والمتكاملة والنظريات الأساسية في مجال الاقتصاد والمصارف الإسلامية.</span></p></li>
+<li><p><span dir="rtl">تمثل الطالب للأخلاقيات الشرعية وقيم الوسطية والاعتدال في اتجاهه الفكري والسلوكي.</span></p></li>
+<li><p><span dir="rtl">تطوير مهارات الطالب الإدراكية وقدرته على التعلم الذاتي والبحث العلمي في مجال الاقتصاد والمصارف الإسلامية.</span></p></li>
+<li><p><span dir="rtl">تمكين الطلاب من تطبيق المعرفة النظرية للمالية الإسلامية.</span></p></li>
+<li><p><span dir="rtl">تمكين الطالب من القيام بأدوار إيجابية فاعلة في مجتمعه وبيئة عمله في مجال الاقتصاد والمصارف الإسلامية.</span></p></li>
+</ol>
+<p><span dir="rtl">ويتبع برنامج بكالوريوس الاقتصاد والمصارف الإسلامية منهجية واضحة من أجل التأكد من وضوح الأهداف ودقتها وقابليتها للقياس، وذلك من خلال عرضها على أصحاب العلاقة من خبراء، وأعضاء هيئة التدريس وخريجين وأرباب العمل، حيث تم الإستعانة بهم والأخذ بأرائهم في عملية تطوير أهداف البرنامج [8.2.1]. وتتم مراجعة أهداف البرنامج بشكل دوري ووفق إجراءات وأليات معتمدة من قبل مجالس الحاكمية في الكلية، بالإضافة الى توثيق عملية المراجعة لها وإجراءات التحسين المستمر بناء على نتائج المراجع وبشكل دوري وبمحاضر رسمية</span> <span dir="rtl">[9.2.1]، وترتبط أهداف البرنامج بشكل مباشر بالخطة التنفيذية للكلية [10.2.1]، حيث يشتق منها المبادرات والمشاريع والأنشطة الأكاديمية والبحثية والمجتمعية، ويتم توظيفها في توجيه عمل اللجان وتنفيذ الخطط التشغيلية، بما يسهم</span> <span dir="rtl">في تحقيق رسالة الكلية والجامعة، ويعزز من مواءمة مخرجات البرنامج مع متطلبات الإطار الوطني الأردني للمؤهلات ومتطلبات سوق العمل.</span></p>
+<p><span dir="rtl">ويمتلك برنامج بكالوريوس الاقتصاد والمصارف الإسلامية مصفوفة واضحة تبين ارتباط مخرجات التعلم للبرنامج مع أهداف كلية الشريعة والدراسات الإسلامية [11.2.1]، حيث يتم بناؤها واعتمادها وتوثيقها في المجالس الحاكمية، وتم الإعلان عنها لجميع أصحاب العلاقة من أعضاء هيئة التدريس والطلاب والخريجين وأرباب العمل [12.2.1]، وتساهم هذه المصفوفة في توجيه العملية التعليمية وتطوير المناهج وعمليات التقويم والتدريس والتدريب [13.2.1].</span></p>
+<p><span dir="rtl">ويتبع برنامج بكالوريوس الاقتصاد والمصارف الإسلامية إجراءات وأليات واضحة ومعلنة وموثقة في محاضر الكلية لغايات مراجعة رسالة البرنامج وأهدافه ومخرجات التعلم للبرنامج (</span>PLOs<span dir="rtl">) [14.2.1]، حيث تتم مراجعته بشكل سنوي، وكلما دعت الحاجة لذلك وذلك بناء على ما يصدر من قرارات من المؤسسات الرسمية وكذلك التغذية الراجعة من اصحاب العلاقة (الطلبة، أعضاء هيئة التدريس والخريجون، وممثلون عن سوق العمل) ويتم توثيق هذه المشاركة في محاضر المجالس الحاكمية، كما وتستفيد لجان البرنامج من أراء اصحاب العلاقة في إجراء عملية المتابعة والتحسين المستمر على الرسالة وأهداف البرنامج ونتائج التعلم لتبقى موائمة للتطورات والمستجدات ومتطلبات سوق العمل والمجتمع [15.2.1].</span></p></td>
 </tr>
 </tbody>
 </table>
@@ -450,11 +1492,11 @@ const criterionContent = {
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><p><span dir="rtl">يلتزم برنامج بكالوريوس الاقتصاد والمصارف الإسلامية بتطبيق مبادئ النزاهة والشفافية من خلال منهجيات وأليات واضحة، ومعتمدة في محاضر المجالس الحاكمية، لضمان تحقيق مبادئ النزاهة والعدالة في جميع القرارات الإدارية والأكاديمية المتخذة في إدارة البرنامج. حيث يلتزم البرنامج بمراجعة القرارات الصادرة عن إدارة البرنامج بواسطة أليات وإجراءات معتمدة في المجالس الحاكمية، تضمن التحقق من النزاهة والشفافية، وتعد تقارير دورية تتضمن نقاط القوة والضعف في تلك القرارات، وتساهم في تحسين جودة العمل الإداري والأكاديمي. [</span>1.3.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةتقرير سنوي ويتم تسليمه الى مجلس الكلية، بحيث يشتمل على إنجازات أعضاء هيئة التدريس، وذلك من أجل حفظ حقوقهم، وتحقيقا للأمانة العلمية وتوثيق المنجزات البحثية والأكاديمية لهم. كما يتم تطبيق إجراءات وأليات معتمدة لمراجعة هذه النقطة، وتثبيت حقوق الملكية الفكرية والعلمية لأعضاء هيئة التدريس ، وذلك وفق ما أقرته المجالس الحاكمية، وفي إطار سياسات الجامعة وميثاق السلوك الأكاديمي والأخلاقي. [</span>2.3.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">يطبق برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةمنهجيات واضحة ومعتمدة في تقييم أداء الطلبة، حيث تتنوع أدوات التقييم بين الإختبارات والواجبات والمشاريع والتطبيقات الميدانية، كما يتيح النظام للطالب حق مراجعة علامته وذلك ضمن ضوابط معدة ومعتمدة من المجالس الحاكمية، بما يضمن العدالة والنزاهة في التقييم. كما ويتوفر في البرنامج إجراءات وأليات لمراجعة هذه المنهجيات، بما يساهم في تحقيق قدر أكبر من الشفافية والنزاهة، وتخضع هذه الإجراءات لمراجعة الخبراء وأصحاب العلاقة، ويتم إقرارها من قبل المجالس الحاكمية تحقيقا لأقصى درجة ممكنة من النزاهة في تقييم الطلبة. وجميع هذه المنهجيات معلنة للطلبة وموثقة في دليل الطالب من أجل ضمان تحقيق مبدأ العدالة والنزاهة وضمان حقوق الطلبة. [</span>3.3.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةمنهجيات وإجراءات وأليات واضحة وموثقة في تقييم أداء أعضاء هيئة التدريس والإداريين، حيث تتنوع أدوات التقييم يدويا والكترونيا بحيث يشمل تقييم الطلبة، وتقييم الأقران (الزيارات) وتقييم رئيس البرنامج، وذلك ضمن ضوابط معدة ومعتمدة من المجالس الحاكمية، بما يضمن النزاهة والعدالة في العملية التقييمية. [</span>4.3.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةإجراءات واضحة ومعتمدة للتظلم وتقديم الشكاوي لكل أعضاء هيئة التدريس والطلبة وفق نماذج رسمية معتمدة، ويتم التعامل معها بشفافية وموضوعية وفق أطر منظمة تخضع للمجالس الحاكمية، وذلك يساعد في تحقيق مبادئ العدالة والنزاهة. حيث تخضع إجراءات التظلم لمراجعة الدورية ضمن أليات وإجراءات معلنة ومعتمدة ويتم تطويرها سنويا من المجالس الحاكمية، ويشارك بها الخبراء وأصحاب العلاقة وذلك للمساهمة في تحقيق العدالة والنزاهة وضمان حسن التنفيذ. [</span>5.3.1<span dir="rtl">]</span></p></td>
+<td><p><span dir="rtl">يلتزم برنامج بكالوريوس الاقتصاد والمصارف الإسلامية بتطبيق مبادئ النزاهة والشفافية من خلال منهجيات وأليات واضحة، ومعتمدة في محاضر المجالس الحاكمية، لضمان تحقيق مبادئ النزاهة والعدالة في جميع القرارات الإدارية والأكاديمية المتخذة في إدارة البرنامج. حيث يلتزم البرنامج بمراجعة القرارات الصادرة عن إدارة البرنامج بواسطة أليات وإجراءات معتمدة في المجالس الحاكمية، تضمن التحقق من النزاهة والشفافية، وتعد تقارير دورية تتضمن نقاط القوة والضعف في تلك القرارات، وتساهم في تحسين جودة العمل الإداري والأكاديمي. [1.3.1]</span></p>
+<p><span dir="rtl">ويتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية تقرير سنوي ويتم تسليمه الى مجلس الكلية، بحيث يشتمل على إنجازات أعضاء هيئة التدريس، وذلك من أجل حفظ حقوقهم، وتحقيقا للأمانة العلمية وتوثيق المنجزات البحثية والأكاديمية لهم. كما يتم تطبيق إجراءات وأليات معتمدة لمراجعة هذه النقطة، وتثبيت حقوق الملكية الفكرية والعلمية لأعضاء هيئة التدريس، وذلك وفق ما أقرته المجالس الحاكمية، وفي إطار سياسات الجامعة وميثاق السلوك الأكاديمي والأخلاقي. [2.3.1]</span></p>
+<p><span dir="rtl">ويطبق برنامج بكالوريوس الاقتصاد والمصارف الإسلامية منهجيات واضحة ومعتمدة في تقييم أداء الطلبة، حيث تتنوع أدوات التقييم بين الإختبارات والواجبات والمشاريع والتطبيقات الميدانية [3.3.1]، كما يتيح النظام للطالب حق مراجعة علامته وذلك ضمن ضوابط معدة ومعتمدة من المجالس الحاكمية، بما يضمن العدالة والنزاهة في التقييم. كما ويتوفر في البرنامج إجراءات وأليات لمراجعة هذه المنهجيات، بما يساهم في تحقيق قدر أكبر من الشفافية والنزاهة، وتخضع هذه الإجراءات لمراجعة الخبراء وأصحاب العلاقة، ويتم إقرارها من قبل المجالس الحاكمية تحقيقا لأقصى درجة ممكنة من النزاهة في تقييم الطلبة. وجميع هذه المنهجيات معلنة للطلبة وموثقة في دليل الطالب من أجل ضمان تحقيق مبدأ العدالة والنزاهة وضمان حقوق الطلبة</span> <span dir="rtl">[4.3.1].</span></p>
+<p><span dir="rtl">ويتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية منهجيات وإجراءات وأليات واضحة وموثقة في تقييم أداء أعضاء هيئة التدريس [5.3.1] والإداريين [6.3.1]، حيث تتنوع أدوات التقييم يدويا والكترونيا بحيث يشمل تقييم الطلبة، وتقييم رئيس البرنامج، وذلك ضمن ضوابط معدة ومعتمدة من المجالس الحاكمية، بما يضمن النزاهة والعدالة في العملية التقييمية.</span></p>
+<p><span dir="rtl">كما يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية إجراءات واضحة ومعتمدة للتظلم وتقديم الشكاوي لكل أعضاء هيئة التدريس والطلبة وفق نماذج رسمية معتمدة [7.3.1]، ويتم التعامل معها بشفافية وموضوعية وفق أطر منظمة تخضع للمجالس الحاكمية، وذلك يساعد في تحقيق مبادئ العدالة والنزاهة. حيث تخضع إجراءات التظلم لمراجعة الدورية ضمن أليات وإجراءات معلنة ومعتمدة ويتم تطويرها سنويا من المجالس الحاكمية، ويشارك بها الخبراء وأصحاب العلاقة وذلك للمساهمة في تحقيق العدالة والنزاهة وضمان حسن التنفيذ</span> <span dir="rtl">[8.3.1].</span></p></td>
 </tr>
 </tbody>
 </table>
@@ -468,16 +1510,18 @@ const criterionContent = {
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><p><span dir="rtl">يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةسياسات وإجراءات واضحة ومعتمدة لإستقطاب أعضاء هيئة التدريس، حيث تتضمن وضع شروط معينة للتعين، تشمل حصول المرشح على درجاته العلمية من جامعات مرموقة ومصنفة دوليا وتتمع بسمعة بحثية مميزة، وذلك وفق تصنيفات عالمية معتمدة، كما يؤخذ بعين الإعتبار السجل البحثي والإنجازات العلمية في قواعد بيانات محكمة. ويتم إعتماد هذه السياسات والإجراءات من خلال المجالس الحاكمية.</span></p>
-<p><span dir="rtl">يتم تشكيل لجنة لمقابلة واستقطاب الكفاءات في برنامج الاقتصاد والمصارف الإسلامية، وتعزيز نشر الانشطة الشريعة والتسويقية لجذب أعضاء هيئة التدريس المميزين أكاديميا وبحثيا، وتتم الإستعانة بوسائل التواصل الإجتماعي في نشر هذه الأنشطة. توجد في البرنامج إجراءات وأليات دورية لمراجعة استيفاء تلك السياسات والتأكد منها فعاليتها، ويتم اعتماد هذه الأليات من المجالس الحاكمية.</span></p>
-<p><span dir="rtl">بالإضافة الى ذلك، فإن برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةيطبق نظام الترقية على أعضاء هيئة التدريس الذين تتوافر فيهم الشروط المطابقة لمعايير الترقية بحسب الرتب الأكاديمية، ويوجد أدلة متنوعة في البرنامج على إعتماد الترقيات لبعض أعضاء هيئة التدريس مما يعكس التزام البرنامج بتطبيق سياسات الترقيات بعدالة وشفافية. إضافة إلى ذلك، يهتم القسم بتصنيفات الجامعات العالمية في تعيين أعضاء هيئة التدريس في برنامج الاقتصاد والمصارف الإسلامية، حيث يتميز البرنامج بتنوع الخلفيات الأكاديمية لأعضاء الهيئة التدريسية، مع التركيز على استقطاب خريجي الجامعات المرموقة، وفقًا لهذه التصنيفات، لضمان مستوى أكاديمي متميز يتماشى مع المعايير العالمية. [</span>1.4.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةلجنة متخصصة تضم أعضاء هيئة التدريس من مختلف الرتب الأكاديمية، بحيث تتناسب تركيبة اللجنة مع متطلبات المؤهل المطروح. وتهدف هذه اللجنة إلى ضمان توافق البرنامج الأكاديمي مع معايير هيئة الاعتماد، من خلال تمثيل جميع الرتب الأكاديمية المطلوبة، وكذلك الأعداد الطلابية والتوجهات التطويرية بما يضمن تحقيق أعلى مستويات الجودة والملاءمة الأكاديمية.</span></p>
-<p><span dir="rtl">وشهد البرنامج كذلك التنوع في المجال المعرفي لأعضاء هيئة التدريس، حيث تشمل هذا التخصصات التي ينتمي إليها الأكاديميون مجالات متنوعة ومتكاملة، مثل: (العقيدة، التفسير، الحديث). ويُعدّ هذا التنوع عاملًا داعمًا لتحقيق تكامل بين الجوانب النظرية والعملية، مما يسهم في إعداد طلبة البرنامج بشكل شامل ومتوازن، ويعزز من جودة العملية التعليمية واستجابتها لمتطلبات سوق العمل الشرعي. ويتضمن البرنامج مصفوفة ارتباط بين خطة احتياجاته وبين رسالته وأهدافه ونتاجات التعلم المستهدفة، مما يساهم في ضبط التخطيط وتوجيهه نحو ما يحقق الرؤية والرسالة، وتخضع هذه الخطة لمراجعة دورية ومنظمة وفق خطة موثقة تتكون من إجراءات وأليات ومنهجيات يشارك بها أصحاب العلاقة وبإعتماد من المجالس الحاكمية لضمان مواكبة الإحتياجات المستجدة وتحقيق الكفاءة في الأداء. [</span>2.4.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةسياسات وإجراءات متنوعة ومعتمدة من المجالس الحاكمية فيما يتعلق بالتفرغ العلمي والبحثي بالإضافة الى خطة واضحة ومعلنة فيما يتعلق بالتطوير الوظيفي والمهني لاعضاء هيئة التدريس، وذلك من أجل تعزيز جودة الأداء، وضمان إمتلاك أعضاء هيئة التدريس للمهارات الضرورية والتي تواكب المستجدات العالمية في المجال الأكاديمي والبحثي والمهني، والتي يتم إعتمادها بشكل دوري من المجالس الحاكمية. كما ويتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية أليات واضحة ومعلنة وتخضع للمراجعات الدورية المتنوعة، فيما يتعلق بتقييم أداء الكادر التدريسي في جميع الجوانب الأكاديمية والإدارية والبحثية، بالإضافة الى إسهاماتهم في مجال خدمة المجتمع، <strong>، إلا أنه لم يتوفر أي مبتعث من القسم لغاية الان مع وجود السياسات الواضحة</strong> [</span>3.4.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">ويتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةالإجراءات والأليات اللازمة لقياس ومراجعة مدى رضا الكوادر البشرية عن الخدمات المتقدمة فيما يتعلق بالتعيين والترقية وغيرها، والتي يتم تقييمها من قبل أصحاب العلاقة وأهل الخبرة، وتتم اعتمادها من قبل المجالس الحاكمية وذلك لتحسين جودة البيئة التعليمية ورفع مستوى الرضا والإنتاجية لدى جميع الكوادر البشرية. ومن الجدير بالذكر بأن أعضاء هيئة التدريس في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةينشطون بشكل ملحوظ فيما يتعلق بالمشاركة في تحكيم الأبحاث التي تتبع للمجلات العالمية المحكمة، بالإضافة الى تحكيم أبحاث المؤتمرات العالمية المحكمة والمشاكات العملية المختلفة، حيث يأخذ بهذه المشاركات في عملية قياس أداء أعضاء هيئة التدريس، وذلك من أجل المساهمة في تطوير كفاءة الأداء ورفع جودة المخرجات الأكاديمية والمشاركات البحثية. [</span>4.4.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">كما ويتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةأليات واضحة ومعلنة وتخضع للمراجعات الدورية المتنوعة، فيما يتعلق بتقييم أداء الكادر التدريسي في جميع الجوانب الأكاديمية والإدارية والبحثية، بالإضافة الى إسهاماتهم في مجال خدمة المجتمع [</span> <span dir="rtl"></span>5.4.1<span dir="rtl">]</span></p>
-<p><span dir="rtl">تبين بأنه يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةالإجراءات والأليات اللازمة لقياس ومراجعة مدى رضا الكوادر البشرية عن الخدمات المتقدمة فيما يتعلق بالتعيين والترقية وغيرها، والتي يتم تقييمها من قبل أصحاب العلاقة وأهل الخبرة، وتتم اعتمادها من قبل المجالس الحاكمية وذلك لتحسين جودة البيئة التعليمية ورفع مستوى الرضا والإنتاجية لدة جميع الكوادر البشرية[</span>6.4.1 <span dir="rtl">)</span></p>
-<p><span dir="rtl">من الجدير بالذكر بأن أعضاء هيئة التدريس في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةينشطون بشكل ملحوظ فيما يتعلق بالمشاركة في تحكيم الأبحاث التي تتبع للمجلات العالمية المحكمة، بالإضافة الى تحكيم أبحاث المؤتمرات العالمية المحكمة العملية المختلفة، حيث يأخذ بهذه المشاركات في عملية قياس أداء أعضاء هيئة التدريس والتي تتم مراجعتها وتحديثها بشكل دوري واعتمادا من المجالس الحاكمية، وذلك من أجل المساهمة في تطوير كفاءة الأداء ورفع جودة المخرجات الأكاديمية والمشاركات البحثية. [</span>7.4.1 <span dir="rtl"></span></p>
+<td><p><span dir="rtl">يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية سياسات وإجراءات واضحة ومعتمدة لإستقطاب أعضاء هيئة التدريس، حيث تتضمن وضع شروط معينة للتعين[1.4.1]، تشمل حصول المرشح على درجاته العلمية من جامعات مرموقة ومصنفة دوليا وتتمع بسمعة بحثية مميزة، وذلك وفق تصنيفات عالمية معتمدة، كما يؤخذ بعين الإعتبار السجل البحثي والإنجازات العلمية في قواعد بيانات محكمة. ويتم إعتماد هذه السياسات والإجراءات من خلال المجالس الحاكمية [2.4.1].</span></p>
+<p><span dir="rtl">وأيضاً تتوفر خطة واضحة ومعتمدة وموثقة ومعلنة في البرنامج تغطي كافة احتياجات القسم من أعضاء هيئة التدريس والكوادر المساندة استناداً إلى رسالته وأهدافه ومخرجات التعلم فيه [3.4.1].</span></p>
+<p><span dir="rtl">بالإضافة الى ذلك، فإن برنامج بكالوريوس الاقتصاد والمصارف الإسلامية يطبق نظام الترقية على أعضاء هيئة التدريس الذين تتوافر فيهم الشروط المطابقة لمعايير الترقية بحسب الرتب الأكاديمية</span> <span dir="rtl">[4.4.1]، ويوجد أدلة متنوعة في البرنامج على إعتماد الترقيات لبعض أعضاء هيئة التدريس</span> <span dir="rtl">[5.4.1] مما يعكس التزام البرنامج بتطبيق سياسات الترقيات بعدالة وشفافية. إضافة إلى ذلك، يهتم القسم بتصنيفات الجامعات العالمية في تعيين أعضاء هيئة التدريس في برنامج الاقتصاد والمصارف الإسلامية، حيث يتميز البرنامج بتنوع الخلفيات الأكاديمية لأعضاء الهيئة التدريسية</span> <span dir="rtl">[6.4.1]، مع التركيز على استقطاب خريجي الجامعات المرموقة، وفقًا لهذه التصنيفات، لضمان مستوى أكاديمي متميز يتماشى مع المعايير العالمية.</span></p>
+<p><span dir="rtl">ويتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية لجنة متخصصة تضم أعضاء هيئة التدريس من مختلف الرتب الأكاديمية، بحيث تتناسب تركيبة اللجنة مع متطلبات المؤهل المطروح. وتهدف هذه اللجنة إلى ضمان توافق البرنامج الأكاديمي مع معايير هيئة الاعتماد، من خلال تمثيل جميع الرتب الأكاديمية المطلوبة، وكذلك الأعداد الطلابية والتوجهات التطويرية بما يضمن تحقيق أعلى مستويات الجودة والملاءمة الأكاديمية</span> <span dir="rtl">[7.4.1]</span></p>
+<p><span dir="rtl">وشهد البرنامج كذلك التنوع في المجال المعرفي لأعضاء هيئة التدريس، حيث تشمل هذا التخصصات التي ينتمي إليها الأكاديميون مجالات متنوعة ومتكاملة، مثل: (الاقتصاد الإسلامي، الصيرفة الإسلامية، المالية) [8.4.1]. ويُعدّ هذا التنوع عاملًا داعمًا لتحقيق تكامل بين الجوانب النظرية والعملية، مما يسهم في إعداد طلبة البرنامج بشكل شامل ومتوازن، ويعزز من جودة العملية التعليمية واستجابتها لمتطلبات سوق العمل الشرعي.</span></p>
+<p><span dir="rtl">ويتضمن البرنامج مصفوفة ارتباط بين خطة احتياجاته وبين رسالته وأهدافه ونتاجات التعلم المستهدفة [9.4.1]، مما يسهم في ضبط التخطيط وتوجيهه نحو تحقيق الرؤية والرسالة. ويحرص القسم على الاستجابة لاحتياجاته الأكاديمية من خلال إجراءات موثقة ومنظمة، تشمل تحديد التخصصات والمؤهلات المطلوبة، والإعلان عن الشواغر، وتشكيل اللجان المختصة لدراسة طلبات التوظيف والمفاضلة بين المتقدمين وفق الأسس والتعليمات المعمول بها في الجامعة، واستكمال إجراءات التعيين من خلال المجالس الحاكمية المختصة، وقد تجلى ذلك في تعيين محاضرتين متفرغتين في القسم مع بداية العام الجامعي 2025/2026، بما يسهم في تلبية احتياجات البرنامج وتعزيز كفاءة الأداء الأكاديمي [10.4.1].</span></p>
+<p><span dir="rtl">وتقوم القيادة المكلفة بإدارة البرنامج بعمليات التطوير المهني والوظيفي للكوادر البشرية بما فيها مهارات تطبيق عملية التعلم الالكتروني</span> <span dir="rtl">[11.4.1]، كما توجد آليات واضحة وموثقة مطبقة ومعلنة ومتنوعة لقياس تقييم أداء أعضاء هيئة التدريس، والكوادر المساندة</span> <span dir="rtl">[12.4.1].</span></p>
+<p><span dir="rtl">ويتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية سياسات وإجراءات متنوعة ومعتمدة من المجالس الحاكمية فيما يتعلق بالتفرغ العلمي والبحثي</span> <span dir="rtl">[13.4.1]، بالإضافة الى خطة واضحة ومعلنة فيما يتعلق بالتطوير الوظيفي والمهني لاعضاء هيئة التدريس</span> <span dir="rtl">[14.4.1]، وذلك من أجل تعزيز جودة الأداء، وضمان إمتلاك أعضاء هيئة التدريس للمهارات الضرورية والتي تواكب المستجدات العالمية في المجال الأكاديمي والبحثي والمهني، والتي يتم إعتمادها بشكل دوري من المجالس الحاكمية. كما ويتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية أليات واضحة ومعلنة وتخضع للمراجعات الدورية المتنوعة، فيما يتعلق بتقييم أداء الكادر التدريسي في جميع الجوانب الأكاديمية والإدارية والبحثية</span> <span dir="rtl">[15.4.1]، بالإضافة الى إسهاماتهم في مجال خدمة المجتمع.</span></p>
+<p><span dir="rtl">ويتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةالإجراءات والأليات اللازمة لقياس ومراجعة مدى رضا الكوادر البشرية عن الخدمات المتقدمة فيما يتعلق بالتعيين والترقية وغيرها، والتي يتم تقييمها من قبل أصحاب العلاقة وأهل الخبرة، وتتم اعتمادها من قبل المجالس الحاكمية وذلك لتحسين جودة البيئة التعليمية ورفع مستوى الرضا والإنتاجية لدى جميع الكوادر البشرية. ومن الجدير بالذكر بأن أعضاء هيئة التدريس في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية ينشطون بشكل ملحوظ فيما يتعلق بالمشاركة في تحكيم الأبحاث التي تتبع للمجلات العالمية المحكمة، بالإضافة الى تحكيم أبحاث المؤتمرات العالمية المحكمة والمشاركات العملية المختلفة، حيث يأخذ بهذه المشاركات في عملية قياس أداء أعضاء هيئة التدريس، وذلك من أجل المساهمة في تطوير كفاءة الأداء ورفع جودة المخرجات الأكاديمية والمشاركات البحثية. [16.4.1]</span></p>
+<p><span dir="rtl">كما ويتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية أليات واضحة ومعلنة وتخضع للمراجعات الدورية المتنوعة، فيما يتعلق بتقييم أداء الكادر التدريسي في جميع الجوانب الأكاديمية والإدارية والبحثية، بالإضافة الى إسهاماتهم في مجال خدمة المجتمع [17.4.1]</span></p>
+<p><span dir="rtl">تبين بأنه يتوفر في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية الإجراءات والأليات اللازمة لقياس ومراجعة مدى رضا الكوادر البشرية عن الخدمات المتقدمة فيما يتعلق بالتعيين والترقية وغيرها، والتي يتم تقييمها من قبل أصحاب العلاقة وأهل الخبرة، وتتم اعتمادها من قبل المجالس الحاكمية وذلك لتحسين جودة البيئة التعليمية ورفع مستوى الرضا والإنتاجية لدة جميع الكوادر البشرية</span> <span dir="rtl">[18.4.1]</span></p>
+<p><span dir="rtl">من الجدير بالذكر بأن أعضاء هيئة التدريس في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية ينشطون بشكل ملحوظ فيما يتعلق بالمشاركة في تحكيم الأبحاث التي تتبع للمجلات العالمية المحكمة، بالإضافة الى تحكيم أبحاث المؤتمرات العالمية المحكمة العملية المختلفة [19.4.1]، حيث يأخذ بهذه المشاركات في عملية قياس أداء أعضاء هيئة التدريس والتي تتم مراجعتها وتحديثها بشكل دوري واعتمادا من المجالس الحاكمية، وذلك من أجل المساهمة في تطوير كفاءة الأداء ورفع جودة المخرجات الأكاديمية والمشاركات البحثية.</span></p>
 </td>
 </tr>
 </tbody>
@@ -487,14 +1531,14 @@ const criterionContent = {
   'crit1-summary': {
     title: 'ملخص المعيار الأول: إدارة البرنامج الأكاديمي',
     content: `
-<p><span dir="rtl">يُعدّ الفهم الشامل والدقيق لطبيعة العمل الأكاديمي في برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةوالبيئة المحيطة به عنصرًا أساسيًا في تكوين رؤية استراتيجية واضحة للبرنامج من قبل أصحاب القرار والمعنيين بعمليات المراجعة والتطوير، إذ يركز البرنامج على الإدارة الاستراتيجية الفاعلة، واستثمار الجهود والموارد لتقديم تعليم عالي الجودة يحقق رسالة البرنامج وأهدافه، ويترجمها إلى نتائج قابلة للقياس، مستندًا إلى خطط واستراتيجيات أكاديمية وإدارية مرنة ومبنية على أسس علمية واضحة تهدف إلى تحقيق مخرجات إيجابية ومستدامة.</span></p>
+<p><span dir="rtl">يُعدّ الفهم الشامل والدقيق لطبيعة العمل الأكاديمي في برنامج بكالوريوس الاقتصاد والمصارف الإسلامية والبيئة المحيطة به عنصرًا أساسيًا في تكوين رؤية استراتيجية واضحة للبرنامج من قبل أصحاب القرار والمعنيين بعمليات المراجعة والتطوير، إذ يركز البرنامج على الإدارة الاستراتيجية الفاعلة، واستثمار الجهود والموارد لتقديم تعليم عالي الجودة يحقق رسالة البرنامج وأهدافه، ويترجمها إلى نتائج قابلة للقياس، مستندًا إلى خطط واستراتيجيات أكاديمية وإدارية مرنة ومبنية على أسس علمية واضحة تهدف إلى تحقيق مخرجات إيجابية ومستدامة.</span></p>
 <p><span dir="rtl">ويمتاز البرنامج بهيكل تنظيمي وإداري فاعل يضمن التخطيط والتنفيذ والتطوير المستمر، ضمن إطار مؤسسي ملتزم بالأنظمة والسياسات واللوائح المعتمدة في جامعة اليرموك. وتنعكس فاعلية هذا الهيكل في توفير بيئة عمل قائمة على أسس من الشفافية، العدالة، النزاهة، ومتابعة دائمة لتطبيق السياسات الخاصة بالتقييم والتطوير والتحسين المستمر.</span></p>
-<p><span dir="rtl">وتُشير التقارير السنوية الصادرة عن البرنامج إلى أنه يُدار من قبل مجلس ولجان أكاديمية متخصصة ذات صلاحيات محددة وخبرات مناسبة، تسهم في تحقيق رسالته وأهدافه بكفاءة. وتمت صياغة رسالة البرنامج وأهدافه بصورة واضحة ومتكاملة، بما ينسجم مع رسالة كلية الشريعة وجامعة اليرموك، ويلبّي في الوقت ذاته تطلعات المجتمع واحتياجات سوق العمل.</span></p>
+<p><span dir="rtl">وتُشير التقارير السنوية الصادرة عن البرنامج إلى أنه يُدار من قبل مجلس ولجان أكاديمية متخصصة ذات صلاحيات محددة وخبرات مناسبة، تسهم في تحقيق رسالته وأهدافه بكفاءة. وتمت صياغة رسالة البرنامج وأهدافه بصورة واضحة ومتكاملة، بما ينسجم مع رسالة كلية الشريعة والدراسات الإسلامية وجامعة اليرموك، ويلبّي في الوقت ذاته تطلعات المجتمع واحتياجات سوق العمل.</span></p>
 <p><span dir="rtl">وتتميز الأهداف بالواقعية، والوضوح، وإمكانية القياس، حيث يتم رصد مؤشرات الأداء من خلال تقارير سنوية شاملة، وتقويمات داخلية وخارجية لضمان جودة المخرجات.</span></p>
-<p><span dir="rtl">ويحرص البرنامج على إشراك أصحاب العلاقة في عمليات المراجعة والتطوير، بما يشمل أعضاء هيئة التدريس والطلبة وأرباب العمل وخبراء المهنة، في إطار منظّم يهدف إلى اتخاذ قرارات تطويرية مدروسة. كما يلتزم البرنامج بالامتثال لمتطلبات الإطار الوطني الأردني للمؤهلات، بما يضمن التوافق بين مخرجات التعلم، وخصائص الخريجين، والمعايير الأكاديمية والمهنية المعتمدة في ميدان الشريعة.</span></p>
+<p><span dir="rtl">ويحرص البرنامج على إشراك أصحاب العلاقة في عمليات المراجعة والتطوير، بما يشمل أعضاء هيئة التدريس والطلبة وأرباب العمل وخبراء المهنة، في إطار منظّم يهدف إلى اتخاذ قرارات تطويرية مدروسة. كما يلتزم البرنامج بالامتثال لمتطلبات الإطار الوطني الأردني للمؤهلات، بما يضمن التوافق بين مخرجات التعلم، وخصائص الخريجين، والمعايير الأكاديمية والمهنية المعتمدة في ميدان الشريعة والدراسات الإسلامية.</span></p>
 <p><span dir="rtl">ويولي البرنامج اهتمامًا خاصًا بتطبيق معايير قبول الطلبة وفق إجراءات معلنة بوضوح في موقع الجامعة الإلكتروني، تشمل شروطًا عادلة وشفافة، وتُراعي الموارد المتاحة والقدرات التعليمية للمؤسسة. كما يحرص البرنامج على تعريف الطلبة وأعضاء هيئة التدريس بحقوقهم الأكاديمية والسلوكية، وقيم الأمانة العلمية والملكية الفكرية، وآليات التظلم والتقويم، باستخدام وسائل تواصل إلكترونية وورقية متنوعة تضمن الوضوح والتطبيق العادل.</span></p>
 <p><span dir="rtl">وفيما يتعلق بالكوادر الأكاديمية، يلتزم البرنامج بسياسات واضحة في التعيين والاستقطاب، ويضمن توفر العدد الكافي من أعضاء هيئة التدريس المؤهلين وذوي الخبرات المتخصصة. ويشارك الكادر التدريسي في أنشطة بحثية وعلمية ومجتمعية تسهم في تطوير الأداء الأكاديمي، وتُجرى عمليات تقييم دورية لهم وفق معايير شفافة تُستخدم نتائجها في التخطيط للتطوير المهني والوظيفي، مع الأخذ برضاهم عن الخدمات المتاحة.</span></p>
-<p><span dir="rtl">وبناءً على ما سبق، يُمكن التأكيد بأن برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةقد حقق نتائج ملموسة وإيجابية ضمن معيار إدارة البرنامج الأكاديمي، كما أظهرت الأدلة والشواهد الموثقة في التقارير الرسمية لكلية الشريعة وجامعة اليرموك. وأظهرت نتائج التقييمات الداخلية والخارجية توفر جميع المؤشرات اللازمة لقياس كفاءة الإدارة الأكاديمية، والتي جاءت معظمها إيجابية وتدعم استمرارية التحسين والتطوير المستند إلى معايير الجودة والاعتماد الأكاديمي.</span></p>
+<p><span dir="rtl">وبناءً على ما سبق، يُمكن التأكيد بأن برنامج بكالوريوس الاقتصاد والمصارف الإسلاميةقد حقق نتائج ملموسة وإيجابية ضمن معيار إدارة البرنامج الأكاديمي، كما أظهرت الأدلة والشواهد الموثقة في التقارير الرسمية لكلية الشريعة والدراسات الإسلامية وجامعة اليرموك. وأظهرت نتائج التقييمات الداخلية والخارجية توفر جميع المؤشرات اللازمة لقياس كفاءة الإدارة الأكاديمية، والتي جاءت معظمها إيجابية وتدعم استمرارية التحسين والتطوير المستند إلى معايير الجودة والاعتماد الأكاديمي.</span></p>
 `,
   },
   'crit2-intro': {
