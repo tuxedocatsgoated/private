@@ -1194,7 +1194,10 @@ function evidenceFolderLink(reference) {
   return link;
 }
 
-function renderEvidenceNumber(nodes, start, end, reference) {
+function renderEvidenceNumber(nodes, text, match, reference) {
+  const link = evidenceFolderLink(reference);
+  const start = link ? match.index : match.index + match[0].indexOf(match[1]);
+  const end = start + (link ? match[0].length : match[1].length);
   const first = nodes.find(node => start < node.end);
   const last = nodes.find(node => end <= node.end);
   const range = document.createRange();
@@ -1206,11 +1209,13 @@ function renderEvidenceNumber(nodes, start, end, reference) {
       range.cloneContents().querySelector('a')) return;
 
   const number = document.createElement('bdi');
-  number.textContent = reference;
-  const link = evidenceFolderLink(reference);
+  number.textContent = link ? match[0].replace(match[1], reference) : reference;
   if (link) link.append(number);
+  const replacement = document.createDocumentFragment();
+  if (link && start > 0 && /\S/.test(text[start - 1])) replacement.append(' ');
+  replacement.append(link ?? number);
   range.deleteContents();
-  range.insertNode(link ?? number);
+  range.insertNode(replacement);
 }
 
 function evidenceNumber(source, section) {
@@ -1233,14 +1238,10 @@ function renderInlineEvidence(content, section) {
       offset = end;
     }
 
-    const numbers = [];
-    for (const match of paragraph.textContent.matchAll(evidencePattern)) {
+    const text = paragraph.textContent;
+    for (const match of [...text.matchAll(evidencePattern)].reverse()) {
       const reference = evidenceNumber(match[1], section);
-      const start = match.index + match[0].indexOf(match[1]);
-      numbers.push({ start, end: start + match[1].length, reference });
-    }
-    for (const { start, end, reference } of numbers.reverse()) {
-      renderEvidenceNumber(nodes, start, end, reference);
+      renderEvidenceNumber(nodes, text, match, reference);
     }
   }
 }

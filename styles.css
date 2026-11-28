@@ -303,12 +303,16 @@ button:focus-visible, summary:focus-visible, a:focus-visible {
 }
 
 .report-content {
+  border: 1px solid #000;
+  padding: clamp(0.75rem, 2vw, 1.5rem);
   font-size: 1rem;
   line-height: 2;
   overflow-wrap: anywhere;
   text-align: justify;
   color: var(--text);
 }
+.report-content > :first-child { margin-block-start: 0; }
+.report-content > :last-child { margin-block-end: 0; }
 .report-content p { margin-bottom: 1rem; }
 .report-content :is(h1, h2, h3, h4, h5, h6) {
   color: var(--primary-light);
@@ -326,7 +330,21 @@ button:focus-visible, summary:focus-visible, a:focus-visible {
 }
 .report-content a:hover { color: var(--primary-light); }
 
-.report-content .evidence-link { font-weight: 700; }
+.report-content .evidence-link {
+  display: inline-block;
+  padding: 0.1em 0.55em;
+  border: 1px solid currentColor;
+  border-radius: 0.35em;
+  background: #edf4ea;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.report-content .evidence-link:hover {
+  background: var(--primary-light);
+  color: var(--white);
+}
 
 /* ===== بلوك الترحيب (الآية) ===== */
 .welcome-box {
